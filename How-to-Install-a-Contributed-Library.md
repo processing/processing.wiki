@@ -108,7 +108,3 @@ manually and put the jar file there yourself). This also works, of
 course, for regular Processing libraries. This solution isn't optimal if
 you plan to use the library in several sketches, as it will duplicate
 the library, taking up space and making difficult a possible upgrade.
-
-## See also
-
-- [How to Create a Contributed Library](How to Create a Contributed Library "wikilink")
