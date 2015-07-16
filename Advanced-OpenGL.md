@@ -41,6 +41,15 @@ Generally, this should be only considered a last-ditch way to get at a particula
 
 Due to the changes in the OpenGL renderer from Processing 1.x to 2.x, the way to access the low-level functions is quite different between the two.
 
+
+Vertex coordinates in Model Space
+---------------------------------
+
+Discussion based on
+
+https://github.com/processing/processing/issues/2904
+
+
 Processing 1.x
 --------------
 
@@ -86,11 +95,6 @@ void draw() {
   a += 0.5;
 }
 ```
-
-Vertex coordinates in Model Space
----------------------------------
-
-
 
 Processing 2.x
 --------------
