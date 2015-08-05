@@ -31,10 +31,9 @@ Changes in Processing 3.0
 
 ### Things That May Break Your 2.x Sketches
 
-- **PApplet is gone** — PApplet is no longer the base class name, so any sketches that reference it will need to be updated.
+- **Applet is gone** — Java's `java.awt.Applet` is no longer the base class used by `PApplet`, so any sketches that make use of Applet-specific methods (or assume that a `PApplet` is a Java AWT `Component` object) will need to be rewritten.
 
-- `smooth()` and `noSmooth()` can only be used in `setup()`, and only once per sketch.
-
+- `smooth()` and `noSmooth()` can only be used in `setup()`, and only once per sketch. (Note that `smooth()` has enabled by default since 2.x, so it's rarely needed.)
 
 
 
@@ -42,11 +41,11 @@ Changes in Processing 3.0
 
 - `fullScreen()` method makes it much easier to run sketches in, well, full-screen mode.
 
-- The PVector class now supports chaining methods.
+- The `PVector` class now supports chaining methods.
 
-- SVG export library.
+- SVG Export that works just like the PDF Export
 
-- New `settings()` method that is called secretly by the preprocessor. This won't affect 99% of people, but if you are one of the 1%, you should know that `settings()`, in turn, now calls `size()`.
+- A new `settings()` method that is called behind the scenes. This won't affect 99% of people, but if you're using Processing without its preprocessor (i.e. from Eclipse or similar development environment), then put any calls to `size()`, `fullScreen()`, `smooth()`, `noSmooth()`, and `pixelDensity()` into that method. 
 
 - Updated application icons.
 
@@ -54,14 +53,23 @@ Changes in Processing 3.0
 
 ### Changed
 
-- The video and sound libraries are now external, and must be installed separately.
+- The video and sound libraries must be installed separately. Use Import Library > Add Library and select either. 
 
 
 ### Removed
 
-- x
+- Lots of bugs
 
 
 ### Known Issues and What's Coming
 
 - x
+
+
+### Changes to Libraries, Modes, and Tools 
+
+Some Libraries, and *all* Modes and Tools will need to be updated to be compatible with 3.0. We'll be expanding this documentation to cover those changes and doing our best to support authors of these contributions through the changes. 
+
+- Modes and Tools need slight modifications because much of the UI code for Processing has moved from the `processing.app` package (which had grown unmanageably large) into `processing.app.ui`. This doesn't give us perfect separate of UI and non-UI code, but it's a helpful step in the right direction. 
+
+- Modes (and some Tools) will also need to be updated based on the major UI changes in 3.0. The default “Java” Mode is now completely separate from the rest of the code, so it's a decent model for understanding how to use the new `EditorButton` classes and similar. 
