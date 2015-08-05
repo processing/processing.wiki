@@ -70,6 +70,8 @@ Changes in Processing 3.0
 
 Some Libraries, and *all* Modes and Tools will need to be updated to be compatible with 3.0. We'll be expanding this documentation to cover those changes and doing our best to support authors of these contributions through the changes. 
 
+- Library changes will primarily be where 1) assumptions were made about `PApplet` being a subclass of `Applet` (and `Component`), or 2) relying on AWT-specific features in `processing.core`. More about the changes to core can be found [here](https://github.com/processing/processing/tree/master/core).
+
 - Modes and Tools need slight modifications because much of the UI code for Processing has moved from the `processing.app` package (which had grown unmanageably large) into `processing.app.ui`. This doesn't give us perfect separate of UI and non-UI code, but it's a helpful step in the right direction. 
 
-- Modes (and some Tools) will also need to be updated based on the major UI changes in 3.0. The default “Java” Mode is now completely separate from the rest of the code, so it's a decent model for understanding how to use the new `EditorButton` classes and similar. 
+- Modes (and some Tools) will also need to be updated based on the major UI changes in 3.0. The default “Java” Mode is now completely separate from the rest of the code, so it's a decent model for understanding how to use the new `EditorButton` classes and similar. If your Mode subclasses `JavaMode`, you'll want to check out how Android does this and how it imports the necessary classes from the Java Mode, since they're no longer on the default `CLASSPATH`.
