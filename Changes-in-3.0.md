@@ -74,4 +74,6 @@ Some Libraries, and *all* Modes and Tools will need to be updated to be compatib
 
 - Modes and Tools need slight modifications because much of the UI code for Processing has moved from the `processing.app` package (which had grown unmanageably large) into `processing.app.ui`. This doesn't give us perfect separate of UI and non-UI code, but it's a helpful step in the right direction. 
 
+- Several of the utility functions from `Base` have moved into a class called `Util`, because `Base` was getting enormous. It still is enormous, but it's now a wee bit more reasonable.
+
 - Modes (and some Tools) will also need to be updated based on the major UI changes in 3.0. The default “Java” Mode is now completely separate from the rest of the code, so it's a decent model for understanding how to use the new `EditorButton` classes and similar. If your Mode subclasses `JavaMode`, you'll want to check out how Android does this and how it imports the necessary classes from the Java Mode, since they're no longer on the default `CLASSPATH`.
