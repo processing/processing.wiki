@@ -4,7 +4,7 @@ The Processing Development Environment (PDE) is currently tested on:
 
 1.  Mac OS X 10.10 (and a little 10.9)
 2.  Windows 7 (32-bit and 64-bit)
-3.  Maybe Windows 8.1?
+3.  Maybe Windows 8.1? How about 10?
 4.  Ubuntu Linux 12.04 (32-bit)
 5.  Ubuntu Linux 14.04 (64-bit)
 
@@ -164,13 +164,13 @@ Java Versions
 
 Across all platforms, Processing has its own copy of Java embedded, so it's never necessary to install Java to use Processing. 
 
-We [don't yet support](https://github.com/processing/processing/issues/3054) any of the Java 7 and Java 8 language features. [Please help us fix this.](http://github.com/processing/processing). Advanced users (loosely defined as “people who know that such things exist”) can always make use of Java 7 and 8 features from another IDE.
+We [don't yet support](https://github.com/processing/processing/issues/3054) any of the Java 7 and Java 8 language features. [Please help us fix this.](http://github.com/processing/processing) Advanced users (loosely defined as “people who know that these features exist”) can always make use of Java 7 and 8 features from another IDE.
 
-People often reinstall Java when they have problems with Processing. That won't help anything, unless you've messed with the files and folders in the Processing download.
+People often reinstall Java when they have problems with Processing. Even though it may make you feel better, reinstalling won't help anything, because Java doesn't need to be installed in the first place.
 
 ### Java 8
 
-Processing 3 uses Java 8. Starting in April 2015, Oracle is no longer be fixing bugs in Java 7, so we had to make the switch.
+Processing 3 uses Java 8. As of April 2015, Oracle is no longer fixing bugs in Java 7, so we had to make the switch.
 
 ### Java 9 
 
