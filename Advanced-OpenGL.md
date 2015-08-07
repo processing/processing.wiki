@@ -50,51 +50,11 @@ Discussion based on
 https://github.com/processing/processing/issues/2904
 
 
-Processing 1.x
+Processing 3.x
 --------------
 
-To get access to the GL object, use the following:
+In Processing 3 (alpha 9) we upgraded to JOGL [2.3.1](http://jogamp.org/wiki/index.php/Release_2.3.1), which introduced some [API changes](http://jogamp.org/deployment/v2.3.1/archive/API-Changes/semver-jogl-2.3.0-2.3.1.txt). Most noticeably, the package `javax.media` was replaced by `com.jogamp`. All the previous examples for 2.x should work in 3.0a9 and newer after making that change.
 
-```java
-GL gl = ((PGraphicsOpenGL)g).gl;
-```
-
-This will give you JOGL's GL object that talks directly to OpenGL and will let you make OpenGL calls directly.
-Again, this is not supported, in the sense that if you get weird problems with a GL-based sketch that uses this method, you're on your own.
-Because most of the work in drawing is handled by Processing, most OpenGL calls will not work, because most things won't be set up properly. Therefore, using the GL object may only be useful for tweaking obscure OpenGL parameters.
-Another option for talking directly to OpenGL in release 0116 and later is to use the beginGL() and endGL() methods. These were added against my better judgment, and handle setting up the camera matrices (though still no lighting or other parameters). Many features still will not work, but it opens up lots of control for geometry. All the above caveats about "don't cry when it breaks" apply.
-
-```java
-import javax.media.opengl.*;
-import processing.opengl.*;
- 
-float a; 
- 
-void setup() {
-  size(800, 600, OPENGL);
-}
- 
-void draw() {
-  background(255);
- 
-  PGraphicsOpenGL pgl = (PGraphicsOpenGL) g;  // g may change
-  GL gl = pgl.beginGL();  // always use the GL object returned by beginGL
- 
-  // Do some things with gl.xxx functions here.
-  // For example, the program above is translated into:
-  gl.glColor4f(0.7, 0.7, 0.7, 0.8);
-  gl.glTranslatef(width/2, height/2, 0);
-  gl.glRotatef(a, 1, 0, 0);
-  gl.glRotatef(a*2, 0, 1, 0);
-  gl.glRectf(-200, -200, 200, 200);
-  gl.glRotatef(90, 1, 0, 0);
-  gl.glRectf(-200, -200, 200, 200);
- 
-  pgl.endGL();
- 
-  a += 0.5;
-}
-```
 
 Processing 2.x
 --------------
@@ -347,9 +307,4 @@ void copyMatrices() {
   gl2.glLoadMatrixf(mvMatrix, 0);
 }
 ```
-
-Processing 3.x
---------------
-
-All of the above should apply for Processing 3.x up to the 3.0a5 release but in 3.0a9 we upgraded to JOGL [2.3.1](http://jogamp.org/wiki/index.php/Release_2.3.1), which introduced some [API changes](http://jogamp.org/deployment/v2.3.1/archive/API-Changes/semver-jogl-2.3.0-2.3.1.txt). Most noticeably, the package javax.media was replaced by com.jogamp. All the previous examples for 2.x should work in 3.0a9 and newer after making that change.
 
