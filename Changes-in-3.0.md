@@ -69,8 +69,10 @@ Changes in Processing 3.0
 
 ### Known Issues and What's Coming
 
-- To be determined
+- There are [plenty of issues](https://github.com/processing/processing/issues) and we could use some help!
+- The `FX2D` renderer will likely replace the `JAVA2D` renderer as the default by the time we hit 3.0 final. It'll be speedy and amazing.
 
+***
 
 ### Changes to Libraries, Modes, and Tools 
 
@@ -85,3 +87,5 @@ Some Libraries, and *all* Modes and Tools will need to be updated to be compatib
 - Modes (and some Tools) will also need to be updated based on the major UI changes in 3.0. The default “Java” Mode is now completely separate from the rest of the code, so it's a decent model for understanding how to use the new `EditorButton` classes and similar. If your Mode subclasses `JavaMode`, you'll want to check out how Android does this and how it imports the necessary classes from the Java Mode, since they're no longer on the default `CLASSPATH`.
 
 - The 2.0 and 3.0 lists of Libraries, Modes, and Tools are stored separately, so it's possible to maintain both versions, if you'd like to do so. Users also have the ability to use separate sketchbooks for 2.x and 3.x versions of Processing, so they can have separate versions installed while the transition happens.
+
+- Library authors, now is the time to reduce your reliance on AWT! In 3.0, we're moving away from AWT in a big way. Any library features that require AWT should be treated with suspicion. Modes and Tools can still use AWT, but the OpenGL renderers (`P2D` and `P3D`) and the upcoming `FX2D` renderer don't use AWT at all. (This is one reason we built the `processing.event` classes, and have been removing spurious AWT usage from the core API, documentation, and examples.) 
