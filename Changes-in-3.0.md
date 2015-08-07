@@ -69,7 +69,7 @@ Changes in Processing 3.0
 
 ### Known Issues and What's Coming
 
-- x
+- To be determined
 
 
 ### Changes to Libraries, Modes, and Tools 
@@ -83,3 +83,5 @@ Some Libraries, and *all* Modes and Tools will need to be updated to be compatib
 - Several of the utility functions from `Base` have moved into a class called `Util`, because `Base` was getting enormous. It still is enormous, but it's now a wee bit more reasonable.
 
 - Modes (and some Tools) will also need to be updated based on the major UI changes in 3.0. The default “Java” Mode is now completely separate from the rest of the code, so it's a decent model for understanding how to use the new `EditorButton` classes and similar. If your Mode subclasses `JavaMode`, you'll want to check out how Android does this and how it imports the necessary classes from the Java Mode, since they're no longer on the default `CLASSPATH`.
+
+- The 2.0 and 3.0 lists of Libraries, Modes, and Tools are stored separately, so it's possible to maintain both versions, if you'd like to do so. Users also have the ability to use separate sketchbooks for 2.x and 3.x versions of Processing, so they can have separate versions installed while the transition happens.
