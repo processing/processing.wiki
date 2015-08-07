@@ -18,8 +18,14 @@ Changes in Processing 3.0
 
 ### The Big Stuff
 
+- **Rendering rebuilt** - OpenGL (`P2D` and `P3D`) is now stutter-free and very speedy. Some `JAVA2D` performance improvements as well. A new `FX2D` renderer will be ready for the final version of 3.0 that will offer huge speedups for 2D drawing. 
+
 - **New editor** — The main editor window now includes:
    - autocomplete! (can be activated in Preferences)
+   - a full-featured, easy to use debugger
+   - “Tweak Mode” has been incorporated
+
+- **New interface** - It's [not yet finished](https://github.com/processing/processing/issues/3072) but the UI is undergoing a major makeover.
 
 - **High-res display support** — New methods `pixelDensity()` and `displayDensity()` make it easier to create sketches that will run nicely on high-res ("Retina") displays. It sounds so simple when I put it like that, but this is a really big deal.
 
