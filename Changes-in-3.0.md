@@ -21,9 +21,9 @@ Changes in Processing 3.0
 - **Rendering rebuilt** - OpenGL (`P2D` and `P3D`) is now stutter-free and very speedy. Some `JAVA2D` performance improvements as well. A new `FX2D` renderer will be ready for the final version of 3.0 that will offer huge speedups for 2D drawing. 
 
 - **New editor** — The main editor window now includes:
-   - autocomplete! (can be activated in Preferences)
-   - a full-featured, easy to use debugger
-   - “Tweak Mode” has been incorporated
+   - Autocomplete! (can be activated in Preferences)
+   - A full-featured, easy to use debugger
+   - [Tweak Mode](http://galsasson.com/tweakmode/) has been incorporated
 
 - **New interface** - It's [not yet finished](https://github.com/processing/processing/issues/3072) but the UI is undergoing a major makeover.
 
