@@ -1,12 +1,8 @@
 ## Textures
 
-All images in Processing are backed up by OpenGL [textures](http://www.learnopengl.com/#!Getting-started/Textures). By default, Processing uses the highest-quality texture filtering mode: GL_LINEAR_MIPMAP_LINEAR for the minification filter with mipmaps, GL_LINEAR for the magnification filter, and [anisotropic](https://www.opengl.org/registry/specs/EXT/texture_filter_anisotropic.txt) filtering if supported by the hardware. This combination is denoted as trilinear because of the LINEAR_MIPMAP_LINEAR and GL_LINEAR options. The mipmap generation can be disabled using the hint() function:
+All images in Processing are backed up by OpenGL [textures](http://www.learnopengl.com/#!Getting-started/Textures). By default, Processing uses the highest-quality texture filtering mode: `GL_LINEAR_MIPMAP_LINEAR` for the minification filter with mipmaps, `GL_LINEAR` for the magnification filter, and [anisotropic](https://www.opengl.org/registry/specs/EXT/texture_filter_anisotropic.txt) filtering if supported by the hardware. This combination is denoted as trilinear because of the `LINEAR_MIPMAP_LINEAR` and `GL_LINEAR` options. The mipmap generation can be disabled using `hint(DISABLE_TEXTURE_MIPMAPS)`.
 
-```java
-hint(DISABLE_TEXTURE_MIPMAPS);
-```
-
-There is no corresponding PApplet method to change the filtering options, however the renderer class, PGraphicsOpenGL, exposes a function that can be used for that purpose, called textureSampling(int mode), where mode can take the values 2 (nearest), 3 (linear), 4 (bilinear), and 5 (trilinear):
+There is no corresponding `PApplet` method to change the filtering options, however the renderer class, `PGraphicsOpenGL`, exposes a function that can be used for that purpose, called `textureSampling(int mode)`, where mode can take the values 2 (nearest), 3 (linear), 4 (bilinear), and 5 (trilinear):
 
 ```java
 PImage img;
@@ -39,27 +35,33 @@ void keyPressed() {
 
 Generally, this should be only considered a last-ditch way to get at a particular GL-specific feature. It can make your code incompatible with everything else (such as future versions of Processing or other 3D renderers) and will confuse the hell outta people when you post your code to the web. Again, if this works for you great, but if not, we aren't responsible. If you want to write code for Java and JOGL, then find yourself a good Java IDE and get JOGL installed, Processing is probably not the way to do it because that's the kind of confusing mess we're trying to insulate you from.
 
-Due to the changes in the OpenGL renderer from Processing 1.x to 2.x, the way to access the low-level functions is quite different between the two.
+Due to the changes in the OpenGL renderer from Processing 1.x to 2.x, the way to access the low-level functions is quite different between the two, so examples using 1.x syntax will not work in later releases. 
 
 
-Vertex coordinates in Model Space
----------------------------------
+Vertex coordinates are in Model Space
+-------------------------------------
 
-Discussion based on
+By default, all vertices are sent to the vertex shader already multiplied by the modelview matrix, and the modelview matrix in the vertex shader is set to the identity to avoid applying the transformation twice.
 
-https://github.com/processing/processing/issues/2904
+The reason for this seemingly puzzling approach is to optimize performance when drawing multiple shapes: since it is most efficient to minimize the number of buffer copies between CPU and GPU memory, the renderer batches as many shapes together as possible to draw them in a single call. However, if each shape had a different transformation, then it wouldn't be possible to group them because they would have different uniform matrices. You can disable the batching with `hint(DISABLE_OPTIMIZED_STROKE)`. More [here](https://github.com/processing/processing/issues/2904).
 
 
 Processing 3.x
 --------------
 
-In Processing 3 (alpha 9) we upgraded to JOGL [2.3.1](http://jogamp.org/wiki/index.php/Release_2.3.1), which introduced some [API changes](http://jogamp.org/deployment/v2.3.1/archive/API-Changes/semver-jogl-2.3.0-2.3.1.txt). Most noticeably, the package `javax.media` was replaced by `com.jogamp`. All the previous examples for 2.x should work in 3.0a9 and newer after making that change.
+In Processing 3 (alpha 9) we upgraded to JOGL [2.3.1](http://jogamp.org/wiki/index.php/Release_2.3.1), which introduced some [API changes](http://jogamp.org/deployment/v2.3.1/archive/API-Changes/semver-jogl-2.3.0-2.3.1.txt). Most noticeably, the package `javax.media` was replaced by `com.jogamp`. All the previous examples for 2.x should work in Processing 3.x after making that change.
 
 
 Processing 2.x
 --------------
 
-The OpenGL renderer in Processing 2.x uses JOGL 2.x, which introduced the concept of [profiles](http://jogamp.org/jogl/doc/Overview-OpenGL-Evolution-And-JOGL.html) to access different versions of the GL API. The GL2 profile is probably the one you want to use if you were working with low-level GL in Processing 1.x, since it offers backwards compatibility with Open GL 1.x (i.e.: fixed function pipeline), while supporting shaders and other more recent functionality. To access the GL2 profile, you would do:
+The OpenGL renderer in Processing 2 uses JOGL 2, which introduced the concept of [profiles](http://jogamp.org/jogl/doc/Overview-OpenGL-Evolution-And-JOGL.html) to access different versions of the GL API. The GL2 profile is probably the one you want to use if you were working with low-level GL in Processing 1.x, since it offers backwards compatibility with Open GL 1.x (i.e.: fixed function pipeline), while supporting shaders and other more recent functionality. 
+
+
+Advanced Example
+----------------
+
+To access the GL2 profile, you would do:
 
 ```java
 PGraphicsOpenGL pg = (PGraphicsOpenGL)g;
@@ -67,10 +69,11 @@ PGL pgl = beginPGL();
 gl2 = ((PJOGL)pgl).gl.getGL2();
 ```
 
-In a similar fashion to Processing 1.x, you need to enclose the GL calls between beginPGL() and endPGL():
+You need to enclose the GL calls between beginPGL() and endPGL():
 
 ```java
-import javax.media.opengl.GL2;
+import com.jogamp.opengl.GL2;  // Processing 3
+//import javax.media.opengl.GL2;  // Processing 2
  
 float a;
 
@@ -82,7 +85,7 @@ float[] projMatrix;
 float[] mvMatrix;
  
 void setup() {
-  size(800, 600, OPENGL);
+  size(800, 600, P3D);
   projMatrix = new float[16];
   mvMatrix = new float[16]; 
 }
@@ -90,9 +93,9 @@ void setup() {
 void draw() {
   background(255);
  
-  pg = (PGraphicsOpenGL)g;
+  pg = (PGraphicsOpenGL) g;
   pgl = beginPGL();  
-  gl = ((PJOGL)pgl).gl.getGL2();
+  gl = ((PJOGL) pgl).gl.getGL2();
   
   copyMatrices();  
   // Do some things with gl.xxx functions here.
@@ -110,11 +113,10 @@ void draw() {
   a += 0.5;
 }
 
-// Copies the current projection and modelview matrices from Processing to OpenGL
-// It needs to be done explicitly, otherwise GL will use the identity matrices by
-// default!
+// Copies the current projection and modelview matrices from Processing to OpenGL.
+// It needs to be done explicitly, otherwise GL will use identity matrices by default!
 void copyMatrices() {
-  PGraphicsOpenGL pg = (PGraphicsOpenGL)g;
+  PGraphicsOpenGL pg = (PGraphicsOpenGL) g;
  
   gl.glMatrixMode(GL2.GL_PROJECTION);
   projMatrix[0] = pg.projection.m00;
@@ -163,10 +165,14 @@ void copyMatrices() {
 }
 ```
 
-Below you have a slightly more advanced example to render 1,000,000 points using Vertex Arrays in Processing 2.x
+Render a Million Points
+-----------------------
+
+Below you have a slightly more advanced example to render 1,000,000 points using Vertex Arrays.
 
 ```java 
-import javax.media.opengl.GL2;
+import com.jogamp.opengl.GL2;  // Processing 3
+//import javax.media.opengl.GL2;  // Processing 2
 import java.nio.*;
  
 // let's try 1,000,000 points
@@ -187,8 +193,7 @@ PGL pgl;
 GL2 gl2;
 
 void setup() {
-  size(displayWidth/2, displayHeight/2, OPENGL); 
-  smooth();
+  size(displayWidth/2, displayHeight/2, P3D); 
  
   pg = (PGraphicsOpenGL)g;
   pgl = beginPGL();  
@@ -307,4 +312,3 @@ void copyMatrices() {
   gl2.glLoadMatrixf(mvMatrix, 0);
 }
 ```
-
