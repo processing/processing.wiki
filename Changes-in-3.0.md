@@ -1,20 +1,13 @@
 > **This page is a DRAFT.** Contents will change!
 
-***
-
 > This document summarizes major changes in Processing between versions 2.0 and 3.0. If you are updating code from 1.x to 2.x, please instead reference [Changes in 2.0](https://github.com/processing/processing/wiki/Changes).
 
 ***
 
-This used to work, and now it doesn't.
---------------------------------------
-
-The Processing Language changes as the software evolves. Some of the most important changes are presented on this page. For each release, read the [revisions.txt](https://github.com/processing/processing/blob/master/build/shared/revisions.txt) file (included with the download) to see what's changed since the release before it. This is where you go if your code stops working in the most recent release, or if you want to know if your favorite bug has been fixed. If you don't want to download first, you can read the most recent version [here](https://github.com/processing/processing/blob/master/build/shared/revisions.txt).
-
-
-
 Changes in Processing 3.0
 -------------------------
+
+This page lists the most important changes between Processing 3 for people who are familiar with Processing 2. For more specific details, read the [revisions.txt](https://github.com/processing/processing/blob/master/build/shared/revisions.txt) file to see what's changed since the release before it. This is where you go if your code stops working in the most recent release, or if you want to know if your favorite bug has been fixed. 
 
 ### The Big Stuff
 
