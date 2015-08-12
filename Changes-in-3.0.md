@@ -20,11 +20,11 @@ This page lists the most important changes between Processing 3 for people who a
 
 - **New interface** - It's [not yet finished](https://github.com/processing/processing/issues/3072) but the UI is undergoing a major makeover.
 
-- **High-res display support** — New methods `pixelDensity()` and `displayDensity()` make it easier to create sketches that will run nicely on high-res ("Retina") displays. It sounds so simple when I put it like that, but this is a really big deal.
+- **High-res display support** — New methods `pixelDensity()` and `displayDensity()` make it easier to create sketches that will run nicely on high-res ("Retina") displays. It sounds so simple when put like that, but this is a really big deal.
 
-- **Unified Contributions Manager** — We used to have separate windows for installing Libraries, Modes, and Tools. Now a single "Contributions Manager" helps you manage installation and updates for all of these contributions by third-party authors, plus Examples!
+- **Unified Contributions Manager** — We used to have separate windows for installing Libraries, Modes, and Tools. Now a single "Contributions Manager" helps you manage installation and updates for all of these contributions by third-party authors, plus... Examples!
 
-- **Sketchbook Migration** — If you already have a (2.x) sketchbook, 3.0 will ask if you want to create a new, 3.0-specific sketchbook, or share the existing one. [xxxx add link to new page on this matter]
+- **Sketchbook Migration** — If you already have a (2.x) sketchbook, 3.0 will ask if you want to create a new, 3.0-specific sketchbook, or share the existing one.
 
 
 
@@ -44,7 +44,7 @@ This page lists the most important changes between Processing 3 for people who a
 
 - SVG Export that works just like the PDF Export
 
-- A new `settings()` method that is called behind the scenes. This won't affect 99% of people, but if you're using Processing without its preprocessor (i.e. from Eclipse or similar development environment), then put any calls to `size()`, `fullScreen()`, `smooth()`, `noSmooth()`, and `pixelDensity()` into that method. 
+- A new `settings()` method that is called behind the scenes. Most users will never notice this, but if you're using Processing without its preprocessor (i.e. from Eclipse or a similar development environment), then put any calls to `size()`, `fullScreen()`, `smooth()`, `noSmooth()`, and `pixelDensity()` into that method. 
 
 - Updated application icons.
 
@@ -52,7 +52,7 @@ This page lists the most important changes between Processing 3 for people who a
 
 ### Changed
 
-- The video and sound libraries must be installed separately. Use Import Library > Add Library and select either. 
+- The Video and Sound libraries are no longer included in the download (because they've grown too large) and must be installed separately. Use Sketch → Import Library → Add Library... to install either one. 
 
 
 ### Removed
@@ -63,9 +63,9 @@ This page lists the most important changes between Processing 3 for people who a
 ### Known Issues and What's Coming
 
 - There are [plenty of issues](https://github.com/processing/processing/issues) and we could use some help!
-- The `FX2D` renderer will likely replace the `JAVA2D` renderer as the default by the time we hit 3.0 final. It'll be speedy and amazing.
+- The `FX2D` renderer mentioned above will likely replace the `JAVA2D` renderer as the default by the time we hit 3.0 final. It'll be superfast and amazing.
 - On Windows, launch4j [doesn't work](https://github.com/processing/processing/issues/3543) from folders with non-native charsets. On an English version of a Windows system, any characters in CP1252 are fine. 
-- P2D and P3D windows [behave strangely](https://github.com/processing/processing/issues/3401) when larger than the screen size
+- P2D and P3D windows [behave strangely](https://github.com/processing/processing/issues/3401) when larger than the screen size.
 
 ***
 
