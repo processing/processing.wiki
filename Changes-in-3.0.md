@@ -69,7 +69,7 @@ This page lists the most important changes between Processing 3 for people who a
 
 ***
 
-### Changes to Libraries, Modes, and Tools 
+### Changes for Libraries, Modes, and Tools 
 
 Some Libraries, and *all* Modes and Tools will need to be updated to be compatible with 3.0. We'll be expanding this documentation to cover those changes and doing our best to support authors of these contributions through the changes. 
 
