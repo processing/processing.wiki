@@ -64,6 +64,8 @@ This page lists the most important changes between Processing 3 for people who a
 
 - There are [plenty of issues](https://github.com/processing/processing/issues) and we could use some help!
 - The `FX2D` renderer will likely replace the `JAVA2D` renderer as the default by the time we hit 3.0 final. It'll be speedy and amazing.
+- On Windows, launch4j [doesn't work](https://github.com/processing/processing/issues/3543) from folders with non-native charsets. On an English version of a Windows system, any characters in CP1252 are fine. 
+- P2D and P3D windows [behave strangely](https://github.com/processing/processing/issues/3401) when larger than the screen size
 
 ***
 
