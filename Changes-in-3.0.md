@@ -43,7 +43,7 @@ void draw() {
 }
 
 void keyPressed() {
-  surface.setSize(round(random(100, 500)), round(random(100, 500)));
+  surface.setSize(round(random(200, 500)), round(random(200, 500)));
 }
 ```
 
