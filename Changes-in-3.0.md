@@ -49,7 +49,7 @@ void keyPressed() {
 
 - **Applet is gone** — Java's `java.awt.Applet` is no longer the base class used by `PApplet`, so any sketches that make use of Applet-specific methods (or assume that a `PApplet` is a Java AWT `Component` object) will need to be rewritten.
 
-- `smooth()` and `noSmooth()` can only be used in `setup()`, and only once per sketch. (Note that `smooth()` has enabled by default since 2.x, so it's rarely needed.)
+- `smooth()` and `noSmooth()` can only be used in `setup()`, and only once per sketch. Note that `smooth()` has enabled by default since 2.x, so it's unlikely you'll need it anyway.
 
 
 
@@ -61,7 +61,7 @@ void keyPressed() {
 
 - SVG Export that works just like the PDF Export
 
-- A new `settings()` method that is called behind the scenes. Most users will never notice this, but if you're using Processing without its preprocessor (i.e. from Eclipse or a similar development environment), then put any calls to `size()`, `fullScreen()`, `smooth()`, `noSmooth()`, and `pixelDensity()` into that method. 
+- A new `settings()` method that is called behind the scenes. Most users will never notice this, but if you're using Processing without its preprocessor (i.e. from Eclipse or a similar development environment), then put any calls to `size()`, `fullScreen()`, `smooth()`, `noSmooth()`, and `pixelDensity()` into that method. A little more can be found in [the reference](https://processing.org/reference/settings_.html).
 
 - Updated application icons.
 
