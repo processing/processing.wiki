@@ -15,14 +15,18 @@ just ask you to use the forum anyway.
 and following these instructions is a way to respect our time 
 so we can focus on helping the community at large.*
 
-First, read through this page. 
+#### What To Do
 
-Second, also check the [Supported Platforms](Supported Platforms "wikilink") page 
+* First, read through this page. 
+* Second, also check the [Supported Platforms](Supported Platforms "wikilink") page 
 in case it's something specific to your operating system.
-
-Third, search the [bug
+* Third, check [the Forum](http://forum.processing.org). The Forum is the place for 
+  "this isn't working" type questions. 
+* Fourth, search the [bug
 database](https://github.com/processing/processing/issues?state=open) to
 see if your problem has already been reported. 
+
+#### If it's a bug
 
 If you don't find your bug, enter it as a new bug in the database, this
 will help us keep track of the issue.
@@ -34,12 +38,12 @@ When reporting please include information about
     and on what kind of hardware
 3.  A copy of the smallest possible piece of code that will produce the error
 4.  Details of the error, like the red spew that you see in the console.
+5.  Only one issue per report! Each issue should be one... issue. It's not a point-by-point 
+    letter for the development team. If you have multiple issues, file them separately.
+    If multiple issues are in one report, it'll be closed.
 
 For best results:
 
-* One issue per report! Each issue should be one... issue. It's not a point-by-point 
-  letter for the development team. If you have multiple issues, file them separately.
-  If multiple issues are in one report, it'll be closed.
 * Write a useful title for the report. "Processing broken" or "visual problem" 
   are dreadful titles. (You're writing a report, so we know you think Processing
   is broken. And Processing is used to make visual things, so nearly *all* 
@@ -74,17 +78,10 @@ on. Useful things when reporting:
 
 **All Platforms**
 
--   With the release of Processing 2+ we've seen more "Processing won't
-    start!" issues. As of October 2013, we've only been able to verify
-    this issue in relation to a Library, Tool, or Mode stopping
-    Processing from starting up. Try the fix below as the first step. If
-    that doesn't work, please look for help on the [Processing
-    Forum](http://forum.processing.org). We've tested the releases and
-    thousands of people are able to start Processing. We clearly want to
-    fix this, so please engage in the Forum discussions. If you find
-    that a specific Tool, Mode, or Library is the problem after
-    following the steps below please write to the author of that
-    extension.
+-   Please first seek help on the [Processing Forum](http://forum.processing.org). 
+    We've tested the releases and thousands of people are able to start Processing. 
+    If you find that a specific Tool, Mode, or Library is the problem after
+    following the steps below please write to the author of that extension.
 
 -   Try moving or renaming your Sketchbook. Sometimes a Mode or Tool
     conflicts with opening Processing. This will disable all Modes and
@@ -93,7 +90,7 @@ on. Useful things when reporting:
     new Sketchbook.
     -   The sketchbook on Windows XP is Documents and Settings →
         username → Application Data → Processing.
-    -   On Windows 7 (or Vista) it's Users → username → AppData →
+    -   On Windows 7 and later, it's Users → username → AppData →
         Roaming → Processing.
     -   For Mac OS X, it's Users → username → Library → Processing.
 
@@ -120,7 +117,7 @@ void setup {
 
 -   Try deleting your preferences file. On Windows XP this is located in
     Documents and Settings → username → Application Data → Processing →
-    preferences.txt. On Windows 7 (or Vista), it's in Users → username →
+    preferences.txt. On Windows 7 and later, it's in Users → username →
     AppData → Roaming → Processing → preferences.txt. Sometimes a bad
     preferences file can prevent the application from running. If you've
     recently hand-edited preferences.txt, that's also a likely suspect.
@@ -161,39 +158,6 @@ void setup {
     post them to the [forum](http://forum.processing.org) where someone
     can help you out.
 
--   A very slow file menu can mean that you have too many sketches in
-    your sketchbook. This is unfortunately not something we can fix
-    because it's happening at the OS level. ([Isssue
-    1202](http://code.google.com/p/processing/issues/detail?id=1202))
-
--   OpenGL sketches on Mac OS X will print an error message upon
-    starting (or when changing the smooth level with
-    *smooth()*/*noSmooth()*) that looks like:
-
-`2012-03-27 16:25:12.317 java[5741:1707] invalid drawable''. `
-
-This is [an issue with Apple's Java
-plugin](http://lwjgl.org/forum/index.php?topic=4460.new) which seems to
-have no effect.
-
--   As of a recent (2012) update, Apple's joyless Java implementation
-    now reports
-
-`java[15074] <Error>: CGContextGetCTM: invalid context 0x0`\
-`java[15074] <Error>: CGContextSetBaseCTM: invalid context 0x0`
-
-several times when using Processing, starting a sketch, etc. It appears
-to be an Apple bug that arrived with a recent Java update or the OS X
-10.7.4 update. This is not something that we can fix, and if your sketch
-isn't working, it has nothing to do with these messages. Because this is
-so frequently thought to be a Processing bug, or a source of anything
-wrong in one's sketch, the messages will be hidden starting with
-Processing 2.0 alpha 7.
-
--   Using developer pre-releases of Java from Apple or Oracle is
-    strongly discouraged. These will usually cause problems and we can't
-    possibly support them.
-
 **Linux**
 
 See the Linux section of [Supported
@@ -202,71 +166,6 @@ Platforms](Supported Platforms "wikilink") for additional notes.
 ### This used to work and now it doesn't
 
 Read the [Changes](Changes "wikilink") section of the reference.
-
-### Export Troubles
-
-<!-- As of 2.0 alpha 7, we're starting to remove support for applets, in part
-because of some of the issues below. See the
-[Changes](Changes "wikilink") section for more details, and this section
-will be removed soon.
-
-Sketches (applets) often have trouble once exported that will cause
-errors in a browser. -->
-
-To figure out what your problem is, you should first check the Java (not
-JavaScript!) console. On Windows, right-click the coffee cup at the
-right of the task bar, and select "Open Console". On Mac OS X, go to
-Applications → Utilities → Console.app and see what the last few error
-messages were.
-
-<!--
-
-#### Flicker
-
-Approaching 2011, Java support in most browsers (and on Mac OS X) went
-into serious decline. Browser makers have been going backwards in their
-support for Java applets, so high-framerate work like Processing has
-become almost unusable in many cases. The result is a self-fulfilling
-"Java sucks in the browser" argument. It's especially pronounced on
-64-bit versions of browsers.
-
-With the Processing 2.0 release, and Apple's most recent Java update,
-we'll have some of these issues fixed, but we're really, really getting
-screwed by the browser makers, most of whom hate Java applets and are
-disinclined to make fixes. You can also see the issues in non-Processing
-Java applets that use animations with a high framerate or a lot of
-interactivity. (Lower framerate, non-continuous animations, and others
-have less trouble.)
-
-If you're experiencing flicker in your browser, look at some [older
-examples](http://processing.org/exhibition/curated_page_1.html) of
-Processing work that was completely flicker-free on machines that were
-10x slower and underpowered. If those sketches work properly, and a more
-recent sketch does not, please file a bug. Otherwise, it's something
-that's quite out of our control.
-
-#### Security Issues
-
-Security issues are frequent went exporting to the web. Java applets
-aren't allowed to do things like the following:
-
--   Applets cannot open or write to files on the local machine. So
-    things like saveFrame() will cause an error when run from an applet.
-    To read files, make sure that you use "Add File..." to add the file
-    to your sketch (or place it in the data folder yourself) so that it
-    will be included when exported. Then, only use functions like
-    loadStrings(), loadImage(), openStream(), etc. to read data from
-    your file.
-
--   Applets may not connect to servers other than the one from which
-    they came. If you need to redirect things from another server, you
-    can write a short script that will do it, understanding the possible
-    security consequences for your own machine.
-
--   Applets are also not allowed to do things like capture video or
-    audio. You don't want a malicious applet that turns on your webcam
-    and starts sending things back to their server.
--->
 
 #### Other Common Problems
 
@@ -285,37 +184,9 @@ aren't allowed to do things like the following:
     not even visible (the default on Windows), so you don't know whether
     it's upper or lower case.
 
-<!-- -   Your browser may be using an old version of an applet. Unfortunately
-    it's often difficult to get your browser to flush its cache. You may
-    need to quit all instances of the browser, use alt-reload (or ctrl
-    or shift or option, who knows) to get the new version to show up. On
-    Windows, clicking the Java coffee cup at the right of the task bar
-    can bring up a control panel that will let you flush the Java cache
-    too. This is different across all platforms, but if someone wants to
-    write a good explanation for any platform they're familiar with,
-    please post on the [forum](http://forum.processing.org/) area of the
-    site and we'll add it to the FAQ.
-
-#### Libraries
-
-Some libraries simply don't work with the Web (at least not for now):
-
--   ~~You cannot use the OpenGL library from the Web.~~([Bug
-    166](http://dev.processing.org/bugs/show_bug.cgi?id=166)) As of
-    revision 0113, it's possible for applets that use the OPENGL
-    renderer setting to run from the Web. As of the 2.0 alpha releases,
-    JOGL support is very up and down, and it's not clear if the final
-    version of 2.0 will support OpenGL applets or not.
-
--   ~~The video library (both Capture and Movie) cannot be used on the
-    Web.~~ As of release 0115, it's possible to play back movies via the
-    Web, however you still cannot capture video without a signed applet
-    (see above).
--->
-
 ### Out Of Memory Errors (java.lang.OutOfMemoryError)
 
-If you get a OutOfMemoryError while running your program, use the
+If you get an `OutOfMemoryError` while running your program, use the
 Preferences window to increase the amount of available memory. Check the
 box next to "Increase maximum available memory" and enter an amount.
 
@@ -340,18 +211,22 @@ you'll get error messages.
 If this message appears after you hit Run, then you're trying to use
 more memory than the machine has installed:
 
-`Error occurred during initialization of VM`\
-`Could not reserve enough space for object heap`
+```
+Error occurred during initialization of VM
+Could not reserve enough space for object heap
+```
 
 The following messages mean that you're trying to use more memory than
 the Operating System allows (regardless of how much RAM you have):
 
-`Invalid maximum heap size: -Xmx5000m`\
-`Could not create the Java virtual machine.`
+```
+Invalid maximum heap size: -Xmx5000m
+Could not create the Java virtual machine.
 
-`Invalid maximum heap size: -Xmx5g`\
-`The specified size exceeds the maximum representable size.`\
-`Could not create the Java virtual machine.`
+Invalid maximum heap size: -Xmx5g
+The specified size exceeds the maximum representable size.
+Could not create the Java virtual machine.
+```
 
 On Windows with 1G of RAM, the limit seems to be in the neighborhood of
 1.5GB. Mac OS X and Linux seem to allow up to just shy of 4GB, depending
@@ -379,19 +254,18 @@ be more clever about how to deal with the limitations.
 To check the amount of memory that's used so far, or how much is
 available, use Java's Runtime object:
 
-`// The amount of memory allocated so far (usually the -Xms setting)`\
-`long allocated = Runtime.getRuntime().totalMemory();`
+```
+// The amount of memory allocated so far (usually the -Xms setting)
+long allocated = Runtime.getRuntime().totalMemory();
 
-`// Free memory out of the amount allocated (value above minus used)`\
-`long free = Runtime.getRuntime().freeMemory();`
+// Free memory out of the amount allocated (value above minus used)
+long free = Runtime.getRuntime().freeMemory();
 
-`// The maximum amount of memory that can eventually be consumed`\
-`// by this application. This is the value set by the Preferences`\
-`// dialog box to increase the memory settings for an application.`\
-`long maximum = Runtime.getRuntime().maxMemory();`
-
-There are also some known bugs that eat memory that can be found in the
-[bugs](http://dev.processing.org/bugs/) database.
+// The maximum amount of memory that can eventually be consumed
+// by this application. This is the value set by the Preferences
+// dialog box to increase the memory settings for an application.
+long maximum = Runtime.getRuntime().maxMemory();
+```
 
 ### Why don't these Strings equal?
 
@@ -568,21 +442,15 @@ void keyPressed() {
   
 ```
 
--   An UnsupportedClassVersionError means that you're using code that was compiled for a later version of Java than is supported by Processing. As of the 2.0 releases, Processing supports Java 1.6. A message like `java.lang.UnsupportedClassVersionError: (Unsupported major.minor version 51.0)` means that the code was compiled for Java 1.7, which is not currently
+-   An UnsupportedClassVersionError means that you're using code that was compiled for a later version of Java than is supported by Processing. As of the 3.0 releases, Processing supports Java 1.8. A message like `java.lang.UnsupportedClassVersionError: (Unsupported major.minor version 53.0)` means that the code was compiled for Java 1.9, which is not currently
 used with Processing.
 
--   Any code that accesses the pixels[] array should be placed inside
-    loadPixels() and updatePixels(). This can be confusing because it
+-   Any code that accesses the `pixels[]` array should be placed inside
+    `loadPixels()` and `updatePixels()`. This can be confusing because it
     was not required in older code, i.e. with some alpha/beta releases
     in the 1.0 series. A complete description can be found in the
     reference for the
     [pixels](http://processing.org/reference/pixels.html) array.
-
--   Unless you know what you're doing, *you should not have a method in
-    your sketch that's called run()* (with no parameters, at least).
-    This will break your sketch. Unfortunately, we can't explicitly
-    disallow it, because some advanced programmers may need to write
-    their own run().
 
 -   *Why doesn't saveFrame (or saveStrings or saveBytes) write things to
     the data folder?* All saveXxxx() functions use the path to the
@@ -599,13 +467,10 @@ used with Processing.
     images with alpha, all fonts) are displayed in P3D and OpenGL based
     on their drawing order. This creates some annoying effects like
     making things opaque if they're drawn out of order with objects
-    above or beneath them. This is simply how most 3D rendering works,
-    but is something that we'd like to hide from users in the future. As
-    of revision 0114, the situation can be improved by adding
-    `hint(ENABLE_DEPTH_SORT)` to setup(). However, the implementation is
-    far from perfect. It may improve things or it may not, better
-    support will arrive in a future release. ([Bug
-    176](http://dev.processing.org/bugs/show_bug.cgi?id=176))
+    above or beneath them. This is simply how most 3D rendering works. 
+    To improve appearance, add `hint(ENABLE_DEPTH_SORT)` to `setup()`. 
+    We don't enable this by default because it would make *all* sketches
+    slower, not just ones that need it.
 
 -   Names of sketches cannot start with a number, or have spaces inside.
     This is mostly because of a restriction on the naming of Java
@@ -620,8 +485,6 @@ used with Processing.
     function called mousepressed(), it won't be called when mouse events
     occur, because it needs the capital P on 'pressed'.
 
--   On Mac OS X, the error message: `## Component Manager: attempting to find symbols in a component alias of type (regR/carP/x!bt)` is not something from Processing, it is a bug in Roxio Toast 5.2's Video CD Support extension. To suppress the messages, move "Toast Video CD Support.qtx" out of /Library/QuickTime (at least until you need to do Video CD work).
-
 -   On Windows, sometimes your programs will run in a window that has a
     Java coffee cup icon, instead of the usual Processing icon. This
     simply means that the application is being run outside of Processing
@@ -629,14 +492,12 @@ used with Processing.
     multiple source code files (more than one tab), or extra code files
     in the 'code' folder are employed.
 
--   PSound has been removed as of release 0112. Getting sound to work
-    with Java is a total headache, and therefore something better left
-    to a
-    [library](http://processing.org/reference/libraries/index.html). We
-    recommend using the Minim library.
+-   To use Sound, install the Sound Library via Sketch > Add Library... > Sound. 
+    The ancient `PSound` class no longer exists, and Minim 
+    (the library used in 2.x) is no longer maintained and not included in Processing 3.
 
--   As of release 0116, Processing sketches have a default frameRate
-    setting of 60. This prevents sketches from needlessly running too
+-   Processing sketches have a default frameRate setting of 60. 
+    This prevents sketches from needlessly running too
     fast and throttling the CPU. However, this is only the "maximum"
     frame rate, if a lot of computation is in the code, the sketch will
     attempt to use as much CPU as is available. On Windows, this can
@@ -647,7 +508,7 @@ used with Processing.
     applications so they can breathe. For other applications, you may
     have to set the frameRate() lower, or use a longer delay().
 
--   If your sketch is based on "Java mode", where you explicitly say
+-   If your sketch is based on Java Mode, where you explicitly say
     that the class extends PApplet, then the preprocessor assumes that
     you know what you're doing. You'll have to make sure that your code
     is named properly. This means that if you have "public class PooTime
@@ -672,13 +533,11 @@ Some things are out of our control, or not actually bugs:
     scroll properly? There's not much we can do. This is a java issue
     which happens on most platforms. To get around it, you can organize
     your sketches into subfolders which will appear as submenus (be sure
-    to quit before reorganizing, and then restart when finished). ([Bug
-    391](http://dev.processing.org/bugs/show_bug.cgi?id=391))
+    to quit before reorganizing, and then restart when finished).
 
 -   If you're seeing a sun.dc.pr.PRException, it's because you're trying
     to draw something that's waaaaay off screen (like an x coordinate of
-    -100,000 or something nutty like that). ([Bug
-    104](http://dev.processing.org/bugs/show_bug.cgi?id=104))
+    -100,000 or something nutty like that).
 
 #### Windows
 
@@ -695,30 +554,10 @@ Some things are out of our control, or not actually bugs:
 
 -   Create Font sometimes crashes on Windows, bringing down the whole
     environment. This seems to be a Java bug, because it's not a Java
-    exception, but a full crash. ([Bug
-    99](http://dev.processing.org/bugs/show_bug.cgi?id=99)).
+    exception, but a full crash.
 
--   An error starting with "hs\_err\_pid10XX.txt" sometimes shows up.
-    This is something within the Sun's Java VM that we can't fix. It's
-    not clear what the problem is, but it seems to have shown up with
-    Java 1.4.
-
-#### Mac OS X
-
--   An error that reads something like
-
-`2005-05-19 14:20:44.209 java[875] _initWithWindowNumber: error creating graphics ctxt object for ctxt:72059, window:26969 `
-
-is a known bug in Apple's Java implementation. ([Bug
-53](http://dev.processing.org/bugs/show_bug.cgi?id=53))
-
--   Sometimes something like the following will come up:
-
-`*** malloc[438]: Deallocation of a pointer not malloced: 0xffffffff; This could be a double free(), or free() called with the middle of an allocated block; Try setting environment variable MallocHelp to see tools to help debug`
-
-it seems to be a bug in Apple's OS X Java. It doesn't appear to hurt
-anything but there also doesn't appear to be anything we can do to fix
-it. ([Bug 52](http://dev.processing.org/bugs/show_bug.cgi?id=52))
+-   Hard crashses that write `hs_err_pid10XX.txt` files are errors inside
+    the Java VM, and often something that's out of our control.
 
 #### Linux
 
