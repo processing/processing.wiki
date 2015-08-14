@@ -49,7 +49,7 @@ void keyPressed() {
 
 - **Applet is gone** — Java's `java.awt.Applet` is no longer the base class used by `PApplet`, so any sketches that make use of Applet-specific methods (or assume that a `PApplet` is a Java AWT `Component` object) will need to be rewritten.
 
-- **You only smooth once** - `smooth()` and `noSmooth()` can only be used in `setup()`, and only once per sketch. Note that `smooth()` has enabled by default since 2.x, so it's unlikely you'll need it anyway.
+- **You only smooth once** — `smooth()` and `noSmooth()` can only be used in `setup()`, and only once per sketch. Note that `smooth()` has enabled by default since 2.x, so it's unlikely you'll need it anyway.
 
 
 
