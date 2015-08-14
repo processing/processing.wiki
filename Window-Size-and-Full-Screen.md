@@ -1,7 +1,7 @@
 > This page is for Processing 2, and covers things that have vastly improved in Processing 3. If you're interested in this information, use Processing 3 instead! 
 > This page will be updated someday when we have a moment.
----
 
+---
 
 This page covers window sizing with sketches as well as Present (full
 screen) mode. In Processing 2.0 (starting with alpha 6), there are
