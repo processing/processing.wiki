@@ -30,6 +30,23 @@ This page lists the most important changes between Processing 3 for people who a
 
 ### Things That May Break Your 2.x Sketches
 
+- Do not use variables in `size()` - This time we really mean it. We've been saying that `size()` must be the first line in setup [since at least 2004],(https://web.archive.org/web/20040415021218/http://processing.org/reference/size_.html) and that using variables instead of numbers will cause problems [since 2006](https://web.archive.org/web/20060108200811/http://processing.org/reference/size_.html), and finally "don't do it" in 2009, but now the chickens have come home to roost. In the past, the `size()` function was implemented by doing backflips behind the scenes. Those backflips made things very fragile, introduced cross-platform quirks that have consumed too many of my weekends, and prevented us from making wholesale performance improvements to the rendering system (higher performance, better full screen support, etc). **But despair not!** If you must change the size of your sketch, use `surface.setSize(w, h)` which is the one and only (safe) way to alter your sketch's size. A short demo that's both resizable *and* gives you a random sketch window size whenever you hit a key:
+``` {.processing}
+void setup() {
+  size(400, 400);
+  surface.setResizable(true);
+}
+
+void draw() {
+  background(255);
+  line(100, 100, width-100, height-100);
+}
+
+void keyPressed() {
+  surface.setSize(round(random(100, 500)), round(random(100, 500)));
+}
+```
+
 - **Applet is gone** — Java's `java.awt.Applet` is no longer the base class used by `PApplet`, so any sketches that make use of Applet-specific methods (or assume that a `PApplet` is a Java AWT `Component` object) will need to be rewritten.
 
 - `smooth()` and `noSmooth()` can only be used in `setup()`, and only once per sketch. (Note that `smooth()` has enabled by default since 2.x, so it's rarely needed.)
