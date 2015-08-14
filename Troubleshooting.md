@@ -4,7 +4,7 @@ Having a problem? Hopefully the information on this page will help.
 
 *I know you're excited, but please avoid the urge to just e-mail us!*
 especially sending mail to Ben or Casey directly. This includes sending
-us "Private Messages" on the [Forum](http://forum.processing.org/) (we
+"Private Messages" on the [Forum](http://forum.processing.org/) (we
 have to ignore these, sorry). While you may prefer the privacy of a
 personal message, it's much quicker for you to write to the forum, where
 you'll find all sorts of helpful people who are also often at all hours
@@ -12,34 +12,42 @@ of the night. If you e-mail us directly, we'll either not respond or
 just ask you to use the forum anyway.
 
 *We spend a lot of our time helping people with Processing, so reading
-and following these instructions means that you respect our time and
-don't want to waste it.*
+and following these instructions is a way to respect our time 
+so we can focus on helping the community at large.*
 
-First, read through this page and maybe the [Supported
-Platforms](Supported Platforms "wikilink") page too in case it's
-something specific to your operating system (or your Java installation).
+First, read through this page. 
 
-Second, search the [bug
+Second, also check the [Supported Platforms](Supported Platforms "wikilink") page 
+in case it's something specific to your operating system.
+
+Third, search the [bug
 database](https://github.com/processing/processing/issues?state=open) to
-see if your problem has already been reported. Most often, this will
-contain background on the problem, a workaround, or hopefully a bit
-about its status. The bugs database is unfortunately incomplete so it
-doesn't cover everything, but it will get better with time.
+see if your problem has already been reported. 
 
 If you don't find your bug, enter it as a new bug in the database, this
 will help us keep track of the issue.
 
 When reporting please include information about
 
-1.  the revision number (i.e. 1.5.1)
-2.  the operating system you're using (Windows, Mac, Linux, etc.), and
-    on what kind of hardware
-3.  a copy of the smallest possible piece of code that will produce the
-    error you're having trouble with
-4.  details of the error, either the red spew that you see in the
-    console, or the last few lines from the files stdout.txt or
-    stderr.txt from the 'lib' folder.
+1.  The version number (i.e. 3.0 beta 4)
+2.  The operating system you're using (Windows, Mac, Linux, etc.), 
+    and on what kind of hardware
+3.  A copy of the smallest possible piece of code that will produce the error
+4.  Details of the error, like the red spew that you see in the console.
 
+For best results:
+
+* One issue per report! Each issue should be one... issue. It's not a point-by-point 
+  letter for the development team. If you have multiple issues, file them separately.
+  If multiple issues are in one report, it'll be closed.
+* Write a useful title for the report. "Processing broken" or "visual problem" 
+  are dreadful titles. (You're writing a report, so we know you think Processing
+  is broken. And Processing is used to make visual things, so nearly *all* 
+  problems are "visual" problems.
+* The people receiving this report work on Processing in their free time because
+  they think it's important for the community. Berating or insulting them is 
+  obnoxious, demotivating, and a good way ensure that your report is ignored. 
+  
 For stranger errors during compile time, you can also look inside the
 build folder which contains an intermediate (translated into Java)
 version of your code. The build folder will be located inside a
