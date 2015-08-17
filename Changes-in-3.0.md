@@ -94,10 +94,16 @@ Some Libraries, and *all* Modes and Tools will need to be updated to be compatib
 
 - Modes and Tools need slight modifications because much of the UI code for Processing has moved from the `processing.app` package (which had grown unmanageably large) into `processing.app.ui`. This doesn't give us perfect separate of UI and non-UI code, but it's a helpful step in the right direction. 
 
-- Several of the utility functions from `Base` have moved into a class called `Util`, because `Base` was getting enormous. It still is enormous, but it's now a wee bit more reasonable.
+- Several of the (static) utility functions from `Base` have moved into classes called `Util`, `Messages`, and `Platform` because `Base` was getting enormous. (It still is enormous, but it's now a wee bit more reasonable.) Since enough other things are breaking in 3.0, we're not including accessors for the deprecated version of the functions, just making a clean break. Common changes will include:
+  - `Base.isMacOS()` or `Base.isWindows()` becomes `Platform.isMacOS()` and `Platform.isWindows()` (sensible, right?)
+  - `Base.showWarning()` becomes `Messages.showWarning()`
+  - `Base.log()` becomes `Messages.log()`
+  - A good rule of thumb is that if there are platform-specific qualities to it, it's probably in `Platform`. If it's a message (whether a dialog box or a log file), it's probably in `Messages`. And all those file utilities are in that `Util` class.
 
-- Modes (and some Tools) will also need to be updated based on the major UI changes in 3.0. The default “Java” Mode is now completely separate from the rest of the code, so it's a decent model for understanding how to use the new `EditorButton` classes and similar. If your Mode subclasses `JavaMode`, you'll want to check out how Android does this and how it imports the necessary classes from the Java Mode, since they're no longer on the default `CLASSPATH`.
+- Modes (and some Tools) will also need to be updated based on the major UI changes in 3.0. The default “Java” Mode is now completely separate from the rest of the code, so it's a decent model for understanding how to use the new `EditorButton` classes and similar. If your Mode subclasses `JavaMode`, you'll want to check out how [Android Mode](https://github.com/processing/processing-android) does this and how it imports the necessary classes from the Java Mode, since they're no longer on the default `CLASSPATH`.
 
 - The 2.0 and 3.0 lists of Libraries, Modes, and Tools are stored separately, so it's possible to maintain both versions, if you'd like to do so. Users also have the ability to use separate sketchbooks for 2.x and 3.x versions of Processing, so they can have separate versions installed while the transition happens.
 
-- Library authors, now is the time to reduce your reliance on AWT! In 3.0, we're moving away from AWT in a big way. Any library features that require AWT should be treated with suspicion. Modes and Tools can still use AWT, but the OpenGL renderers (`P2D` and `P3D`) and the upcoming `FX2D` renderer don't use AWT at all. (This is one reason we built the `processing.event` classes, and have been removing spurious AWT usage from the core API, documentation, and examples.) 
+- Library authors, now is the time to reduce your reliance on AWT! In 3.0, we're moving away from AWT in a big way ([here's why](https://github.com/processing/processing/tree/master/core)). Any library features that require AWT should be treated with suspicion. Modes and Tools can still use AWT, but the OpenGL renderers (`P2D` and `P3D`) and the upcoming `FX2D` renderer don't use AWT at all. 
+  - This is one reason we built the `processing.event` classes in 2.x, and have been removing spurious AWT usage from the core API, documentation, and examples.) 
+  - The other reason is that we can't rely on AWT features when targeting JavaScript or Android, so it was encouraging bad habits.
