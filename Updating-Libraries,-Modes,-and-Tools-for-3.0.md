@@ -1,1 +1,0 @@
-This is a page about how to update contributions.
