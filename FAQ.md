@@ -75,6 +75,8 @@ You can distribute your sketches all you want, and commercial projects are just 
 
 #### What's with the version numbers?
 
+An "alpha" release means we're still breaking things. A "beta" release means that the API is locked up for the final, but not all the bugs are necessarily worked out. Beta also means that we think it's stable enough for day-to-day use, and clearly better than the previous release. For instance, we believe the 3.0 beta releases to be in better shape and have fewer bugs than the 2.2.1 release that's well over a year old. 
+
 Releases prior to 1.0 were numbered with four digits. Revision 0069 was the last alpha release, revision 0085 was the first "beta" release, and revision 0161 was the last beta. Under the old numbering system, release 1.0 is 0162. With the 2.0 series, we've mostly dispensed with using the revision numbers to avoid confusion.
 
 #### Why is it called “Processing”?
