@@ -90,7 +90,8 @@ void keyPressed() {
 
 Some Libraries, and *all* Modes and Tools will need to be updated to be compatible with 3.0. We'll be expanding this documentation to cover those changes and doing our best to support authors of these contributions through the changes. 
 
-- Library changes will primarily be where 1) assumptions were made about `PApplet` being a subclass of `Applet` (and `Component`), or 2) relying on AWT-specific features in `processing.core`. More about the changes to core can be found [here](https://github.com/processing/processing/tree/master/core).
+- For the vast majority of authors, the changes are quite simple, and involve class name or package changes inside `processing.app`. 
+  - The exception is any Library where 1) assumptions were made about `PApplet` being a subclass of `Applet` (and `Component`), or 2) relied on AWT-specific features in `processing.core`. More about the changes to core can be found [here](https://github.com/processing/processing/tree/master/core).
 
 - Modes and Tools need slight modifications because much of the UI code for Processing has moved from the `processing.app` package (which had grown unmanageably large) into `processing.app.ui`. This doesn't give us perfect separate of UI and non-UI code, but it's a helpful step in the right direction. 
 
