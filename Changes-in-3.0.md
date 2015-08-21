@@ -51,6 +51,7 @@ void keyPressed() {
 
 - **You only smooth once** — `smooth()` and `noSmooth()` can only be used in `setup()`, and only once per sketch. Note that `smooth()` has enabled by default since 2.x, so it's unlikely you'll need it anyway.
 
+For the curious or insomniac, [this document](https://github.com/processing/processing/blob/master/core/README.md) has the technical details about why these changes were made.
 
 
 ### New
