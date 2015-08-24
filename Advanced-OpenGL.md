@@ -343,6 +343,7 @@ void setup() {
 ```
 * When working with profiles 3 and 4, you can subclass the PShader class to implement your own custom geometry and tessellation shaders, to see how to do this take a look at the sample code available in [this repo](https://github.com/codeanticode/pshader-experiments), particularly [SphereSubdivGS](https://github.com/codeanticode/pshader-experiments/blob/master/SphereSubdivGS/GeometryShader.pde), [SphereTess](https://github.com/codeanticode/pshader-experiments/blob/master/SphereTess/TessellationShader.pde), and [TerrainTess](https://github.com/codeanticode/pshader-experiments/blob/master/TerrainTess/GL4Shader.pde).
 
+Processing 2.x and 1.x
+----------------------
 
-
-
+We no longer support these versions, but in case you are stuck with some OpenGL code in Processing 2.x and 1.x, maybe [Advanced-OpenGL-in-Processing-2.x-and-1.x this section] can help.
