@@ -49,7 +49,9 @@ The reason for this seemingly puzzling approach is to optimize performance when 
 Processing 3.x
 --------------
 
-In Processing 3 we upgraded to JOGL [2.3.1](http://jogamp.org/wiki/index.php/Release_2.3.1), which introduced some [API changes](http://jogamp.org/deployment/v2.3.1/archive/API-Changes/semver-jogl-2.3.0-2.3.1.txt), but most importantly, we completely removed support for the fixed-function pipeline. What does this mean? Basically, you won't be able to use any of the old immediate mode GL calls such as glBegin(), glEnd(), and glVertex(), as well as the geometry transformations (glTranslate, glRotate, glScale) and lighting API.
+In Processing 3 we upgraded to JOGL [2.3.1](http://jogamp.org/wiki/index.php/Release_2.3.1), which introduced some [API changes](http://jogamp.org/deployment/v2.3.1/archive/API-Changes/semver-jogl-2.3.0-2.3.1.txt), but most importantly, we completely removed support for the fixed-function pipeline in 3.0 beta 5. What does this mean? Basically, you won't be able to use any of the old immediate mode GL calls such as glBegin(), glEnd(), and glVertex(), as well as the geometry transformations (glTranslate, glRotate, glScale) and lighting API. In addition to that, you will need to provide your own GLSL shaders implementing the rendering on the GPU. Since this change will surely break any Processing sketch that relies on the immediate mode functions, a brief explanation of the rationale behind it is in order. First of all, the immediate mode [was deprecated from OpenGL back in 2008](https://www.opengl.org/wiki/History_of_OpenGL#Deprecation_Model), but we were able to continue to expose through the [profile mechanism in JOGL]((http://jogamp.org/jogl/doc/Overview-OpenGL-Evolution-And-JOGL.html). Over the past years, this gave us a way to support new functionality, like shaders and custom vertex attributes, while preserving to some degree compatibility with older sketches. With the widespread adoption of OpenGL on the Web and mobile through WebGL and OpenGL ES, and both skipping immediate mode and adopting GLSL shaders and the programmable-pipeline from the start, it became anachronistic to keep supporting the fixed-function pipeline, and even an obstacle to simplify graphics programming across multiple devices and platforms.
+
+This section of the wiki is not meant to explain how the programmable-pipeline and GLSL shaders work, as there are many [excellent online resources](http://learnopengl.com/) about this topic, but below you have a Processing sketch for beta 5+ that uses low-level GL calls to render a simple object with GLSL shaders and Vertex Buffer Objects (VBOs). Note that any use of GL functions needs to happen between the beginPGL()/endGL() calls, through the corresponding JOGL interface object exposing the desired profile.
 
 ```java
 import java.nio.ByteBuffer;
@@ -288,6 +290,8 @@ IntBuffer allocateDirectIntBuffer(int n) {
 }
 ```
 
+Since now the shaders must to be provided explicitly, below you have the code for the vertex and fragment shaders used in this example:
+
 ```glsl
 #version 150
 
@@ -320,266 +324,25 @@ void main() {
 }
 ```
 
-. Most noticeably, the package `javax.media` was replaced by `com.jogamp`. All the previous examples for 2.x should work in Processing 3.x after making that change.
+A few additional notes:
 
-
-Processing 2.x
---------------
-
-The OpenGL renderer in Processing 2 uses JOGL 2, which introduced the concept of [profiles](http://jogamp.org/jogl/doc/Overview-OpenGL-Evolution-And-JOGL.html) to access different versions of the GL API. The GL2 profile is probably the one you want to use if you were working with low-level GL in Processing 1.x, since it offers backwards compatibility with Open GL 1.x (i.e.: fixed function pipeline), while supporting shaders and other more recent functionality. 
-
-
-Advanced Example
-----------------
-
-To access the GL2 profile, you would do:
+* You must include the #version preprocessor directive as the first line of your GLSL code, indicating what version of the GLSL language you are using. This version must match the OpenGL profile selected by Processing, which by default is [GL2ES](https://jogamp.org/deployment/v2.2.4/javadoc/jogl/javadoc/javax/media/opengl/GL2ES2.html) -essentially the intersection between the GL2 and GLES2 APIs.
+* You can use the [PShader](https://processing.org/reference/PShader.html) class as a helper to handle the tedious aspects of loading and compiling your GLSL code. The shader needs to be bound/unbound as shown in the example so it does render the geometry as expected. You can also use low-level GL calls to load the shader code and to compile it into the corresponding GL shader objects. JOGL's [utility classes](https://jogamp.org/deployment/jogamp-next/javadoc/jogl/javadoc/com/jogamp/opengl/util/glsl/ShaderCode.html) can be used as well.
+* Geometry transformations and lighting configuration defined with Processing calls (i.e: [translate()](https://processing.org/reference/translate_.html), [lights()](https://processing.org/reference/lights_.html)) will be automatically passed over the the GLSL shader when loading it loadShader(), provided that the uniforms inside the shader code follow certain naming conventions, which are detailed in [this tutorial](https://processing.org/tutorials/pshader/). If the shader is initialized manually, you will need to handle all the geometry transformation math yourself.
+* Processing by default creates a GL2ES2 profile, but if you need more advanced functionality available in higher profiles -and they are supported by your OpenGL driver- you can explicitly request profiles 3 and 4 by using the [settings()](https://processing.org/reference/settings_.html) function:
 
 ```java
-PGraphicsOpenGL pg = (PGraphicsOpenGL)g;
-PGL pgl = beginPGL();  
-gl2 = ((PJOGL)pgl).gl.getGL2();
-```
-
-You need to enclose the GL calls between beginPGL() and endPGL():
-
-```java
-import com.jogamp.opengl.GL2;  // Processing 3
-//import javax.media.opengl.GL2;  // Processing 2
- 
-float a;
-
-PGraphicsOpenGL pg; 
-PGL pgl;
-GL2 gl;
-
-float[] projMatrix;
-float[] mvMatrix;
- 
-void setup() {
-  size(800, 600, P3D);
-  projMatrix = new float[16];
-  mvMatrix = new float[16]; 
+void settings() {
+  size(400, 400, P3D);
+  PJOGL.profile = 4;
 }
- 
-void draw() {
-  background(255);
- 
-  pg = (PGraphicsOpenGL) g;
-  pgl = beginPGL();  
-  gl = ((PJOGL) pgl).gl.getGL2();
-  
-  copyMatrices();  
-  // Do some things with gl.xxx functions here.
-  // For example, the program above is translated into:
-  gl.glColor4f(0.7, 0.7, 0.7, 0.8);
-  gl.glTranslatef(width/2, height/2, 0);
-  gl.glRotatef(a, 1, 0, 0);
-  gl.glRotatef(a*2, 0, 1, 0);
-  gl.glRectf(-200, -200, 200, 200);
-  gl.glRotatef(90, 1, 0, 0);
-  gl.glRectf(-200, -200, 200, 200);
- 
-  endPGL();
- 
-  a += 0.5;
-}
-
-// Copies the current projection and modelview matrices from Processing to OpenGL.
-// It needs to be done explicitly, otherwise GL will use identity matrices by default!
-void copyMatrices() {
-  PGraphicsOpenGL pg = (PGraphicsOpenGL) g;
- 
-  gl.glMatrixMode(GL2.GL_PROJECTION);
-  projMatrix[0] = pg.projection.m00;
-  projMatrix[1] = pg.projection.m10;
-  projMatrix[2] = pg.projection.m20;
-  projMatrix[3] = pg.projection.m30;
- 
-  projMatrix[4] = pg.projection.m01;
-  projMatrix[5] = pg.projection.m11;
-  projMatrix[6] = pg.projection.m21;
-  projMatrix[7] = pg.projection.m31;
- 
-  projMatrix[8] = pg.projection.m02;
-  projMatrix[9] = pg.projection.m12;
-  projMatrix[10] = pg.projection.m22;
-  projMatrix[11] = pg.projection.m32;
- 
-  projMatrix[12] = pg.projection.m03;
-  projMatrix[13] = pg.projection.m13;
-  projMatrix[14] = pg.projection.m23;
-  projMatrix[15] = pg.projection.m33;
- 
-  gl.glLoadMatrixf(projMatrix, 0);
- 
-  gl.glMatrixMode(GL2.GL_MODELVIEW);
-  mvMatrix[0] = pg.modelview.m00;
-  mvMatrix[1] = pg.modelview.m10;
-  mvMatrix[2] = pg.modelview.m20;
-  mvMatrix[3] = pg.modelview.m30;
- 
-  mvMatrix[4] = pg.modelview.m01;
-  mvMatrix[5] = pg.modelview.m11;
-  mvMatrix[6] = pg.modelview.m21;
-  mvMatrix[7] = pg.modelview.m31;
- 
-  mvMatrix[8] = pg.modelview.m02;
-  mvMatrix[9] = pg.modelview.m12;
-  mvMatrix[10] = pg.modelview.m22;
-  mvMatrix[11] = pg.modelview.m32;
- 
-  mvMatrix[12] = pg.modelview.m03;
-  mvMatrix[13] = pg.modelview.m13;
-  mvMatrix[14] = pg.modelview.m23;
-  mvMatrix[15] = pg.modelview.m33;
-  gl.glLoadMatrixf(mvMatrix, 0);
-}
-```
-
-Render a Million Points
------------------------
-
-Below you have a slightly more advanced example to render 1,000,000 points using Vertex Arrays.
-
-```java 
-import com.jogamp.opengl.GL2;  // Processing 3
-//import javax.media.opengl.GL2;  // Processing 2
-import java.nio.*;
- 
-// let's try 1,000,000 points
-int numPoints = 1000000;
- 
-// pan, zoom and rotate
-float tx = 0, ty = 0;
-float sc = 1;
-float a = 0.0;
- 
-FloatBuffer vbuffer;
-FloatBuffer cbuffer;
-float[] projMatrix;
-float[] mvMatrix;
- 
-PGraphicsOpenGL pg; 
-PGL pgl;
-GL2 gl2;
 
 void setup() {
-  size(displayWidth/2, displayHeight/2, P3D); 
- 
-  pg = (PGraphicsOpenGL)g;
-  pgl = beginPGL();  
-  gl2 = ((PJOGL)pgl).gl.getGL2();
- 
-  int vSize = (numPoints * 2);
-  int cSize = (numPoints * 3);
-  vSize = vSize << 2;
-  cSize = cSize << 2;
- 
-  vbuffer = ByteBuffer.allocateDirect(vSize).order(ByteOrder.nativeOrder()).asFloatBuffer();
-  cbuffer = ByteBuffer.allocateDirect(cSize).order(ByteOrder.nativeOrder()).asFloatBuffer();
-  for (int i = 0; i < numPoints; i++) {
-    // random x,y
-    vbuffer.put(random(width));
-    vbuffer.put(random(height));
-    // random r,g,b
-    cbuffer.put(random(1.0));
-    cbuffer.put(random(1.0));
-    cbuffer.put(random(1.0));
-  }
-  vbuffer.rewind();
-  cbuffer.rewind();
- 
-  gl2.glEnableClientState(GL2.GL_VERTEX_ARRAY);
-  gl2.glVertexPointer(2, GL2.GL_FLOAT, 0, vbuffer);
- 
-  gl2.glEnableClientState(GL2.GL_COLOR_ARRAY);
-  gl2.glColorPointer(3, GL2.GL_FLOAT, 0, cbuffer);
- 
-  pg.endPGL();
- 
-  projMatrix = new float[16];
-  mvMatrix = new float[16]; 
-}
- 
-void draw() {
-  background(0);
- 
-  pgl = beginPGL();  
-  gl2 = ((PJOGL)pgl).gl.getGL2();
- 
-  copyMatrices();
- 
-  gl2.glPushMatrix();
-  gl2.glTranslatef(width/2, height/2, 0);
-  gl2.glScalef(sc,sc,sc);
-  gl2.glRotatef(a, 0.0, 0.0, 1.0);
-  gl2.glTranslatef(-width/2, -height/2, 0);
-  gl2.glTranslatef(tx,ty, 0);
- 
-  gl2.glPointSize(2.0);
- 
-  gl2.glDrawArrays(GL2.GL_POINTS, 0, numPoints);
- 
-  gl2.glPopMatrix();
- 
-  endPGL();
-}
- 
-void mouseDragged() {
-  float dx = (mouseX - pmouseX) / sc;
-  float dy = (mouseY - pmouseY) / sc;
-  float angle = radians(-a);
-  float rx = cos(angle)*dx - sin(angle)*dy;
-  float ry = sin(angle)*dx + cos(angle)*dy;
-  tx += rx;
-  ty += ry;
-}
-
-void copyMatrices() {
-  gl2.glMatrixMode(GL2.GL_PROJECTION);
-  
-  projMatrix[0] = pg.projection.m00;
-  projMatrix[1] = pg.projection.m10;
-  projMatrix[2] = pg.projection.m20;
-  projMatrix[3] = pg.projection.m30;
- 
-  projMatrix[4] = pg.projection.m01;
-  projMatrix[5] = pg.projection.m11;
-  projMatrix[6] = pg.projection.m21;
-  projMatrix[7] = pg.projection.m31;
- 
-  projMatrix[8] = pg.projection.m02;
-  projMatrix[9] = pg.projection.m12;
-  projMatrix[10] = pg.projection.m22;
-  projMatrix[11] = pg.projection.m32;
- 
-  projMatrix[12] = pg.projection.m03;
-  projMatrix[13] = pg.projection.m13;
-  projMatrix[14] = pg.projection.m23;
-  projMatrix[15] = pg.projection.m33;
- 
-  gl2.glLoadMatrixf(projMatrix, 0);
- 
-  gl2.glMatrixMode(GL2.GL_MODELVIEW);
-  mvMatrix[0] = pg.modelview.m00;
-  mvMatrix[1] = pg.modelview.m10;
-  mvMatrix[2] = pg.modelview.m20;
-  mvMatrix[3] = pg.modelview.m30;
- 
-  mvMatrix[4] = pg.modelview.m01;
-  mvMatrix[5] = pg.modelview.m11;
-  mvMatrix[6] = pg.modelview.m21;
-  mvMatrix[7] = pg.modelview.m31;
- 
-  mvMatrix[8] = pg.modelview.m02;
-  mvMatrix[9] = pg.modelview.m12;
-  mvMatrix[10] = pg.modelview.m22;
-  mvMatrix[11] = pg.modelview.m32;
- 
-  mvMatrix[12] = pg.modelview.m03;
-  mvMatrix[13] = pg.modelview.m13;
-  mvMatrix[14] = pg.modelview.m23;
-  mvMatrix[15] = pg.modelview.m33;
-  gl2.glLoadMatrixf(mvMatrix, 0);
+  // ...
 }
 ```
+* When working with profiles 3 and 4, you can subclass the PShader class to implement your own custom geometry and tessellation shaders, to see how to do this take a look at the sample code available in [this repo](https://github.com/codeanticode/pshader-experiments), particularly [SphereSubdivGS](https://github.com/codeanticode/pshader-experiments/blob/master/SphereSubdivGS/GeometryShader.pde), [SphereTess](https://github.com/codeanticode/pshader-experiments/blob/master/SphereTess/TessellationShader.pde), and [TerrainTess](https://github.com/codeanticode/pshader-experiments/blob/master/TerrainTess/GL4Shader.pde).
+
+
+
+
