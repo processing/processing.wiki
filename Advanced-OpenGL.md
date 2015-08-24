@@ -346,4 +346,4 @@ void setup() {
 Processing 2.x and 1.x
 ----------------------
 
-We no longer support these versions, but in case you are stuck with some OpenGL code in Processing 2.x and 1.x, maybe [Advanced-OpenGL-in-Processing-2.x this old section] can be useful.
+We no longer support these versions, but in case you are stuck with some OpenGL code in Processing 2.x and 1.x, maybe [Advanced-OpenGL-in-Processing-2.x](this old section) can be useful.
