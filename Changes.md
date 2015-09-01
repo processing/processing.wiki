@@ -254,23 +254,26 @@ have more information.
     the file chooser window must operate in a separate thread from the
     rest of your sketch. The new methods are:
 
-`void selectInput(String prompt, String callback);`\
-`void selectInput(String prompt, String callback, File file);`\
-`void selectInput(String prompt, String callback, File file, Object callbackObject);`
+```
+void selectInput(String prompt, String callback);
+void selectInput(String prompt, String callback, File file);
+void selectInput(String prompt, String callback, File file, Object callbackObject);
+```
 
 An example of using `selectInput` is below.
 
-`void setup() {`\
-`  selectInput("Select a file to process:", "fileSelected");`\
-`}`
+```
+void setup() {
+  selectInput("Select a file to process:", "fileSelected");
+}
 
-`void fileSelected(File selection) {`\
-`  if (selection == null) {`\
-`    println("Window was closed or the user hit cancel.");`\
-`  } else {`\
-`    println("User selected " + selection.getAbsolutePath());`\
-`  }`\
-`}`
+void fileSelected(File selection) {
+  if (selection == null) {
+    println("Window was closed or the user hit cancel.");
+  } else {
+    println("User selected " + selection.getAbsolutePath());
+  }
+}
 
 Passing in a File object will provide a default file to be used. Passing
 in a callbackObject allows you to call a method in a class other than
