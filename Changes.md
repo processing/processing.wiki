@@ -134,14 +134,16 @@ supported, and not officially part of the Processing API.
 
   The list of imports is now hard-coded (no longer read from preferences.txt)
   and includes the following:
-  `import java.util.HashMap;`
-  `import java.util.ArrayList;`
-  `import java.io.BufferedReader;`
-  `import java.io.File;`
-  `import java.io.PrintWriter;`
-  `import java.io.InputStream;`
-  `import java.io.OutputStream;`
-  `import java.io.IOException;`
+  ```
+  import java.util.HashMap;
+  import java.util.ArrayList;
+  import java.io.BufferedReader;
+  import java.io.File;
+  import java.io.PrintWriter;
+  import java.io.InputStream;
+  import java.io.OutputStream;
+  import java.io.IOException;
+  ```
 
   If we're missing anything that's covered in the reference, please let us 
   know via the bugs database.
