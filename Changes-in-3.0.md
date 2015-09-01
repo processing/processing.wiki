@@ -109,5 +109,5 @@ Some Libraries, and *all* Modes and Tools will need to be updated to be compatib
 - The 2.0 and 3.0 lists of Libraries, Modes, and Tools are stored separately, so it's possible to maintain both versions, if you'd like to do so. Users also have the ability to use separate sketchbooks for 2.x and 3.x versions of Processing, so they can have separate versions installed while the transition happens.
 
 - Library authors, now is the time to reduce your reliance on AWT! In 3.0, we're moving away from AWT in a big way ([here's why](https://github.com/processing/processing/tree/master/core)). Any library features that require AWT should be treated with suspicion. Modes and Tools can still use AWT, but the OpenGL renderers (`P2D` and `P3D`) and the upcoming `FX2D` renderer don't use AWT at all. 
-  - This is one reason we built the `processing.event` classes in 2.x, and have been removing spurious AWT usage from the core API, documentation, and examples.) 
+  - This is one reason we built the `processing.event` classes in 2.x, and have been removing spurious AWT usage from the core API, documentation, and examples.) It's now been a couple years since we made those changes.
   - The other reason is that we can't rely on AWT features when targeting JavaScript or Android, so it was encouraging bad habits.
