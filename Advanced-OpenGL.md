@@ -343,6 +343,16 @@ void setup() {
 ```
 * When working with profiles 3 and 4, you can subclass the PShader class to implement your own custom geometry and tessellation shaders, to see how to do this take a look at the sample code available in [this repo](https://github.com/codeanticode/pshader-experiments), particularly [SphereSubdivGS](https://github.com/codeanticode/pshader-experiments/blob/master/SphereSubdivGS/GeometryShader.pde), [SphereTess](https://github.com/codeanticode/pshader-experiments/blob/master/SphereTess/TessellationShader.pde), and [TerrainTess](https://github.com/codeanticode/pshader-experiments/blob/master/TerrainTess/GL4Shader.pde).
 
+
+## Overriding shut down process
+
+If you are implementing a [custom renderer](https://github.com/codeanticode/processing-oculus) based on PGraphicsOpenGL and need to override the shutting down process, please note that the call to PApplet.exitActual() needs to be preceded by PSurfaceJOGL.stopThread(), which stops the animator thread:
+
+```java
+   surface.stopThread();
+   surface.exitActual();
+```
+
 Processing 2.x
 ----------------------
 
