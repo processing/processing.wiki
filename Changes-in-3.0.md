@@ -84,7 +84,7 @@ For the curious or insomniac, [this document](https://github.com/processing/proc
 - The `FX2D` renderer mentioned above will likely replace the `JAVA2D` renderer as the default by the time we hit 3.0 final. It'll be superfast and amazing.
 - On Windows, launch4j [doesn't work](https://github.com/processing/processing/issues/3543) from folders with non-native charsets. On an English version of a Windows system, any characters in CP1252 are fine. 
 - P2D and P3D windows [behave strangely](https://github.com/processing/processing/issues/3401) on OS X when larger than the screen size.
-- P2D and P3D do not use the [correct cursors](https://github.com/processing/processing/issues/3791) for your OS.
+- When using `cursor()` in P2D and P3D, the [cursor images](https://github.com/processing/processing/issues/3791) do not match what you expect from the OS. 
 
 ***
 
