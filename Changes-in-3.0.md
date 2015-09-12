@@ -11,7 +11,7 @@ This page lists the most important changes between Processing 3 for people who a
 
 ### The Big Stuff
 
-- **Rendering rebuilt** - OpenGL (`P2D` and `P3D`) is now stutter-free and very speedy. Some `JAVA2D` performance improvements as well. A new `FX2D` renderer will be ready for the final version of 3.0 that will offer huge speedups for 2D drawing. 
+- **Rendering rebuilt** - OpenGL (`P2D` and `P3D`) is now stutter-free and very speedy. Some `JAVA2D` performance improvements as well. The new `FX2D` renderer offers huge speedups for 2D drawing, especially with high density “retina” displays.
 
 - **New editor** — The main editor window now includes:
    - Autocomplete! (can be activated in Preferences)
@@ -56,6 +56,8 @@ For the curious or insomniac, [this document](https://github.com/processing/proc
 
 ### New
 
+- Use the `FX2D` renderer for greatly improved 2D graphics performance. It has many improvements over the default renderer, though it has a few rough edges so we haven't made it the default. 
+
 - `fullScreen()` method makes it much easier to run sketches in, well, full-screen mode.
 
 - The `PVector` class now supports chaining methods.
@@ -81,7 +83,6 @@ For the curious or insomniac, [this document](https://github.com/processing/proc
 ### Known Issues and What's Coming
 
 - There are [plenty of issues](https://github.com/processing/processing/issues) and we could use some help!
-- The `FX2D` renderer mentioned above will likely replace the `JAVA2D` renderer as the default by the time we hit 3.0 final. It'll be superfast and amazing.
 - On Windows, launch4j [doesn't work](https://github.com/processing/processing/issues/3543) from folders with non-native charsets. On an English version of a Windows system, any characters in CP1252 are fine. 
 - P2D and P3D windows [behave strangely](https://github.com/processing/processing/issues/3401) on OS X when larger than the screen size.
 - When using `cursor()` in P2D and P3D, the [cursor images](https://github.com/processing/processing/issues/3791) do not match what you expect from the OS. 
