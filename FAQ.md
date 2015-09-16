@@ -113,7 +113,7 @@ Processing code is converted to straight Java code (using the "preprocessor") wh
 
 The main rule when using Java code: You cannot use most of the AWT or Swing (which is built on the AWT), because it will interfere with the graphics model. If you want to add scroll bars and buttons to your projects, you should make them using Processing code, or embed your Processing applet inside another Swing or AWT application (see below). Even if they appear to work, such sketches will usually break when you try to run on other operating systems or other versions of Java.
 
-Since we can't really support anything and everything that you might want to do when interfacing with Java or using core.jar inside a Java environment, we have a separate [discussion area](http://processing.org/discourse/yabb2/YaBB.pl?board=Integrate) on the discourse forum for asking questions related to using Processing to interface with regular Java code.
+Since we can't really support anything and everything that you might want to do when interfacing with Java or using core.jar inside a Java environment, we have a separate [discussion area](http://forum.processing.org/two/categories/hardware-other-languages) on the discourse forum for asking questions related to using Processing to interface with regular Java code.
 
 If you want to embed Processing into another Java application, visit the developer's reference for [PApplet](http://dev.processing.org/reference/core/javadoc/processing/core/PApplet.html). A discussion of how to use Processing with Eclipse is found [here](http://processing.org/discourse/yabb2/YaBB.pl?board=Integrate;action=display;num=1117133941).
 
