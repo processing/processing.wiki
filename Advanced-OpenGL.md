@@ -85,7 +85,7 @@ GL2ES2 gl;
 
 void setup() {
   size(800, 600, P3D);
-  
+
   shader = loadShader("frag.glsl", "vert.glsl");  
 
   positions = new float[32];
@@ -95,10 +95,10 @@ void setup() {
   posBuffer = allocateDirectFloatBuffer(32);
   colorBuffer = allocateDirectFloatBuffer(32); 
   indexBuffer = allocateDirectIntBuffer(12);
-  
+
   pgl = (PJOGL) beginPGL();  
   gl = pgl.gl.getGL2ES2();
-  
+
   // Get GL ids for all the buffers
   IntBuffer intBuffer = IntBuffer.allocate(3);  
   gl.glGenBuffers(3, intBuffer);
@@ -111,7 +111,7 @@ void setup() {
   posLoc = gl.glGetAttribLocation(shader.glProgram, "position");
   colorLoc = gl.glGetAttribLocation(shader.glProgram, "color");
   shader.unbind();
-  
+
   endPGL();
 }
 
@@ -137,7 +137,7 @@ void draw() {
   gl.glBindBuffer(GL.GL_ARRAY_BUFFER, posVboId);
   gl.glBufferData(GL.GL_ARRAY_BUFFER, Float.BYTES * positions.length, posBuffer, GL.GL_DYNAMIC_DRAW);
   gl.glVertexAttribPointer(posLoc, 4, GL.GL_FLOAT, false, 4 * Float.BYTES, 0);
-    
+
   gl.glBindBuffer(GL.GL_ARRAY_BUFFER, colorVboId);  
   gl.glBufferData(GL.GL_ARRAY_BUFFER, Float.BYTES * colors.length, colorBuffer, GL.GL_DYNAMIC_DRAW);
   gl.glVertexAttribPointer(colorLoc, 4, GL.GL_FLOAT, false, 4 * Float.BYTES, 0);
@@ -166,10 +166,10 @@ void updateGeometry() {
   positions[2] = 0;
   positions[3] = 1;
 
-  colors[0] = 0.7f;
-  colors[1] = 0.7f;
-  colors[2] = 0.7f;
-  colors[3] = 0.8f;
+  colors[0] = 1.0f;
+  colors[1] = 0.0f;
+  colors[2] = 0.0f;
+  colors[3] = 1.0f;
 
   // Vertex 2
   positions[4] = +200;
@@ -177,10 +177,10 @@ void updateGeometry() {
   positions[6] = 0;
   positions[7] = 1;
 
-  colors[4] = 0.7f;
-  colors[5] = 0.7f;
-  colors[6] = 0.7f;
-  colors[7] = 0.8f;
+  colors[4] = 1.0f;
+  colors[5] = 1.0f;
+  colors[6] = 0.0f;
+  colors[7] = 1.0f;
 
   // Vertex 3
   positions[8] = -200;
@@ -188,10 +188,10 @@ void updateGeometry() {
   positions[10] = 0;
   positions[11] = 1;    
 
-  colors[8] = 0.7f;
-  colors[9] = 0.7f;
-  colors[10] = 0.7f;
-  colors[11] = 0.8f;
+  colors[8] = 0.0f;
+  colors[9] = 1.0f;
+  colors[10] = 0.0f;
+  colors[11] = 1.0f;
 
   // Vertex 4
   positions[12] = +200;
@@ -199,10 +199,10 @@ void updateGeometry() {
   positions[14] = 0;
   positions[15] = 1;
 
-  colors[12] = 0.7f;
-  colors[13] = 0.7f;
-  colors[14] = 0.7f;
-  colors[15] = 0.8f; 
+  colors[12] = 0.0f;
+  colors[13] = 1.0f;
+  colors[14] = 1.0f;
+  colors[15] = 1.0f; 
 
   // Vertex 5
   positions[16] = -200;
@@ -210,10 +210,10 @@ void updateGeometry() {
   positions[18] = -200 * sin(HALF_PI);
   positions[19] = 1;
 
-  colors[16] = 0.7f;
-  colors[17] = 0.7f;
-  colors[18] = 0.7f;
-  colors[19] = 0.8f;
+  colors[16] = 0.0f;
+  colors[17] = 0.0f;
+  colors[18] = 1.0f;
+  colors[19] = 1.0f;
 
   // Vertex 6
   positions[20] = +200;
@@ -221,10 +221,10 @@ void updateGeometry() {
   positions[22] = -200 * sin(HALF_PI);
   positions[23] = 1;
 
-  colors[20] = 0.7f;
-  colors[21] = 0.7f;
-  colors[22] = 0.7f;
-  colors[23] = 0.8f;
+  colors[20] = 1.0f;
+  colors[21] = 0.0f;
+  colors[22] = 1.0f;
+  colors[23] = 1.0f;
 
   // Vertex 7
   positions[24] = -200;
@@ -232,10 +232,10 @@ void updateGeometry() {
   positions[26] = +200 * sin(HALF_PI);
   positions[27] = 1;    
 
-  colors[24] = 0.7f;
-  colors[25] = 0.7f;
-  colors[26] = 0.7f;
-  colors[27] = 0.8f;
+  colors[24] = 0.0f;
+  colors[25] = 0.0f;
+  colors[26] = 0.0f;
+  colors[27] = 1.0f;
 
   // Vertex 8
   positions[28] = +200;
@@ -243,10 +243,10 @@ void updateGeometry() {
   positions[30] = +200 * sin(HALF_PI);
   positions[31] = 1;
 
-  colors[12] = 0.7f;
-  colors[13] = 0.7f;
-  colors[14] = 0.7f;
-  colors[15] = 0.8f; 
+  colors[28] = 1.0f;
+  colors[29] = 1.0f;
+  colors[30] = 1.1f;
+  colors[31] = 1.0f; 
 
   // Triangle 1
   indices[0] = 0;
@@ -293,6 +293,7 @@ IntBuffer allocateDirectIntBuffer(int n) {
 Since now the shaders must to be provided explicitly, below you have the code for the vertex and fragment shaders used in this example:
 
 ```glsl
+// vert.glsl
 #version 150
 
 uniform mat4 transform;
@@ -303,24 +304,23 @@ in vec4 color;
 out vec4 vertColor;
 
 void main() {
-  gl_Position = transform * position;    
+  gl_Position = transform * position;
   vertColor = color;
 }
 ```
 
 ```glsl
+// frag.glsl
 #version 150
 
 uniform mat4 transform;
 
-in vec4 vertex;
-in vec4 color;
+in vec4 vertColor;
 
-out vec4 vertColor;
+out vec4 fragColor;
 
 void main() {
-  gl_Position = transform * vertex;    
-  vertColor = color;
+  fragColor = vertColor;
 }
 ```
 
