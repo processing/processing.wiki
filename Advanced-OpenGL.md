@@ -9,13 +9,14 @@ PImage img;
 boolean highq = true;
 
 void setup() {
+  size(500, 500, P3D);
   img = loadImage("moonwalk.jpg");
 }
 
 void draw() {
-  translate(0, 0, -500);
+  translate(0, 0, -100);
   rotateX(QUARTER_PI);
-  image(img, 0, 0);
+  image(img, 0, 0, width, height);
 }
 
 void keyPressed() {
