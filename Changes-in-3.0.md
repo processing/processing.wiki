@@ -86,6 +86,7 @@ For the curious or insomniac, [this document](https://github.com/processing/proc
 - On Windows, launch4j [doesn't work](https://github.com/processing/processing/issues/3543) from folders with non-native charsets. On an English version of a Windows system, any characters in CP1252 are fine. 
 - P2D and P3D windows [behave strangely](https://github.com/processing/processing/issues/3401) on OS X when larger than the screen size.
 - When using `cursor()` in P2D and P3D, the [cursor images](https://github.com/processing/processing/issues/3791) do not match what you expect from the OS. 
+- When using Java 8u60 on Linux and OS X, [smoothing is disabled](https://github.com/processing/processing/issues/3823) for the JavaFX renderer. If you use the version of Java that's included with Processing, you'll be fine.
 
 ***
 
