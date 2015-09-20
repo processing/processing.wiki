@@ -50,22 +50,18 @@ public interface Tool extends Runnable {
 ```java
 public void init(Editor editor)
 ```
-This method is called when an Editor window first opens. This means you won't have access to a sketch object, or a GUI, and should only do minimal setup. However, its usually a good idea to store the Editor object as a class variable for use in the `run()` method.
-
-At the moment (Processing 2.0.1) it seems that for Contributed tools `init()` is called only when the tool is *first* selected from the menu inside of PDE instance. Note that if user opens second PDE instance (ie: opens second sketch) the tool will NOT be running in that instance. When subsequently user selects the tool from the menu, `init()` will be called for that second instance.
-
-More details on `init()` behaviour can be found in a discussion at https://github.com/processing/processing/issues/1859
+This method is called when the first Processing Editor window opens. This means you won't have access to a sketch object, or a GUI, and should only do minimal setup. You should call `editor.getBase()` here so that you can get the current Editor object from inside your `run()` method. 
 
 ```java
 public void run()
 ```
-This method will be called by the main application when the tool is selected from the menu. This is called using `SwingUtilities::invokeLater()`, so that the tool can safely use Swing or any other GUI.
+This method will be called by the main application when the tool is selected from the menu. This is called using `EventQueue.invokeLater()`, so that the tool can safely use Swing or any other GUI.
 
 Keep in mind that `run()` is called *every time* the tool is selected from the menu. Thus if your sketch is creating a window, a frame or sets up a timer, you need to make sure that you do your initialization only once.
 
 If your tool needs to open a window, you may want to use the `Frame` class from the `java.awt` package. The first time `run()` is called you'll create the `Frame` object. Subsequent calls to `run()` should check to see if the `Frame` is still open. If it is, the `Frame` should be brought to the front of the screen. If not, a new `Frame` should be created. This ensures the user won't create superfluous instances of your tool's window(s).
 
-You can really do anything in the `run()` method. In lieu of opening a new window, you can use the `statusNotice()` and `statusError()` methods in Editor to let the user know what's happened. See below for a list of Processing classes sanctioned for use in tool development.
+You can really do anything in the `run()` method. In lieu of opening a new window, you can use the `statusNotice()` and `statusError()` methods in Editor to let the user know what's happened. See below for a list of Processing classes sanctioned for use in Tool development.
 
 ```java
 public String getMenuTitle()
@@ -99,7 +95,7 @@ Stores information about files in the current sketch
 
 Represents a single tab of a sketch.
 
-For the most part, your code should use the methods provided by the Editor API. Of course, you're welcome to explore the documentation and leverage objects that Editor's methods might return (most notably `JEditTextArea`). Developers should use caution when accessing/manipulating these objects as they might disrupt existing PDE interface elements or features. Contributed tools will be scrutinized to ensure no such issues exist before being included for promotion on the [Processing Tools](http://processing.org/reference/tools) page.
+For the most part, your code should use the methods provided by the Editor API. Of course, you're welcome to explore the documentation and leverage objects that Editor's methods might return (most notably `JEditTextArea`). Developers should use caution when accessing/manipulating these objects as they might disrupt existing PDE interface elements or features. 
 
 ## Structure of a Tool Folder
 
@@ -118,7 +114,6 @@ Processing 2.0+ will support installing tools from within the PDE using the Cont
 ```
 ColorSelectorPlusTool/tool.properties
 ColorSelectorPlusTool/tool/ColoSelectorPlusTool.jar
-...
 ```
 In `tool.properties`, you should include the following attributes:
 ```
