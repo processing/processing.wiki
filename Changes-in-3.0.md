@@ -1,5 +1,3 @@
-> **This page is a DRAFT.** Contents will change!
-
 > This document summarizes major changes in Processing between versions 2.0 and 3.0. If you are updating code from 1.x to 2.x, please instead reference [Changes in 2.0](https://github.com/processing/processing/wiki/Changes).
 
 ***
