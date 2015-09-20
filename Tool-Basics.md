@@ -54,6 +54,8 @@ This method is called when the first Processing Editor window opens. This means 
 
 Prior to Processing 3 (beta 6), each Tool was loaded once per Editor window. This used a lot of memory and made things slow. We've changed that, but it means that you can no longer rely on the `Editor` object from `init()` being the current Editor window (or even still existing). Further, *do not store the Editor passed in from `init()`* otherwise you'll cause a memory leak.
 
+> Had we discovered these issues earlier in the 3.0 development process, we'd have changed `init()` to simply pass a `Base` object. Unfortunately they showed up in beta 6, at which point Tool authors had already made changes for 3.0 and we didn't want to break them. 
+
 ```java
 public void run()
 ```
