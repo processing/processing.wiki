@@ -25,11 +25,11 @@ public class DestructiveTool implements Tool {
 }
 ```
 
-Remember to compile the tool with compliance to java version 1.7 (`javac -source 1.7 -target 1.7`) or your tool will make PDE freeze on startup.
+Remember to compile the tool with compliance to java version 1.7 or 1.8 (`javac -source 1.7 -target 1.7`) or your Tool will not load properly.
 
 All tools must implement the `Tool` interface from the `processing.core.app.tools` package. It's important to note that in order for an exported tool to appear in the Tools menu, the class implementing `Tool` cannot reside in the default package.
 
-If you're unfamiliar with the concept of interfaces or inheritance in object oriented programming, refer to this Java tutorial. When a class "implements" an interface it allows other code to make assumptions about how that class works. The `Tool` interface prescribes three methods and is defined as follows:
+If you're unfamiliar with the concept of interfaces or inheritance in object oriented programming, refer to [the Java tutorial](https://docs.oracle.com/javase/tutorial/). When a class "implements" an interface it allows other code to make assumptions about how that class works. The `Tool` interface prescribes three methods and is defined as follows:
 
 ```java
 package processing.app.tools.Tool;
@@ -51,6 +51,8 @@ public interface Tool extends Runnable {
 public void init(Editor editor)
 ```
 This method is called when the first Processing Editor window opens. This means you won't have access to a sketch object, or a GUI, and should only do minimal setup. You should call `editor.getBase()` here so that you can get the current Editor object from inside your `run()` method. 
+
+Prior to Processing 3 (beta 6), each Tool was loaded once per Editor window. This used a lot of memory and made things slow. We've changed that, but it means that you can no longer rely on the `Editor` object from `init()` being the current Editor window (or even still existing). Further, **do not sure the Editor passed in from `init()`** otherwise you'll cause Processing to leak memory.
 
 ```java
 public void run()
