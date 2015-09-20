@@ -52,7 +52,7 @@ public void init(Editor editor)
 ```
 This method is called when the first Processing Editor window opens. This means you won't have access to a sketch object, or a GUI, and should only do minimal setup. You should call `editor.getBase()` here so that you can get the current Editor object from inside your `run()` method. 
 
-Prior to Processing 3 (beta 6), each Tool was loaded once per Editor window. This used a lot of memory and made things slow. We've changed that, but it means that you can no longer rely on the `Editor` object from `init()` being the current Editor window (or even still existing). Further, **do not sure the Editor passed in from `init()`** otherwise you'll cause Processing to leak memory.
+Prior to Processing 3 (beta 6), each Tool was loaded once per Editor window. This used a lot of memory and made things slow. We've changed that, but it means that you can no longer rely on the `Editor` object from `init()` being the current Editor window (or even still existing). Further, *do not store the Editor passed in from `init()`* otherwise you'll cause a memory leak.
 
 ```java
 public void run()
