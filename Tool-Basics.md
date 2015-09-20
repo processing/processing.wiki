@@ -8,9 +8,10 @@ import processing.app.Editor;
 public class DestructiveTool implements Tool {
   Base base;
 
-  public void init(Editor editor) {
+  // In Processing 3, the "Base" object is passed instead of an "Editor"
+  public void init(Base base) {
     // Store a reference to the Processing application itself
-    this.base = editor.getBase();
+    this.base = base;
   }
   
   public void run() {
@@ -36,7 +37,7 @@ package processing.app.tools.Tool;
 
 public interface Tool extends Runnable {
 
-  public void init(Editor editor);
+  public void init(Base base);
 
   public void run();
 
@@ -48,13 +49,11 @@ public interface Tool extends Runnable {
 ## Tool Methods
 
 ```java
-public void init(Editor editor)
+public void init(Base base)
 ```
-This method is called when the first Processing Editor window opens. This means you won't have access to a sketch object, or a GUI, and should only do minimal setup. You should call `editor.getBase()` here so that you can get the current Editor object from inside your `run()` method. 
+This method is called when the first Processing Editor window opens. This means you won't have access to a sketch object, or a GUI, and should only do minimal setup. You should store the `base` object so that you can get the current Editor object from inside your `run()` method. 
 
-Prior to Processing 3 (beta 6), each Tool was loaded once per Editor window. This used a lot of memory and made things slow. We've changed that, but it means that you can no longer rely on the `Editor` object from `init()` being the current Editor window (or even still existing). Further, *do not store the Editor passed in from `init()`* otherwise you'll cause a memory leak.
-
-> Had we discovered these issues earlier in the 3.0 development process, we'd have changed `init()` to simply pass a `Base` object. Unfortunately they showed up in beta 6, at which point Tool authors had already made changes for 3.0 and we didn't want to break them. 
+Prior to Processing 3 (beta 6), each Tool was loaded once per Editor window. This used a lot of memory and made things slow. We've changed that, and in beta 7 the API was changed to pass the `Base` object around. Use the `getActiveEditor()` method to get the frontmost window. However, do not store that Editor object in your class, otherwise you'll cause a memory leak. It should live as a local variable inside your `run()` method.
 
 ```java
 public void run()
