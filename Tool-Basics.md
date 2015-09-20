@@ -6,14 +6,16 @@ package toolexample;
 import processing.app.Editor;
 
 public class DestructiveTool implements Tool {
-
-  Editor editor;
+  Base base;
 
   public void init(Editor editor) {
-    this.editor = editor;
+    // Store a reference to the Processing application itself
+    this.base = editor.getBase();
   }
   
   public void run() {
+    // Run this Tool on the currently active Editor window
+    Editor editor = base.getActiveEditor();
     editor.setText("Deleted your code. What now?");
   }
   
