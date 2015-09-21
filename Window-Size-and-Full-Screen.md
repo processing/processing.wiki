@@ -86,7 +86,7 @@ OpenGL), using a single sketch across multiple displays may cause it to
 run more slowly. This depends on the graphics card, drivers, etc. and is
 out of our control.
 
-#### `fullScreen()` on any display
+#### Full screen on any display
 
 The `fullScreen()` function has parameters to define on which screen to run
 the software and to span the software across multiple displays as a 
