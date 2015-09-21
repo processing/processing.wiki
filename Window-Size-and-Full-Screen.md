@@ -39,24 +39,28 @@ Running at Full Screen
 
 With Processing 3.0, use the `fullScreen()` function to run at full screen. Alternately, use Sketch → Present as an alternative to Sketch → Run to enter full screen mode. 
 
-#### The displayWidth and displayHeight variables
+#### Display at full screen
 
-The `displayWidth` and `displayHeight` variables contain the width and
-height of the screen where the sketch was launched. So to run a sketch
-that uses the full width and height of the screen, use the following:
+The `fullScreen()` function should always be the first line in `setup()` or it should appear inside of the `settings()` function, new for Processing 3.0. If the computer has one screen, the software will open on that screen. If the computer has more than on screen, the software will appear on the screen specified in the “Run sketches on display” option in Preferences (see below.) These two examples show how it works:
 
 ``` {.Processing}
 void setup() {
-  size(displayWidth, displayHeight);
+  fullScreen();
+  ellipse(width/2, height/2, height, height);
 }
 ```
 
-You'll still need to use Present to start the sketch, otherwise the
-window will have a frame around it, unless you use `sketchFullScreen()`,
-described below.
+``` {.Processing}
+void settings() {
+  fullScreen();
+}
 
-Note that if you move the sketch to another display while it's running,
-these variables will not update.
+void setup() {
+  ellipse(width/2, height/2, height, height);
+}
+```
+
+See the [fullScreen()](https://processing.org/reference/fullScreen_.html) and [settings()](https://processing.org/reference/settings_.html) reference for more information.
 
 In Ubuntu Linux under Unity, the default desktop environment, it's often 
 not possible to cover the screen completely with your Processing sketch.
