@@ -117,8 +117,8 @@ See the [fullScreen()](https://processing.org/reference/fullScreen_.html) refere
 
 #### “Run sketches on display” option in Preferences
 
-A new option has been added to the Preferences window that sets the
-display where sketches are initially placed. As usual, if the sketch
+The "Run sketches on display" option in the Preferences window 
+sets the display where sketches are initially placed. As usual, if the sketch
 window is moved, it will re-open at the same location, however when
 running in full screen mode through Sketch → Present, the display 
 selected here will always be used.
