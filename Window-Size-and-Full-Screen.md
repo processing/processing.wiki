@@ -1,7 +1,3 @@
-> This page is currently in progress. Don't trust anything here yet -- we're working on it. Right now, this is the document for Processing 2.0 and we're working through it. 
-
----
-
 This page covers window sizing with sketches as well as full
 screen mode. In Processing 3.0, there are improvements and changes 
 to how full screen is handled, as well as improved multiple monitor 
