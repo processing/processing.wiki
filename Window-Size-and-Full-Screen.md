@@ -66,9 +66,6 @@ In Ubuntu Linux under Unity, the default desktop environment, it's often
 not possible to cover the screen completely with your Processing sketch.
 You can use a second [desktop environment](http://askubuntu.com/questions/65083/what-kinds-of-desktop-environments-and-shells-are-available) which does full screen just fine.
 
-By using this mode, Processing doesn't have to guess whether you're
-going to run full screen, which can simplify things a little.
-
 #### Disabling Full Screen Mode
 
 You can use the Java method `surface.setSize(w, h)` to change the size of
