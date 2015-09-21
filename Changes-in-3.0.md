@@ -61,7 +61,7 @@ For the curious or insomniac, [this document](https://github.com/processing/proc
 
 - SVG Export that works just like the PDF Export
 
-- A new `settings()` method that is called behind the scenes. Most users will never notice this, but if you're using Processing without its preprocessor (i.e. from Eclipse or a similar development environment), then put any calls to `size()`, `fullScreen()`, `smooth()`, `noSmooth()`, and `pixelDensity()` into that method. A little more can be found in [the reference](https://processing.org/reference/settings_.html).
+- A new `settings()` method that is called behind the scenes. Most users will never notice this, but if you're using Processing without its preprocessor (i.e. from Eclipse or a similar development environment), then put any calls to `size()`, `fullScreen()`, `smooth()`, `noSmooth()`, and `pixelDensity()` into that method. More information can be found in [the reference](https://processing.org/reference/settings_.html). *Only users who are in other development environments should use `settings()`.* It shouldn't be used for any other purpose.
 
 - Updated application icons.
 
