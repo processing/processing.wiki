@@ -16,9 +16,7 @@ following:
 ``` {.Processing}
 void setup() {
   size(400, 400);  // size always goes first!
-  if (surface != null) {
-    surface.setResizable(true);
-  }
+  surface.setResizable(true);
 }
 ```
 
@@ -33,11 +31,11 @@ resizable.
 Running at Full Screen
 ----------------------
 
-With Processing 3.0, use the `fullScreen()` function to run at full screen. Alternately, use Sketch → Present as an alternative to Sketch → Run to enter full screen mode. 
+With Processing 3.0, use the `fullScreen()` method to run at full screen. Alternately, use Sketch → Present as an alternative to Sketch → Run to enter full screen mode. 
 
 #### Display at full screen
 
-The `fullScreen()` function should always be the first line in `setup()` or it should appear inside of the `settings()` function, new for Processing 3.0. If the computer has one screen, the software will open on that screen. If the computer has more than one screen, the software will appear on the screen specified in the “Run sketches on display” option in Preferences (see below.) These two examples show how it works:
+The `fullScreen()` function should always be the first line in `setup()` or it should appear inside of the `settings()` function, new for Processing 3.0. If the computer has one screen, the software will open on that screen. If the computer has more than one screen, the software will appear on the screen specified in the “Run sketches on display” option in Preferences (see below). These two examples show how it works:
 
 ``` {.Processing}
 void setup() {
@@ -46,6 +44,7 @@ void setup() {
 }
 ```
 
+Use this version when running from another IDE like Eclipse or IntelliJ:
 ``` {.Processing}
 void settings() {
   fullScreen();
@@ -58,23 +57,21 @@ void setup() {
 
 See the [fullScreen()](https://processing.org/reference/fullScreen_.html) and [settings()](https://processing.org/reference/settings_.html) reference for more information.
 
-In Ubuntu Linux under Unity, the default desktop environment, it's often 
+In Ubuntu Linux under the default “Unity” desktop environment, it's often 
 not possible to cover the screen completely with your Processing sketch.
 You can use a second [desktop environment](http://askubuntu.com/questions/65083/what-kinds-of-desktop-environments-and-shells-are-available) which does full screen just fine.
 
 #### Disabling Full Screen Mode
 
 You can use the Java method `surface.setSize(w, h)` to change the size of
-the window, even one that has started at full screen. However, this
-window will not have a title bar. It's just too problematic and prone to
-bugs to toggle between the two types of windows (full screen with no
-extra edges, and a smaller window with title bar and grow box).
+the window, even one that has started at full screen. However, changing the
+size of a full screen window will leave you with a window that has no title bar
+and will not be draggable.
 
 Using Multiple Monitors
 -----------------------
 
-A lot of effort has gone into fixing up support for multiple displays in
-3.0.
+A lot of effort has gone into fixing up support for multiple displays in 2.0 and 3.0.
 
 By default, a full screen application doesn't cover multiple displays.
 This is often the preferred solution (for instance, when coding on one
