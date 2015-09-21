@@ -86,65 +86,42 @@ OpenGL), using a single sketch across multiple displays may cause it to
 run more slowly. This depends on the graphics card, drivers, etc. and is
 out of our control.
 
+#### `fullScreen()` on any display
+
+The `fullScreen()` function has parameters to define on which screen to run
+the software and to span the software across multiple displays as a 
+continuous surface. For example, to display full screen on the second display,
+use this code:
+
+``` {.Processing}
+void setup() {
+  fullScreen(2);
+  ellipse(width/2, height/2, height, height);
+}
+```
+
+#### Running a sketch across multiple displays
+
+If you want to use multiple monitors as a continuous window, use
+`fullScreen()` and use `SPAN` as the parameter instead of the number
+of an individual screen.
+
+``` {.Processing}
+void setup() {
+  fullScreen(SPAN);
+  ellipse(width/2, height/2, height, height);
+}
+```
+
+See the [fullScreen()](https://processing.org/reference/fullScreen_.html) reference for more information.
+
 #### “Run sketches on display” option in Preferences
 
 A new option has been added to the Preferences window that sets the
 display where sketches are initially placed. As usual, if the sketch
 window is moved, it will re-open at the same location, however when
-running in Present (full screen) mode, the display selected here will
-always be used.
+running in full screen mode through Sketch → Present, the display 
+selected here will always be used.
 
 When exporting an application, that display preference will be saved
 into the exported application.
-
-#### Running a sketch across multiple displays
-
-If you want Present to to use multiple monitors set your size() command
-to specify the full width and height of the available displays. This can
-be tricky because multiple displays are often different sizes, or their
-positions have negative values. There isn't a good way for us to
-implement this automatically, because there are an infinite number of
-ways that it can go wrong (which would lead to a similarly infinite
-stream of bug reports).
-
-#### sketchWidth() and sketchHeight() methods
-
-Similar to what's happening on [Android](Android "wikilink"), it's often
-better to simply add methods to your sketch that return the sketch width
-and height. This is the most error-free way to set up a sketch. So for a
-sketch that reads:
-
-``` {.processing}
-  void setup() {
-    size(displayWidth, displayHeight, P3D);
-  }
-  
-```
-
-That can instead be written as:
-
-``` {.processing}
-  void setup() {
-  }
-
-  public int sketchWidth() {
-    return displayWidth;
-  }
-
-  public int sketchHeight() {
-    return displayHeight;
-  }
-
-  public String sketchRenderer() {
-    return P3D; 
-  }
-  
-```
-
-This helps to avoid the behind-the-scenes magic of restarting the sketch
-when the renderer is changed, for instance.
-
-We don't require these methods on the desktop version of Processing
-(yet) because it's tedious, however we may in the future for those using
-Eclipse or other environments (inside the PDE, the size() command will
-automatically add them).
