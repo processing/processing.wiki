@@ -20,18 +20,18 @@ following:
 ``` {.Processing}
 void setup() {
   size(400, 400);  // size always goes first!
-  if (frame != null) {
-    frame.setResizable(true);
+  if (surface != null) {
+    surface.setResizable(true);
   }
 }
 ```
 
 This is not enabled by default because most sketches won't behave well
-when resized. If a sketch is running inside a web browser, the `frame`
+when resized. If a sketch is running inside a web browser, the `surface`
 variable will be null.
 
 You can also change the size of the window using the Java method
-`frame.setSize(w, h)`. Note that you must first set the frame to be
+`surface.setSize(w, h)`. Note that you must first set the frame to be
 resizable.
 
 Running at Full Screen
