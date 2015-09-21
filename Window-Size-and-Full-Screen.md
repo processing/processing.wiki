@@ -41,7 +41,7 @@ With Processing 3.0, use the `fullScreen()` function to run at full screen. Alte
 
 #### Display at full screen
 
-The `fullScreen()` function should always be the first line in `setup()` or it should appear inside of the `settings()` function, new for Processing 3.0. If the computer has one screen, the software will open on that screen. If the computer has more than on screen, the software will appear on the screen specified in the “Run sketches on display” option in Preferences (see below.) These two examples show how it works:
+The `fullScreen()` function should always be the first line in `setup()` or it should appear inside of the `settings()` function, new for Processing 3.0. If the computer has one screen, the software will open on that screen. If the computer has more than one screen, the software will appear on the screen specified in the “Run sketches on display” option in Preferences (see below.) These two examples show how it works:
 
 ``` {.Processing}
 void setup() {
