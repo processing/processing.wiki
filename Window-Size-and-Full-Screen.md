@@ -37,7 +37,7 @@ resizable.
 Running at Full Screen
 ----------------------
 
-Just use Sketch → Present and your sketch will run in Full Screen mode.
+With Processing 3.0, use the `fullScreen()` function to run at full screen. Alternately, use Sketch → Present as an alternative to Sketch → Run to enter full screen mode. 
 
 #### The displayWidth and displayHeight variables
 
@@ -58,51 +58,26 @@ described below.
 Note that if you move the sketch to another display while it's running,
 these variables will not update.
 
-In Processing 1.x, an undocumented feature was the presence of
-`screen.width` and `screen.height`. We didn't handle these properly, and
-they don't fit with the rest of the API (plus they use a class that's
-not available on Android) so we've removed them.
-
 In Ubuntu Linux under Unity, the default desktop environment, it's often 
 not possible to cover the screen completely with your Processing sketch.
 You can use a second [desktop environment](http://askubuntu.com/questions/65083/what-kinds-of-desktop-environments-and-shells-are-available) which does full screen just fine.
 
-#### The sketchFullScreen() method
-
-Adding this method to your code will automatically start your sketch in
-full screen mode, without having to use Sketch → Present.
-
-``` {.Processing}
-boolean sketchFullScreen() {
-  return true;
-}
-```
-
 By using this mode, Processing doesn't have to guess whether you're
 going to run full screen, which can simplify things a little.
 
-#### Full Screen Exclusive Mode
-
-Full Screen Exclusive Mode (FSEM) has been removed in 2.0. It was prone
-to causing bugs and we instead added code (from Hansi Raber, thank you!)
-to hide the menu bar on Mac OS X so that full screen could be achieved
-without FSEM. 
-
 #### Disabling Full Screen Mode
 
-You can use the Java method `frame.setSize(w, h)` to change the size of
+You can use the Java method `surface.setSize(w, h)` to change the size of
 the window, even one that has started at full screen. However, this
 window will not have a title bar. It's just too problematic and prone to
 bugs to toggle between the two types of windows (full screen with no
-extra edges, and a smaller window with title bar and grow box). I have
-enough nights that I wake up thinking about Processing bugs that I don't
-need to add these to my list.
+extra edges, and a smaller window with title bar and grow box).
 
 Using Multiple Monitors
 -----------------------
 
 A lot of effort has gone into fixing up support for multiple displays in
-2.0.
+3.0.
 
 By default, a full screen application doesn't cover multiple displays.
 This is often the preferred solution (for instance, when coding on one
@@ -121,10 +96,6 @@ always be used.
 
 When exporting an application, that display preference will be saved
 into the exported application.
-
-For the technically inclined, this is implemented by using the
-`--full-screen` and `--display=N` command line parameters for
-[PApplet](http://processing.googlecode.com/svn/trunk/processing/build/javadoc/core/processing/core/PApplet.html).
 
 #### Running a sketch across multiple displays
 
