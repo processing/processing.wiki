@@ -71,6 +71,9 @@ For the curious or insomniac, [this document](https://github.com/processing/proc
 
 - The Video and Sound libraries are no longer included in the download (because they've grown too large) and must be installed separately. Use Sketch → Import Library → Add Library... to install either one. 
 
+### Deprecated
+
+- The variables `displayWidth` and `displayHeight` are now deprecated, despite being available in 3.0.
 
 ### Removed
 
