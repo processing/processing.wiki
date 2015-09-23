@@ -1,4 +1,4 @@
-This is the first pass at a list with two categories. There are ideas for the Processing Foundation, including Processing, p5.js, Processing.py, Processing for Android, and other potential initiatives related to the core mission of the Processing Foundation.
+There are ideas for Processing Foundation Fellowships, which includes Processing, p5.js, Processing.py, Processing for Android, and other potential initiatives related to the core mission of the Processing Foundation.
 
 Priorities:
 + Community and diversity initiatives
