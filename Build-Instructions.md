@@ -73,10 +73,10 @@ Happily, each of the platforms we support is different. That means we do extra w
 * The Mac build requires a specific version of Java. Here's the setting inside `build.xml`:
 ```
   <property name="jdk.version" value="8" />
-  <property name="jdk.update" value="45" />
-  <property name="jdk.build" value="14" />
+  <property name="jdk.update" value="51" />
+  <property name="jdk.build" value="16" />
 ```
-That means it'll go looking for JDK 8u45 on your system. You can change that value to something higher than 45, if that's what you're using. Keep in mind that there may be incompatibilities. I'll leave the `jdk.build` entry as a little puzzle to figure out on your own for those determined to use their own JDK.
+That means it'll go looking for JDK 8u51 on your system. You can change that value to something higher than 51, if that's what you're using. Keep in mind that there may be incompatibilities. I'll leave the `jdk.build` entry as a little puzzle to figure out on your own for those determined to use their own JDK. (If you use the latest JDK 8u60, smoothing in FX2D is switched off. See https://github.com/processing/processing/issues/3795)
 * A full JDK 8 is required (unlike Windows or Linux, where a JRE is enough). In Processing 3, we moved to Java 8, because support for Java 7 ended in April 2015. Apple's Java 6 no longer works. 
 * Installing Xcode is recommended. After installing Xcode, be sure to add the command line tools. This is in Preferences → Downloads → Command Line Tools.
 * We use a modified version of Oracle's appbundler project to bundle the Processing application (and as a skeleton for exported applications). You can browse the code [here](https://github.com/processing/processing/tree/master/build/macosx/appbundler). 
