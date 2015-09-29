@@ -1,6 +1,6 @@
 ### FAQ and Technical Information
 
-[[FAQ|FAQ]]: Frequently asked questions
+[[Changes|Changes-in-3.0]]: What's new in Processing 3?
 
 [[Common Errors|Common-Errors]]: Frequent error messages explained
 
