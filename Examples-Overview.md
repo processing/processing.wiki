@@ -2,7 +2,7 @@ An example package is a set of sample Processing sketches bundled together that 
   
 ## Creating an Examples Contribution 
   
-An Examples contribution is a set of working processing sketches organized into folders. The exact folder structure is  described [below](https://github.com/processing/processing/wiki/Examples:--An-overview#folder-structure).  
+An Examples contribution is a set of working processing sketches organized into folders. The exact folder structure is  described below.  
   
 ### Folder Structure  
   
