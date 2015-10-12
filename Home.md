@@ -39,4 +39,6 @@
 * [[Tool Basics|Tool-Basics]]: If I had a hammer, I'd hammer this code
 * [[Tool Guidelines|Tool-Guidelines]]: When hanging out with the band, some things to keep in mind
 
+[[Examples Overview|Examples-Overview]]: How to create an Examples package for the Contribution Manager
+
 [[Project List|Project-List]]: List of work to be done, and how you can help
