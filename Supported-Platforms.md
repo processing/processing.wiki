@@ -8,16 +8,10 @@ The Processing Development Environment (PDE) is currently tested on:
 4.  Windows 10 (maybe 8.1 if we have to)
 5.  Ubuntu Linux 12.04 (32-bit)
 
-(Listed in order of what gets the most testing.) Most of this work is done from a certain developer's laptop that has seven or eight VMware images to deal with all this mess. 
-Things that can't be tested from a VM are run from machines at the Processing
-Release Testing And Quality Assurance Center (the PRTAQAC, which has been upgraded to a number of machines found sprinkled throughout [Fathom's studio](http://fathom.info)).
+This list is in order of what gets the most testing, with primary development happening on OS X. Most of the cross-platform work is done from a certain developer's laptop that has seven or eight VMware images to deal with all this mess. 
+Things that can't be tested from a VM are run from machines at the Processing Release Testing And Quality Assurance Center (the PRTAQAC, which is currently a number of machines laying about [Fathom's studio](http://fathom.info)).
 
-At the moment, OS X 10.11 gets the most testing because that's what's
-used for development. If you run into trouble, you've gotta let us know,
-the PRTAQAC is badly understaffed.
-
-*Also check out the [Troubleshooting](Troubleshooting "wikilink") page
-for platform-specific issues.*
+*Also check out the [Troubleshooting](Troubleshooting "wikilink") page for platform-specific issues.*
 
 Windows
 =======
