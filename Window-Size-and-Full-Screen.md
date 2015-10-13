@@ -1,5 +1,5 @@
 This page covers window sizing with sketches as well as full
-screen mode. In Processing 3.0, there are improvements and changes 
+screen mode. In Processing 3, there are many improvements and changes 
 to how full screen is handled, as well as improved multiple monitor 
 support.
 
@@ -20,22 +20,18 @@ void setup() {
 }
 ```
 
-This is not enabled by default because most sketches won't behave well
-when resized. If a sketch is running inside a web browser, the `surface`
-variable will be null.
+This is not enabled by default because most sketches won't behave well when resized. 
 
-You can also change the size of the window using the Java method
-`surface.setSize(w, h)`. Note that you must first set the frame to be
-resizable.
+You can also change the size of the window using the method `surface.setSize(w, h)`. Note that you must first set the frame to be resizable. The size change is not instantaneous, however—it cannot resize the display while in the middle of drawing to it. If you call `setSize()` inside `setup()`, the first point at which you'll have the correct size is when `draw()` runs. 
 
 Running at Full Screen
 ----------------------
 
-With Processing 3.0, use the `fullScreen()` method to run at full screen. Alternately, use Sketch → Present as an alternative to Sketch → Run to enter full screen mode. 
+With Processing 3.0, use the `fullScreen()` method to run at full screen. This will create a sketch the size of your entire display. If you just want to sketch the same size and blank the rest of the screen, use Sketch → Present. 
 
 #### Display at full screen
 
-The `fullScreen()` function should always be the first line in `setup()` or it should appear inside of the `settings()` function, new for Processing 3.0. If the computer has one screen, the software will open on that screen. If the computer has more than one screen, the software will appear on the screen specified in the “Run sketches on display” option in Preferences (see below). These two examples show how it works:
+The `fullScreen()` function should always be the first line in `setup()` or (if running in another IDE) it should appear inside of the `settings()` function. If the computer has one screen, the software will open on that screen. If the computer has more than one screen, the software will appear on the screen specified in the “Run sketches on display” option in Preferences (see below). These two examples show how it works:
 
 ``` {.Processing}
 void setup() {
@@ -60,13 +56,8 @@ See the [fullScreen()](https://processing.org/reference/fullScreen_.html) and [s
 In Ubuntu Linux under the default “Unity” desktop environment, it's often 
 not possible to cover the screen completely with your Processing sketch.
 You can use a second [desktop environment](http://askubuntu.com/questions/65083/what-kinds-of-desktop-environments-and-shells-are-available) which does full screen just fine.
+Your mileage will vary as you use different renderers. As of this writing, `FX2D` will properly do full screen mode, however the default renderer will not. 
 
-#### Disabling Full Screen Mode
-
-You can use the Java method `surface.setSize(w, h)` to change the size of
-the window, even one that has started at full screen. However, changing the
-size of a full screen window will leave you with a window that has no title bar
-and will not be draggable.
 
 Using Multiple Monitors
 -----------------------
