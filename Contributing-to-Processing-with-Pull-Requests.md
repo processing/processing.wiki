@@ -120,7 +120,7 @@ git push origin bugfix-frameRate
 * Try to make the minimum required changes to fix the issue. If you've added any debugging code, etc remember to remove or comment them.
 * The PR should deal with one issue at a time only, unless two issue are so interlinked they must be fixed together.
 * Avoid unnecessary formatting or whitespace changes in other parts of the code. Be wary of auto-format options in your code editor which can cause wide scale formatting changes.
-* Adhere to Processing Code Style (coming soon).
+* Adhere to Processing [Code Style](https://github.com/processing/processing/wiki/Style-Guidelines).
 * Make sure Processing's ant build doesn't fail because of any changes you introduce.
 * Add code comments whenever you feel that the meaning or function of your code is not obvious.
 
