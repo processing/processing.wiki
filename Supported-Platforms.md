@@ -2,17 +2,17 @@ This page describes our relationship to Mac OS X, Windows, and GNU/Linux. Scroll
 
 The Processing Development Environment (PDE) is currently tested on:
 
-1.  Mac OS X 10.10 (and a little 10.9)
+1.  Mac OS X 10.11 (and a little 10.9, but not much 10.10 anymore)
 2.  Windows 7 (32-bit and 64-bit)
-3.  Maybe Windows 8.1? How about 10?
-4.  Ubuntu Linux 12.04 (32-bit)
-5.  Ubuntu Linux 14.04 (64-bit)
+3.  Windows 10 (maybe 8.1 if we have to)
+4.  Ubuntu Linux 14.04 (64-bit)
+5.  Ubuntu Linux 12.04 (32-bit)
 
 These are the operating systems that are on machines at the Processing
 Release Testing And Quality Assurance Center (the PRTAQAC, which bears a
 suspicious resemblance to Ben's apartment).
 
-At the moment, OS X 10.10 gets the most testing because that's what's
+At the moment, OS X 10.11 gets the most testing because that's what's
 used for development. If you run into trouble, you've gotta let us know,
 the PRTAQAC is badly understaffed.
 
@@ -26,22 +26,20 @@ Windows is generally the the best platform for running Java
 applications. It's not because we like Windows (we don't) but that's
 just how it is.
 
-We are not supporting or testing with Windows Vista. We went
-straight from Windows XP to Windows 7.
+We are not supporting or testing with Windows Vista. We went straight from Windows XP to Windows 7.
+
+We do a bit of testing on Windows 10, because Microsoft seems to have fiddled with things in ways that sometimes break Processing.
 
 Very little testing happens on Windows 8. When we do, we only use the latest version (8.1).
 
-The 32-bit version of Processing is recommended on Windows.
-
-It's not possible to use Processing with Windows 98, ME, or 2000. Recent
-Server editions are not supported, though they should work.
+Recent Server editions of Windows are not supported, but are reported to work.
 
 Mac OS X
 ========
 
 Java on Mac OS X has always dragged behind other platforms.
 
--   As of Processing 3.0, OS X 10.10 receives the most testing. If you're
+-   As of Processing 3.0, OS X 10.11 receives the most testing. If you're
     using an earlier version, you should consider upgrading because even
     Apple is aggressively dropping support for earlier versions.
 
@@ -53,11 +51,10 @@ Java on Mac OS X has always dragged behind other platforms.
 -   Starting with Processing 2.1, we are no longer using Apple's
     (deprecated) version of Java and have switched to the Oracle
     release. This means:
-    -   Processing is only 64-bit on OS X, because Oracle's Java only
-        supports 64-bit machines.
+    -   Processing is only 64-bit on OS X, because Oracle's Java only supports 64-bit machines.
     -   There will be bumps in the transition. Help me fix them.
-    -   The download size is larger, because an entire JRE has to be
-        embedded.
+    -   The download size is larger, because an entire JRE has to be embedded.
+    -   There are some performance losses with graphics because the graphics engine in Oracle's version isn't optimized as well as Apple's was. There's a lot of work in Processing 3 to address these issues, including better OpenGL support and the new `FX2D` renderer. Those might be an option if you're having performance problems.
 
 - Apple has long since discontinued support for their version of Java that was used on older versions of Processing. In fact, it won't even be available in future versions of OS X. As such, it's especially important to move things from Processing 1.x and 2.x up to 3.0. More information, straight from [the horse's mouth](https://developer.apple.com/library/prerelease/mac/releasenotes/General/rn-osx-10.11/index.html):
   > OS X v10.11 is the last major release of OS X that will support the previously deprecated Java 6 runtime and tools provided by Apple. Applications or features that depend upon Java 6 may not function properly or will not launch when Java 6 is removed.
@@ -68,7 +65,7 @@ Java on Mac OS X has always dragged behind other platforms.
     location is listed in the Preferences window) to change a line or
     two:
 
-``` {.processing}
+```
  # The home and end keys should only travel to the start/end of the current line.
  # The OS X HI Guidelines say that home/end are relative to the document.
  # if this is not to your liking, this is the preference to change:
@@ -82,8 +79,7 @@ Java on Mac OS X has always dragged behind other platforms.
 
 #### Retina Support
 
-For 3.0 alpha 10 and later, use the `pixelDensity()` command to enable 
-super-crisp rendering on retina displays. [See here](http://beta.processing.org/reference/pixelDensity_.html) for the reference.
+For Processing 3, use the `pixelDensity()` command to enable super-crisp rendering on retina displays. [See here](http://beta.processing.org/reference/pixelDensity_.html) for the reference.
 
 Linux
 =====
@@ -145,7 +141,7 @@ AmigaOS, BeOS... whatever, do the following:
 
 Processing is designed (and supported) to run on Oracle Java. While
 people have had various degrees of success with running it on ARM based
-devices like the Raspberry Pi(ARM 11) using open-jdk, etc, 
+devices like the Raspberry Pi (ARM 11) using open-jdk, etc, 
 we have no plans to support it. Using an alternative to Oracle Java
 will break Processing.
 
