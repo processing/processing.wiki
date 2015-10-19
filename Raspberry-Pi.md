@@ -12,9 +12,7 @@ The Pi's graphics core exposes OpenGL ES 2.0, which is supported by Processing P
 
 Due to a limitation of this driver, P3D is currently limited to using 2 lights.
 
-Certain sketches might run out of video memory and throw an exception mentioning GL_OUT_OF_MEMORY. You might be able to work around this by changing the "memory split" - the amount of memory allocated for the GPU from all system memory. To do so, open the **Raspberry Pi Configuration** (under *Menu*, *Preferences*), navigate to the *Performance* tab, change the amount of "GPU memory" and then restart your Pi.
-
- to increase the amount of video memory in raspbi-config under "Advanced Options", "Memory Split".
+Certain sketches might run out of video memory and throw an exception mentioning GL_OUT_OF_MEMORY. You might be able to work around this by changing the *memory split* - the amount of memory allocated for the GPU from all system memory. To do so, open the **Raspberry Pi Configuration** (under *Menu*, *Preferences*), navigate to the *Performance* tab, change the amount of "GPU memory" and then restart your Pi.
 
 There is also an open source Mesa driver for the graphics core in development, which will implement full (desktop-level) OpenGL 2.0, but for the moment this is still work in progress.
 
