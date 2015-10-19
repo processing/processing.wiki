@@ -56,6 +56,6 @@ The interfaces' pins are located on the Pi's header on pins 19 (MOSI), 21 (MISO)
 
 The Pi has only one [PWM](https://processing.org/reference/libraries/io/PWM.html) channel exposed on the pin header, which is furthermore disabled by default, as it is shared with the on-board audio functionality. To enable it, add the line `dtoverlay=pwm-overlay` to the bottom of the `/boot/config.txt` file and restart.
 
-After restarting, [PWM.list()](https://processing.org/reference/libraries/io/PWM_list_.html) should return `pwmchip0/pwm0` and pwmchip0/pwm1`.
+After restarting, [PWM.list()](https://processing.org/reference/libraries/io/PWM_list_.html) should return `pwmchip0/pwm0` and `pwmchip0/pwm1`.
 
 ### Serial
