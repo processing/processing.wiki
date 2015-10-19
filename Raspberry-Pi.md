@@ -16,10 +16,20 @@ There is also an open source Mesa driver for the graphics core in development, w
 
 Processing has a new [Hardware I/O](https://processing.org/reference/libraries/io/index.html) library that was extensively tested with the Pi.
 
+#### GPIO
+
+
+
 #### I2C
 
 The Pi has one (publicly exposed) hardware I2C interface. To use it in Processing (with the [I2C](https://processing.org/reference/libraries/io/I2C.html) class in processing.io), open the **Raspberry Pi Configuration** (under *Menu*, *Preferences*), navigate to the *Interfaces* tab, enable I2C and then restart your Pi.
 
+#### LEDs
+
+
+
 #### SPI
 
 The Pi two hardware SPI interfaces, but which share all but the SS (*Slave Select*) pins. To use it in Processing (with the [SPI](https://processing.org/reference/libraries/io/SPI.html) class in processing.io), open the **Raspberry Pi Configuration** (under *Menu*, *Preferences*), navigate to the *Interfaces* tab, enable SPI and then restart your Pi.
+
+#### PWM
