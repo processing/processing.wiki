@@ -18,8 +18,8 @@ Processing has a new [Hardware I/O](https://processing.org/reference/libraries/i
 
 #### I2C
 
-The Pi has one (publicly exposed) hardware I2C interface. To use it in Processing (with the [I2C class](https://processing.org/reference/libraries/io/I2C.html) in processing.io), open the **Raspberry Pi Configuration** (under *Menu*, *Preferences*), navigate to the *Interfaces* tab, enable I2C and then restart your Pi.
+The Pi has one (publicly exposed) hardware I2C interface. To use it in Processing (with the [I2C](https://processing.org/reference/libraries/io/I2C.html) class in processing.io), open the **Raspberry Pi Configuration** (under *Menu*, *Preferences*), navigate to the *Interfaces* tab, enable I2C and then restart your Pi.
 
 #### SPI
 
-The Pi two hardware SPI interfaces, but which share all but the SS (*Slave Select*) pins. To use it in Processing (with the [SPI class](https://processing.org/reference/libraries/io/SPI.html) in processing.io), open the **Raspberry Pi Configuration** (under *Menu*, *Preferences*), navigate to the *Interfaces* tab, enable SPI and then restart your Pi.
+The Pi two hardware SPI interfaces, but which share all but the SS (*Slave Select*) pins. To use it in Processing (with the [SPI](https://processing.org/reference/libraries/io/SPI.html) class in processing.io), open the **Raspberry Pi Configuration** (under *Menu*, *Preferences*), navigate to the *Interfaces* tab, enable SPI and then restart your Pi.
