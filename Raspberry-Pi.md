@@ -24,7 +24,7 @@ Processing has a new [Hardware I/O](https://processing.org/reference/libraries/i
 
 The Pi has one (publicly exposed) hardware I2C interface. To use it in Processing (with the [I2C](https://processing.org/reference/libraries/io/I2C.html) class in processing.io), open the **Raspberry Pi Configuration** (under *Menu*, *Preferences*), navigate to the *Interfaces* tab, enable I2C and then restart your Pi.
 
-After restarting, [I2C.list()](https://processing.org/reference/libraries/io/I2C_list_.html) should return one interface: e.g. "i2c-1" on the Pi 2. The interface is located on pins 3 (SDA) and 5 (SCL) on the Pi's header. (see [pinout](https://pi.gadgetoid.com/pinout)) Ground is conveniently located right next to it, on pin 6. Use it together with the 3.3V supply on pin 1, since that is the level that the Pi expects.
+After restarting, [I2C.list()](https://processing.org/reference/libraries/io/I2C_list_.html) should return one interface: e.g. `i2c-1` on the Pi 2. The interface is located on pins 3 (SDA) and 5 (SCL) on the Pi's header. (see [pinout](https://pi.gadgetoid.com/pinout)) Ground is conveniently located right next to it, on pin 6. Use it together with the 3.3V supply on pin 1, since that is the level that the Pi expects.
 
 #### LEDs
 
@@ -32,6 +32,10 @@ After restarting, [I2C.list()](https://processing.org/reference/libraries/io/I2C
 #### SPI
 
 The Pi two hardware SPI interfaces, but which share all but the SS (*Slave Select*) pins. To use it in Processing (with the [SPI](https://processing.org/reference/libraries/io/SPI.html) class in processing.io), open the **Raspberry Pi Configuration** (under *Menu*, *Preferences*), navigate to the *Interfaces* tab, enable SPI and then restart your Pi.
+
+After restarting, [SPI.list()](https://processing.org/reference/libraries/io/I2C_list_.html) should return two interfaces `spidev0.0` and `spidev0.1`.
+
+The interfaces' pins are located on the Pi's header on pins 19 (MOSI), 21 (MISO), 23 (SCLK), 24 (SS, aka CE0) and 26 (SS, aka CE1). (see [pinout](https://pi.gadgetoid.com/pinout)) When using `spidev0.0`, pin 24 (CE0) is being pulled low during a transaction, while pin26 (CE1) remains unchanged. When using `spidev0.1`, pin 26 (CE1) is being pulled low, while pin24 (CE0) remains unchanged. This is two address two devices on the same data & clock lines.
 
 #### PWM
 
