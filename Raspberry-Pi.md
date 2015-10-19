@@ -27,9 +27,11 @@ The Pi has one (publicly exposed) hardware I2C interface. To use it in Processin
 #### LEDs
 
 
-
 #### SPI
 
 The Pi two hardware SPI interfaces, but which share all but the SS (*Slave Select*) pins. To use it in Processing (with the [SPI](https://processing.org/reference/libraries/io/SPI.html) class in processing.io), open the **Raspberry Pi Configuration** (under *Menu*, *Preferences*), navigate to the *Interfaces* tab, enable SPI and then restart your Pi.
 
 #### PWM
+
+
+### Serial
