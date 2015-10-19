@@ -38,7 +38,9 @@ The Pi has two on-board LEDs, `led0` and `led1`, which can be controlled through
 
 Since the regular user (named `pi`) is by default not permitted to write to the LED device, you must enable this **once** by running
 
-    sudo sudo sed -i 's_exit 0_chmod -R a+rw /sys/class/leds/*\nexit 0_' rc.local
+    sudo sed -i 's|exit 0|chmod -R a+rw /sys/class/leds/*\nexit 0|' rc.local
+
+After a restart, the devices should be read- and writable by any user. (This can be confirmed by running `ls -l /sys/class/leds/led0/brightness`.)
 
 #### SPI
 
