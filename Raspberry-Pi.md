@@ -42,7 +42,7 @@ Since the regular user (named `pi`) is by default not permitted to write to the 
 
 After a restart, the devices should be read- and writable by any user. (This can be confirmed by running `ls -l /sys/class/leds/led0/brightness`. The resulting line should start with `-rw-rw-rw-`.)
 
-On the Pi, `led0` is the green (I/O) light, while `led1` is the red (power) light.
+On the Pi, `led0` is the green (I/O activity) light, while `led1` is the red (power) light.
 
 #### SPI
 
@@ -54,5 +54,6 @@ The interfaces' pins are located on the Pi's header on pins 19 (MOSI), 21 (MISO)
 
 #### PWM
 
+The Pi has a single hardware pulse-width modulation 
 
 ### Serial
