@@ -18,7 +18,13 @@ Processing has a new [Hardware I/O](https://processing.org/reference/libraries/i
 
 #### GPIO
 
+There is no special configuration necessary to use the digital pins with [digitalRead()](), [digitalWrite()]() etc.
 
+Keep in mind that the Pi uses *3.3V level*, rather then the 5V of the Arduino Uno. The pins are said to be not 5V tolerant, so make sure to keep your voltages to 3.3V.
+
+Each pin is rated up to *16 mA* per pin, with a total of *50 mA* across all pins. (The Arduino UNO is 20 mA @ 5V per pin.) Make sure not to draw more.
+
+The Hardware I/O library's [GPIO](https://processing.org/reference/libraries/io/GPIO.html) class uses GPIO numbers with its methods. Those are not the same as the physical pin numbers of the pin header. (see [pinout](https://pi.gadgetoid.com/pinout)) You can use the special [RPI](https://processing.org/reference/libraries/io/RPI.html) class to use physical pin number in your sketch: e.g. pin 7 on the header can be addressed by `RPI.PIN7` instead of (GPIO) `4`.
 
 #### I2C
 
