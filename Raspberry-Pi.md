@@ -59,3 +59,9 @@ The Pi has only one [PWM](https://processing.org/reference/libraries/io/PWM.html
 Unfortunately, controlling it from the sysfs kernel interface doesn't seem to be working at this time.
 
 ### Serial
+
+The Pi has one serial port, exposed on pins 8 (TXD) and 10 (RXD). (see [pinout](https://pi.gadgetoid.com/pinout)) Like all other pins, these operate on 3.3V TTL levels, instead of the RS-232 voltage levels normally expected from a computer's "serial port". By default, the serial port is used to be able to command the Pi remotely, by offering a "shell", through which one can type in commands and receive screen output as on a local terminal.
+
+To use it instead with Processing's [Serial](https://processing.org/reference/libraries/serial/index.html) library, open the **Raspberry Pi Configuration** (under *Menu*, *Preferences*), navigate to the *Interfaces* tab, disable Serial and then restart your Pi. The serial port will be called `/dev/ttyACM0`.
+
+Using USB-connected Arduino boards, etc. is equally possible. They will show up as `/dev/ttyUSB0`, etc.
