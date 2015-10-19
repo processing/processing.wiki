@@ -42,7 +42,7 @@ Since the regular user (named `pi`) is by default not permitted to write to the 
 
 After a restart, the devices should be read- and writable by any user. (This can be confirmed by running `ls -l /sys/class/leds/led0/brightness`. The resulting line should start with `-rw-rw-rw-`.)
 
-On the Pi, `led0` is the green (I/O activity) light, while `led1` is the red (power) light.
+On the Pi, `led0` is the green (I/O activity) light, while `led1` is the red (power) light. They only can be turned on and off, so [brightness()](https://processing.org/reference/libraries/io/LED_brightness_.html) values besides 0.0 and 1.0 have no effect.
 
 #### SPI
 
