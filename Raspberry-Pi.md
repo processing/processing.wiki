@@ -40,7 +40,9 @@ Since the regular user (named `pi`) is by default not permitted to write to the 
 
     sudo sed -i 's|exit 0|chmod -R a+rw /sys/class/leds/*\nexit 0|' rc.local
 
-After a restart, the devices should be read- and writable by any user. (This can be confirmed by running `ls -l /sys/class/leds/led0/brightness`.)
+After a restart, the devices should be read- and writable by any user. (This can be confirmed by running `ls -l /sys/class/leds/led0/brightness`. The resulting line should start with `-rw-rw-rw-`.)
+
+On the Pi, `led0` is the green (I/O) light, while `led1` is the red (power) light.
 
 #### SPI
 
