@@ -24,9 +24,7 @@ Processing has a new [Hardware I/O](https://processing.org/reference/libraries/i
 
 The Pi has one (publicly exposed) hardware I2C interface. To use it in Processing (with the [I2C](https://processing.org/reference/libraries/io/I2C.html) class in processing.io), open the **Raspberry Pi Configuration** (under *Menu*, *Preferences*), navigate to the *Interfaces* tab, enable I2C and then restart your Pi.
 
-After restarting, [I2C.list()](https://processing.org/reference/libraries/io/I2C_list_.html) should return one interface: e.g. "i2c-1" on the Pi 2. The interface is located on pins 3 (SDA) and 5 (SCL) on the Pi's header. Ground is conveniently located right next to it, on pin 6. Use the 3.3V supply on pin 1, since this is the level that the Pi expects. (see [pinout](https://pi.gadgetoid.com/pinout))
-
-The Pi's SDA (data) pin is pin 3 on the header, the SCL (clock) pin is pin 5. Ground is conveniently located right next to it, on pin 6.
+After restarting, [I2C.list()](https://processing.org/reference/libraries/io/I2C_list_.html) should return one interface: e.g. "i2c-1" on the Pi 2. The interface is located on pins 3 (SDA) and 5 (SCL) on the Pi's header. (see [pinout](https://pi.gadgetoid.com/pinout)) Ground is conveniently located right next to it, on pin 6. Use the 3.3V supply on pin 1, since this is the level that the Pi expects.
 
 #### LEDs
 
