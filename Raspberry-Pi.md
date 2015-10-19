@@ -37,8 +37,6 @@ After restarting, [SPI.list()](https://processing.org/reference/libraries/io/I2C
 
 The interfaces' pins are located on the Pi's header on pins 19 (MOSI), 21 (MISO), 23 (SCLK), 24 (SS, aka CE0) and 26 (SS, aka CE1). (see [pinout](https://pi.gadgetoid.com/pinout)) When using `spidev0.0`, pin 24 (CE0) is being pulled low during a transaction, while pin26 (CE1) remains unchanged. When using `spidev0.1`, pin 26 (CE1) is being pulled low, while pin24 (CE0) remains unchanged. (This is to be able to address two devices on the same data & clock lines.)
 
-There's no way for the Pi to check whether a SPI transmission was successful or not, besides looking at the (hopefully meaningful) data that came back. So don't assume everything is wired correctly if you didn't get a red error message in your sketch.
-
 #### PWM
 
 
