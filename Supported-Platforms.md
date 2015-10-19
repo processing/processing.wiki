@@ -133,11 +133,7 @@ AmigaOS, BeOS... whatever, do the following:
 
 #### ARM Linux
 
-Processing is designed (and supported) to run on Oracle Java. While
-people have had various degrees of success with running it on ARM based
-devices like the Raspberry Pi (ARM 11) using open-jdk, etc, 
-we have no plans to support it. Using an alternative to Oracle Java
-will break Processing.
+See the [ARM Linux](ARM-Linux) page for details.
 
 #### OpenBSD
 
