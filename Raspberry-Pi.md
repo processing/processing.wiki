@@ -34,6 +34,11 @@ After restarting, [I2C.list()](https://processing.org/reference/libraries/io/I2C
 
 #### LEDs
 
+The Pi has two on-board LEDs, `led0` and `led1`, which can be controlled through the [LED](https://processing.org/reference/libraries/io/LED.html) class in Processing.
+
+Since the regular user (named `pi`) is by default not permitted to write to the LED device, you must enable this **once** by running
+
+    sudo sudo sed -i 's/exit 0/chmod -R a+rw \/sys\/class\/leds\/*\nexit 0/' rc.local
 
 #### SPI
 
