@@ -82,7 +82,7 @@ The following classes have been sufficiently documented for use in `Tool` classe
 
 The base class for the main Processing application.
 
-[`processing.app.Editor`](https://github.com/processing/processing/blob/master/app/src/processing/app/Editor.java)
+[`processing.app.ui.Editor`](https://github.com/processing/processing/blob/master/app/src/processing/app/ui/Editor.java)
 
 Main editor panel for the Processing Development Environment.
 
