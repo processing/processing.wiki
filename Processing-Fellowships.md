@@ -2,6 +2,7 @@ There are ideas for Processing Foundation Fellowships, which includes Processing
 
 Priorities:
 + Community and diversity initiatives
++ Translation infrastructure lead for Processing and p5
 + GUI library for p5.js with CSS
 + Rita library extensions and documentation (short book)
 + Processing.py documentation and web work
