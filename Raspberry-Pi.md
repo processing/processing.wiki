@@ -1,6 +1,6 @@
 ### Introduction
 
-The original Raspberry Pi contained an ARMv6 CPU, 256 or 512 MB RAM, and Broadcom VideoCore IV graphics. The Raspberry Pi 2 contains a quart-core ARMv7 CPU, 1 GB of RAM, and the same graphics as the original Pi.
+The original Raspberry Pi contained an ARMv6 CPU, 256 or 512 MB RAM, and Broadcom VideoCore IV graphics. The Raspberry Pi 2 contains a quad-core ARMv7 CPU, 1 GB of RAM, and the same graphics as the original Pi.
 
 Both primarily run a modified version of the Debian Linux distribution named [Raspbian](http://www.raspbian.org/) that was made to run on the ARMv6 CPU (and higher).
 
