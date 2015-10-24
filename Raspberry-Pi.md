@@ -6,6 +6,10 @@ Both primarily run a modified version of the Debian Linux distribution named [Ra
 
 On the Pi 2 it is also possible to run other unmodified Linux distributions, such as Debian or Fedora, since those settled on the ARMv7 architecture as their "baseline" for modern ARM support. Yet on those distributions you might not have the necessary kernel modules and graphics library to make full use of the Pi's peripherals. This page thus specifically talks about running Processing on Raspbian, on either the Pi or the Pi 2! (see also: [General notes about running Processing on ARM](ARM-Linux#general-limitations))
 
+### Download
+
+Starting with Processing 3.0.1, releases are available on the download page. A full Raspbian image is available [here](http://download.processing.org/processing-3.0.1-linux-raspbian.zip). 
+
 ### Graphics
 
 The Pi's graphics core exposes OpenGL ES 2.0, which is supported by Processing P2D and P3D renderer, thanks to specific enablement in the underlying library, JOGL. The graphics driver are built around a closed-source driver (found in `/opt/vc`), which limits our ability to troubleshoot bugs for the moment.
