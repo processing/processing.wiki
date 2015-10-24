@@ -35,6 +35,7 @@ To get the latest updates, just run `git pull` from the command line (or GUI cli
 ## That didn't work
 
 Oh well, here are more details for what may have gone wrong. 
+* If you are working in a proxy environment use `ant run -autoproxy`.
 
 * If it was working in the past, try removing the `work` folder. On OS X, that's build/macosx/work, on Windows, it's build/windows/work, and so on. When larger changes occur, sometimes an old work directory can cause problems. 
 
