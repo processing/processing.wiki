@@ -117,11 +117,28 @@ line to \~/.processing/preferences.txt that specifies its location:
 
 `launcher.linux = /path/to/launcher_app`
 
+ARM Linux
+=========
+
+#### Devices
+
+For new devices, please start a new page:
+
+* [Raspberry Pi & Raspberry Pi 2](Raspberry-Pi)
+
+#### FX2D
+
+The experimental FX2D renderer is not supported on ARM, because Oracle dropped support for JavaFX on ARM devices with Java 8u33. We might want to try using [OpenJFX](http://openjdk.java.net/projects/openjfx/) project in the future, but as of now this is unsupported.
+
+#### OpenJDK
+
+Processing is designed (and supported) to run on Oracle Java. The tar-ball comes with a recent version of Oracle's runtime for hard-float ARMv6 (and higher) architectures.
+
 Other Platforms
 ===============
 
 Because Processing is written in Java, it should run on any platform
-that supports Java 1.6. If you'd like to get it running on BSD, Irix,
+that supports Java 8. If you'd like to get it running on BSD, Irix,
 AmigaOS, BeOS... whatever, do the following:
 
 1.  Download the Linux version, and replace the “java” folder with
@@ -130,10 +147,6 @@ AmigaOS, BeOS... whatever, do the following:
 2.  Next, mess with the shell script if necessary to get things up and
     running.
 3.  If you have success, share the details for others.
-
-#### ARM Linux
-
-See the [ARM Linux](ARM-Linux) page for details.
 
 #### OpenBSD
 
