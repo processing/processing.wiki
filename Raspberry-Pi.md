@@ -70,6 +70,8 @@ It is currently necessary to use the audio output, however brief, before the PWM
 
 After this, [PWM.list()](https://processing.org/reference/libraries/io/PWM_list_.html) should return `pwmchip0/pwm0` and `pwmchip0/pwm1`. `pwmchip0/pwm0` is located on the Pi's header on pin 12, as well as on the right channel of the audio jack. (see [pinout](https://pi.gadgetoid.com/pinout)) `pwmchip0/pwm1` seems to be only accessible on the left channel of the audio jack.
 
+Unfortunately, the Linux kernel doesn't send out notifications to user-space after a new channel has been requested, which would allow the udev program to change its permissions. Because of this, it is currently necessary to run Processing as the root user to use PWM output.
+
 ### Serial
 
 The Pi has one serial port, exposed on pins 8 (TXD) and 10 (RXD). (see [pinout](https://pi.gadgetoid.com/pinout)) Like all other pins, these operate on 3.3V TTL levels, instead of the RS-232 voltage levels normally expected from a computer's "serial port". By default, the serial port is used to be able to command the Pi remotely, by offering a "shell", through which one can type in commands and receive screen output as on a local terminal.
