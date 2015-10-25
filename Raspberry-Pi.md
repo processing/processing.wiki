@@ -68,7 +68,7 @@ The Pi has only one [PWM](https://processing.org/reference/libraries/io/PWM.html
 
 It is currently necessary to use the audio output, however brief, before the PWM channel can be used, since this sets up the required internal clocks. Run e.g. `omxplayer example.mp3` from the terminal. (But make sure no sound is being played back while you actually use the PWM channel. Again, those functions share the same underlying hardware.)
 
-After this, [PWM.list()](https://processing.org/reference/libraries/io/PWM_list_.html) should return `pwmchip0/pwm0` and pwmchip0/pwm1`. `pwmchip0/pwm0` is located on the Pi's header on pin 12, as well as on the right channel of the audio jack. (see [pinout](https://pi.gadgetoid.com/pinout)) `pwmchip0/pwm1` seems to be only accessible on the left channel of the audio jack.
+After this, [PWM.list()](https://processing.org/reference/libraries/io/PWM_list_.html) should return `pwmchip0/pwm0` and `pwmchip0/pwm1`. `pwmchip0/pwm0` is located on the Pi's header on pin 12, as well as on the right channel of the audio jack. (see [pinout](https://pi.gadgetoid.com/pinout)) `pwmchip0/pwm1` seems to be only accessible on the left channel of the audio jack.
 
 ### Serial
 
