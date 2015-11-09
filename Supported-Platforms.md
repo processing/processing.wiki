@@ -130,6 +130,10 @@ For new devices, please start a new page:
 
 The experimental FX2D renderer is not supported on ARM, because Oracle dropped support for JavaFX on ARM devices with Java 8u33. We might want to try using [OpenJFX](http://openjdk.java.net/projects/openjfx/) project in the future, but as of now this is unsupported.
 
+#### Library: OpenCV
+
+A test version of OpenCV for Processing, with support for armv6hf, can be found [here](http://sukzessiv.net/~gohai/p5-arm/processing-opencv-armv6hf-396beb0.zip). ([PR](https://github.com/atduskgreg/opencv-processing/pull/88))
+
 #### OpenJDK
 
 Processing is designed (and supported) to run on Oracle Java. The tar-ball comes with a recent version of Oracle's runtime for hard-float ARMv6 (and higher) architectures.
