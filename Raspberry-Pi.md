@@ -8,9 +8,13 @@ On the Pi 2 it is also possible to run other unmodified Linux distributions, suc
 
 ### Download
 
-Starting with Processing 3.0.1, releases are available on the download page. A full Raspbian image with Processing pre-installed is available [here](http://download.processing.org/processing-3.0.1-linux-raspbian.zip).
+Starting with Processing 3.0.1, releases are available on the download page. A full Raspbian image with Processing pre-installed is available [*here*](http://download.processing.org/processing-3.0.1-linux-raspbian.zip).
 
 Try using [The Unarchiver](http://wakaba.c3.cx/s/apps/unarchiver.html) on OS X if extracting it with the stock Archive Utility yields a .cpgz file. See also: [Installing Operating System Images](https://www.raspberrypi.org/documentation/installation/installing-images/README.md)
+
+Alternatively, if you already have an existing installation of Raspbian, you can install Processing by running the following in a terminal
+
+    curl https://processing.org/download/install-arm.sh | sudo sh
 
 ### Graphics
 
