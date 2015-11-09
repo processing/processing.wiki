@@ -12,7 +12,7 @@ Starting with Processing 3.0.1, releases are available on the download page. A f
 
 Try using [The Unarchiver](http://wakaba.c3.cx/s/apps/unarchiver.html) on OS X if extracting it with the stock Archive Utility yields a .cpgz file. See also: [Installing Operating System Images](https://www.raspberrypi.org/documentation/installation/installing-images/README.md)
 
-Alternatively, if you already have an existing installation of Raspbian you want to keep, you can install Processing by running the following in a terminal
+Alternatively, if you already have an existing installation of Raspbian you want to keep, you can install Processing by running the following in a terminal:
 
     curl https://processing.org/download/install-arm.sh | sudo sh
 
