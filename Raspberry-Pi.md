@@ -79,3 +79,7 @@ The Pi has one serial port, exposed on pins 8 (TXD) and 10 (RXD). (see [pinout](
 To use it instead with Processing's [Serial](https://processing.org/reference/libraries/serial/index.html) library, open the **Raspberry Pi Configuration** (under *Menu*, *Preferences*), navigate to the *Interfaces* tab, disable Serial and then restart your Pi. The serial port will be called `/dev/ttyACM0`.
 
 Using USB-connected Arduino boards, etc., is possible without any configuration. They will show up as `/dev/ttyUSB0`, etc.
+
+### Other libraries
+
+See [General notes about running Processing on ARM](Supported-Platforms#arm-linux).
