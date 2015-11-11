@@ -134,6 +134,10 @@ The experimental FX2D renderer is not supported on ARM, because Oracle dropped s
 
 A test version of OpenCV for Processing, with support for armv6hf, can be found [here](http://sukzessiv.net/~gohai/p5-arm/processing-opencv-armv6hf-396beb0.zip). ([PR](https://github.com/atduskgreg/opencv-processing/pull/88))
 
+#### Library: OpenKinect
+
+A test version of [Open Kinect for Processing](http://shiffman.net/p5/kinect/), with support for armv6hf, can be found [here](http://sukzessiv.net/~gohai/p5-arm/processing-openkinect-arm-fixes-4d25eb2.zip). (PR [#1](https://github.com/shiffman/OpenKinect-for-Processing/pull/46) [#2](https://github.com/shiffman/OpenKinect-for-Processing/pull/50)) On most ARM devices this will only work (if at all) with the Kinect 1, because of the high demand on USB throughput of the Kinect 2. Don't forget to place the file [51-kinect.rules](https://raw.githubusercontent.com/OpenKinect/libfreenect/master/platform/linux/udev/51-kinect.rules) in `/etc/udev/rules.d` for Processing to be able to access the Kinect's camera.
+
 #### OpenJDK
 
 Processing is designed (and supported) to run on Oracle Java. The tar-ball comes with a recent version of Oracle's runtime for hard-float ARMv6 (and higher) architectures.
