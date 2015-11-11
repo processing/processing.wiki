@@ -84,6 +84,6 @@ To use it instead with Processing's [Serial](https://processing.org/reference/li
 
 Using USB-connected Arduino boards, etc., is possible without any configuration. They will show up as `/dev/ttyUSB0`, etc.
 
-### Other libraries
+### Other libraries (OpenCV, OpenKinect, etc)
 
 See [General notes about running Processing on ARM](Supported-Platforms#arm-linux).
