@@ -20,3 +20,4 @@ Secondary:
 + Physics library
 + Toxiclibs documentation and revival
 + Processing Tool for syntax highlighting that uses the same format as http://colorsublime.com/
++ Processing IDE function autocomplete/hints that appear as you type
