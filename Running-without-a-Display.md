@@ -27,7 +27,7 @@ You don't actually need the JDK to run the sketch so this is also ok:
 sudo apt-get install default-jre
 ```
 
-Make sure you do not specify a "headless" Java, as then the simulated window trick will no longer work.
+Make sure you do not specify a "headless" Java (for example `openjdk-7-jre-headless`), as then the simulated window trick will no longer work.
 
 ### Why? 
 
