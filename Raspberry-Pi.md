@@ -84,6 +84,12 @@ To use it instead with Processing's [Serial](https://processing.org/reference/li
 
 Using USB-connected Arduino boards, etc., is possible without any configuration. They will show up as `/dev/ttyUSB0`, etc.
 
+### Touchscreen
+
+The [simpletouch library](http://sukzessiv.net/~gohai/p5-arm/processing-simpletouch.zip) allows you to track up to 10 simultaneous fingers on top of the [official Raspberry Pi display](https://www.raspberrypi.org/blog/the-eagerly-awaited-raspberry-pi-display/), or any other touchpad with the necessary linux drivers.
+
+The two example sketches the library comes with explain how to use it.
+
 ### Other libraries (OpenCV, OpenKinect, etc)
 
 See [General notes about running Processing on ARM](Supported-Platforms#arm-linux).
