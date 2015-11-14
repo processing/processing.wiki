@@ -142,6 +142,8 @@ A test version of [Open Kinect for Processing](http://shiffman.net/p5/kinect/), 
 
 The [simpletouch library](http://sukzessiv.net/~gohai/p5-arm/processing-simpletouch.zip) makes it possible to use any multi-touch-enabled display or trackpad with Processing, as long as the device is supported by the Linux kernel. This library is not yet available through the Contribution Manager.
 
+The two example sketches the library comes with explain how to use it. Please file issues [here](https://github.com/gohai/processing-simpletouch/issues/new).
+
 #### OpenJDK
 
 Processing is designed (and supported) to run on Oracle Java. The tar-ball comes with a recent version of Oracle's runtime for hard-float ARMv6 (and higher) architectures.
