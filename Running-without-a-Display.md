@@ -15,6 +15,20 @@ export DISPLAY=":1"
 
 Finally, run a sketch that's been exported as a Linux application from the PDE.
 
+The above assumes that Java is already installed.  If Java is not installed, you'll need to do something like:
+
+```
+sudo apt-get install default-jdk
+```
+
+You don't actually need the JDK to run the sketch so this is also ok:
+
+```
+sudo apt-get install default-jre
+```
+
+Make sure you do not specify a "headless" Java, as then the simulated window trick will no longer work.
+
 ### Why? 
 
 It's necessary to use the virtual frame buffer because it would require a truly ridiculous amount of work to make Processing so general that it could be done without a display. This would involve a great deal of code and abstraction that simply doesn't make sense when 99.9999% of the code created with Processing will be run with a display. Happily, this method works well and prevents us from needing to double the size of `PApplet`.
