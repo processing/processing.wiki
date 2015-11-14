@@ -86,9 +86,9 @@ Using USB-connected Arduino boards, etc., is possible without any configuration.
 
 ### Touchscreen
 
-The [simpletouch library](http://sukzessiv.net/~gohai/p5-arm/processing-simpletouch.zip) allows you to track up to 10 simultaneous fingers on top of the official [Raspberry Pi display](https://www.raspberrypi.org/blog/the-eagerly-awaited-raspberry-pi-display/), or any other multi-touch-enabled display or touchpad, provided it comes with the necessary kernel drivers.
+The [simpletouch library](http://sukzessiv.net/~gohai/p5-arm/processing-simpletouch.zip) allows you to track up to 10 simultaneous fingers on top of the official [Raspberry Pi display](https://www.raspberrypi.org/blog/the-eagerly-awaited-raspberry-pi-display/), or any other multi-touch-enabled display or touchpad (provided it comes with the necessary kernel drivers).
 
-The two example sketches the library comes with explain how to use it.
+The two example sketches the library comes with explain how to use it. Please file issues [here](https://github.com/gohai/processing-simpletouch/issues/new).
 
 ### Other libraries (OpenCV, OpenKinect, etc)
 
