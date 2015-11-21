@@ -34,4 +34,8 @@ You will notice that the default desktop environment is very sparse compared to 
 
 Install Processing by running the following in a terminal:
 
-curl https://processing.org/download/install-arm.sh | sudo sh
+    curl https://processing.org/download/install-arm.sh | sudo sh
+
+Start Processing like this:
+
+    processing
