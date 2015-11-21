@@ -1,6 +1,8 @@
 ### Introduction
 
-Differences to the Raspberry Pi:
+The BeagleBone Black is a single-board computer designed by the BeagleBoard.org foundation, which includes several employees of the semiconductor manufacturer Texas Instruments "creating powerful, open, and embedded devices". The board also build around a *system-on-a-chip* (SoC) by TI, the AM3358. All aspects of the hardware design are [open source](http://elinux.org/Beagleboard:BeagleBoneBlack#Hardware_Files).
+
+### Practical differences to the Raspberry Pi:
 
 * uses a Mini USB connector for power, compared to the more common Micro USB one on the Raspberry Pi
 * uses a Micro HDMI connector ("Type D"), compared to the regular HDMI one on the Pi
