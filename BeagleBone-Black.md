@@ -27,3 +27,11 @@ The current software version can be established by running the following in a te
     cat /etc/dogtag
 
 With the Debian 7 image above this outputs e.g. `BeagleBoard.org Debian Image 2015-11-12`.
+
+You will notice that the default desktop environment is very sparse compared to the one one the Raspberry Pi. Right click anywhere on the Desktop to get access to a menu that lets you open a Terminal, among other things.
+
+### Download
+
+Install Processing by running the following in a terminal:
+
+curl https://processing.org/download/install-arm.sh | sudo sh
