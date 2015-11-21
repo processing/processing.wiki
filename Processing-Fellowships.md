@@ -1,7 +1,7 @@
 There are ideas for Processing Foundation Fellowships, which includes Processing, p5.js, Processing.py, Processing for Android, and other potential initiatives related to the core mission of the Processing Foundation.
 
 Priorities:
-+ Community and diversity initiatives
++ Community and diversity initiatives: we are very interested in any project that involves reaching new audiences, or makes using or contributing to these platforms more welcoming and inclusive.
 + Education resources, tutorials, examples, teacher outreach.
 + p5.js community video (translating the [community statement](http://p5js.org/community/) into video form)
 + Translate-a-thon coordination to crowdsource p5.js and Processing website and reference materials for other languages.
