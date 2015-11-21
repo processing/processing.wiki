@@ -2,6 +2,8 @@ There are ideas for Processing Foundation Fellowships, which includes Processing
 
 Priorities:
 + Community and diversity initiatives
++ Education resources, tutorials, examples, teacher outreach.
++ Translate-a-thon coordination to crowdsource p5.js and Processing website and reference materials for other languages.
 + Translation infrastructure for Processing and p5
 + Projects that expand the IDEs and documentation for accessibility
 + p5.js documentation and web work
