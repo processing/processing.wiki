@@ -124,7 +124,6 @@ ARM Linux
 
 For new devices, please start a new page:
 
-* [BeagleBone Black](BeagleBone-Black)
 * [Raspberry Pi & Raspberry Pi 2](Raspberry-Pi)
 
 #### FX2D
