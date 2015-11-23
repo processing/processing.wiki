@@ -13,7 +13,7 @@ Priorities:
 + p5.js documentation and web work
 + Education tools, for example classroom management tool for easy submission, sharing, and review of sketches
 
-Ideas:
+Other ideas:
 + Link in a browser to open a Processing or p5.js project in the IDEs
 + GUI library for p5.js with CSS
 + Rita library extensions and documentation (short book)
