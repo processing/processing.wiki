@@ -15,7 +15,6 @@ Priorities:
 + Processing Raspberry PI integration
 + Python and C
 + p5.js 3D wizard
-+ p5.js online sketchbook
 
 Secondary:
 + Link in a browser to open a PDE file
