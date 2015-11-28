@@ -130,6 +130,12 @@ For new devices, please start a new page:
 
 The experimental FX2D renderer is not supported on ARM, because Oracle dropped support for JavaFX on ARM devices with Java 8u33. We might want to try using [OpenJFX](http://openjdk.java.net/projects/openjfx/) project in the future, but as of now this is unsupported.
 
+#### Libraries
+
+Most libraries from the Contribution Manager work just fine without any change necessary to run on ARM. Exception to this are libraries that comes with parts written in "native code", which are platform- and architecture-dependent, and hence need updating. As a general rule of thumb: if you find (sub-) directories for different platforms inside the library's `library` directory, then this is likely the case.
+
+If you find a library that's not working, or if you need help compiling a library for ARM, please open a [bug report](https://github.com/processing/processing/issues/new?labels=arm&assignee=gohai).
+
 #### Library: OpenCV
 
 A test version of OpenCV for Processing, with support for armv6hf, can be found [here](http://sukzessiv.net/~gohai/p5-arm/processing-opencv-armv6hf-396beb0.zip). ([PR](https://github.com/atduskgreg/opencv-processing/pull/88))
