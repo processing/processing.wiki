@@ -132,9 +132,9 @@ The experimental FX2D renderer is not supported on ARM, because Oracle dropped s
 
 #### Libraries
 
-Most libraries from the Contribution Manager work just fine without any change necessary to run on ARM. Exception to this are libraries that comes with parts written in "native code", which are platform- and architecture-dependent, and hence need updating. As a general rule of thumb: if you find (sub-) directories for different platforms inside the library's `library` directory, then this is likely the case.
+Most libraries from the Contribution Manager work just fine without any change necessary to run on ARM. Exception to this are libraries that comes with parts written in "native code", which is platform- and architecture-dependent, and hence needs updating. As a general rule of thumb: if you find (sub-) directories for different platforms inside the library's `library` directory, then this is likely the case.
 
-If you find a library that's not working, or if you need help compiling a library for ARM, please open an [issue](https://github.com/processing/processing/issues/new?labels=arm&assignee=gohai).
+If you come across a library that's not working, or if you need help compiling a library for ARM, please open an [issue](https://github.com/processing/processing/issues/new?labels=arm&assignee=gohai).
 
 #### Library: OpenCV
 
