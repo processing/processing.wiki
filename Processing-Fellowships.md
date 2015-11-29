@@ -25,3 +25,4 @@ Other ideas:
 + Physics library
 + Toxiclibs documentation and revival
 + Processing Tool for syntax highlighting that uses the same format as http://colorsublime.com/
++ Augmented Live coding experience with projected table and syntax cards. Would be great in museums and such
