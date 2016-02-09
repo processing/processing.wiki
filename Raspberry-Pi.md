@@ -24,7 +24,7 @@ Due to a limitation of this driver, P3D is currently limited to using 2 lights.
 
 Certain sketches might run out of video memory and throw an exception mentioning `GL_OUT_OF_MEMORY`. You might be able to work around this by changing the *memory split* - the amount of memory allocated for the GPU from all system memory. To do so, open the **Raspberry Pi Configuration** (under *Menu*, *Preferences*), navigate to the *Performance* tab, change the amount of "GPU memory" and then restart your Pi.
 
-There is also an open source Mesa driver for the graphics core in development, which will implement full (desktop-level) OpenGL 2.0, but for the moment this is still work in progress.
+Starting with the February 2016 version, Raspbian also includes an experimental, open source [OpenGL driver](https://dri.freedesktop.org/wiki/VC4/). This driver is still in development, but might be worth trying out when experiencing issues with the default one. To enable or disable the driver, run `sudo raspi-config` and select the *GL Driver* option under *Advanced Options*.
 
 ### Hardware I/O
 
