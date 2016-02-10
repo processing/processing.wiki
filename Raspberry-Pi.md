@@ -16,7 +16,7 @@ Alternatively, if you already have an existing installation of Raspbian you want
 
     curl https://processing.org/download/install-arm.sh | sudo sh
 
-**Warning**: There is an issue with the latest Raspbian release (*February 2016*) that relates to the P2D and P3D renderer. It is suggested to use the prepared image linked above, or to apply the following workaround (once) `sudo mv /usr/lib/arm-linux-gnueabihf/libGLESv2.so.2.0.0 ~`.
+**Warning**: There is an issue with the latest Raspbian release (*February 2016*) that relates to the P2D and P3D renderer. It is suggested to use the prepared image linked above, or to apply the following workaround (once) `sudo mv /usr/lib/arm-linux-gnueabihf/libGLESv2.so.2.0.0 ~ && sudo ldconfig`.
 
 ### Graphics
 
