@@ -1,24 +1,26 @@
 ### Introduction
 
-The C.H.I.P. by Next Thing Co contains an ARMv7 CPU, 512 MB RAM, 4 GB of internal storage, WiFi, Bluetooth, and a Mali-400 graphics core.
+The C.H.I.P. by Next Thing Co contains an ARMv7 CPU, 512 MB RAM, 4 GB of internal storage, WiFi, Bluetooth, and an ARM Mali 400 graphics core.
 
-The basic board doesn't contain an HDMI port, but instead analog (composite) video is made available through a 2.5mm TRRS (Tip-ring-ring-sleeve) connector, which breaks out into a familiar RCA connector, with connections for composite video (yellow) and audio (red and black).
+The basic board doesn't have an HDMI port, but instead analog (composite) video through a 2.5mm TRRS (Tip-ring-ring-sleeve) connector, which breaks out into a familiar RCA connector, the latter with connections for composite video (yellow) as well as audio (red and black).
 
-Since the CHIP only has a single USB port, it might be useful to have a USB hub on hand, in order to attach e.g. a mouse, a keyboard, external storage and any additional devices.
+Since the CHIP only has a single USB port, it might be useful to have a USB hub on hand, in order to attach e.g. a mouse, a keyboard, external storage and additional devices.
 
-Since the ARMv7 architecture is supported by various Linux distributions, such as Debian or Fedora, it is possible to run a range of different distributions. Next Thing Co also makes a flavor of Debian available under the name *CHIP Operating System*, which is what this page and their very handy [documentation](http://docs.getchip.com/) assumes.
+The ARMv7 architecture is supported by various Linux distributions, such as Debian or Fedora, so one can run different flavors of Linux or potentially other operating systems on the CHIP. Next Thing Co also makes a flavor of Debian available under the name *CHIP Operating System*, which is what this page and their very handy [documentation](http://docs.getchip.com/) assumes.
+
+The CHIP Operating System leaves currently approximately 3.1 GB of internal storage to the user, to be used by Processing, sketches, data etc.
 
 ### Getting started
 
 #### TRRS-to-RCA cable
 
-There are some types of these cables that have the different signals arranged differently on the TRRS connector, so not every part (e.g. from eBay) will work. Consult the CHIP documentation for [details](http://docs.getchip.com/#about-the-trrs-connector).
+There are variants of this cable where the signals are arranged differently on the TRRS connector, so not every part, e.g. off eBay, will work. Consult the CHIP documentation for [details](http://docs.getchip.com/#about-the-trrs-connector).
 
 #### NTSC vs PAL
 
 The CHIP defaults to outputting a NTSC (480i) video format, which will work for most displays in North America, and many projectors that are able to handle both NTSC as well as PAL.
 
-If you however require a PAL (576i) video format, it is necessary to change a setting in the so-called bootloader, which can be accomplished by connecting a cable to the Serial (UART) pins of the CHIP, and interrupting the startup process by sending a character upon bootup. The procedure is explained in detail [here](http://docs.getchip.com/#ntsc-or-pal).
+If you, however, require a PAL (576i) video format, it is necessary to change a setting in the so-called bootloader, which can be accomplished by connecting a cable to the Serial (UART) pins of the CHIP, and interrupting the startup process by sending a character upon boot-up. The procedure is explained in detail [here](http://docs.getchip.com/#ntsc-or-pal).
 
 Using an old Arduino board, with the ATmega chip temporarily removed, is a thrifty alternative to buying a UART cable. Connect the Arduino's digital pin 0 (RX) to the CHIP's UART1-RX, the Arduino's digital pin 1 (TX) to the CHIP's UART1-TX, and both grounds (GND) together. (see CHIP [pinout](http://docs.getchip.com/#pin-headers))
 
@@ -37,7 +39,7 @@ Install Processing by running the following in a terminal:
 
 ### Graphics
 
-The CHIP hardware is capable of OpenGL ES 2.0 type graphics, but this is currently not supported by the CHIP Operating System. Only software rasterization is supported, which means that sketches using P3D or P2D will work, but very slowly.
+The CHIP hardware is capable of OpenGL ES 2.0 type graphics, but this is currently not supported by the CHIP Operating System. Only software rasterization is supported, which means that sketches using P3D or P2D will work, albeit at a very slow pace.
 
 ### Hardware I/O
 
@@ -47,7 +49,7 @@ Processing's [Hardware I/O](https://processing.org/reference/libraries/io/index.
 
 The pins XIO-P0 to XIO-P7 (see [pinout](http://docs.getchip.com/#how-you-see-gpio)) can be accessed as pins 408 to 415 with [digitalRead()](https://processing.org/reference/libraries/io/GPIO_digitalRead_.html), [digitalWrite()](https://processing.org/reference/libraries/io/GPIO_digitalWrite_.html) etc.
 
-Currently it is neccessary to run Processing with root privileges to access the GPIO pins. For this you need to start Processing like this in a terminal
+Currently it is necessary to run Processing with root privileges to access the GPIO pins. For this you need to start Processing like this in a terminal
 
     sudo processing
 
@@ -55,7 +57,7 @@ Currently it is neccessary to run Processing with root privileges to access the 
 
 The CHIP has two exposed hardware I2C interfaces, TWI1 and TWI2 (see [pinout](http://docs.getchip.com/#pin-headers)). These correspond to `i2c-1` and `i2c-2`.
 
-To use them in Processing it is currently necessary to give the chip user permissions to do so, by running the following commands in a terminal and restarting:
+To use them in Processing it is currently necessary to give the default user `chip` permissions to do so, by running the following commands in a terminal, and restarting afterwards:
 
     sudo usermod -a -G i2c chip
 
