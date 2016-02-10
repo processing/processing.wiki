@@ -125,6 +125,7 @@ ARM Linux
 For new devices, please start a new page:
 
 * [Raspberry Pi & Raspberry Pi 2](Raspberry-Pi)
+* [C.H.I.P.](C.H.I.P.) *in progress*
 
 #### FX2D
 
