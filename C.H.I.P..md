@@ -1,0 +1,82 @@
+### Introduction
+
+The C.H.I.P. by Next Thing Co contains an ARMv7 CPU, 512 MB RAM, 4 GB of internal storage, WiFi, Bluetooth, and a Mali-400 graphics core.
+
+The basic board doesn't contain an HDMI port, but instead analog (composite) video is made available through a 2.5mm TRRS (Tip-ring-ring-sleeve) connector, which breaks out into a familiar RCA connector, with connections for composite video (yellow) and audio (red and black).
+
+Since the CHIP only has a single USB port, it might be useful to have a USB hub on hand, in order to attach e.g. a mouse, a keyboard, external storage and any additional devices.
+
+Since the ARMv7 architecture is supported by various Linux distributions, such as Debian or Fedora, it is possible to run a range of different distributions. Next Thing Co also makes a flavor of Debian available under the name *CHIP Operating System*, which is what this page and their very handy [documentation](http://docs.getchip.com/) assumes.
+
+### Getting started
+
+#### TRRS-to-RCA cable
+
+There are some types of these cables that have the different signals arranged differently on the TRRS connector, so not every part (e.g. from eBay) will work. Consult the CHIP documentation for [details](http://docs.getchip.com/#about-the-trrs-connector).
+
+#### NTSC vs PAL
+
+The CHIP defaults to outputting a NTSC (480i) video format, which will work for most displays in North America, and many projectors that are able to handle both NTSC as well as PAL.
+
+If you however require a PAL (576i) video format, it is necessary to change a setting in the so-called bootloader, which can be accomplished by connecting a cable to the Serial (UART) pins of the CHIP, and interrupting the startup process by sending a character upon bootup. The procedure is explained in detail [here](http://docs.getchip.com/#ntsc-or-pal).
+
+Using an old Arduino board, with the ATmega chip temporarily removed, is a thrifty alternative to buying a UART cable. Connect the Arduino's digital pin 0 (RX) to the CHIP's UART1-RX, the Arduino's digital pin 1 (TX) to the CHIP's UART1-TX, and both grounds (GND) together. (see CHIP [pinout](http://docs.getchip.com/#pin-headers))
+
+#### Updating the CHIP
+
+While not strictly necessary, it is recommended to run the latest version of the CHIP's software.
+
+See the documentation for [flashing the firmware](http://docs.getchip.com/#flash-chip-firmware) and using apt-get to [update the software packages](http://docs.getchip.com/#apt-get) for details.
+
+### Download
+
+Install Processing by running the following in a terminal:
+
+    sudo apt-get install curl
+    curl https://processing.org/download/install-arm.sh | sudo sh
+
+### Graphics
+
+The CHIP hardware is capable of OpenGL ES 2.0 type graphics, but this is currently not supported by the CHIP Operating System. Only software rasterization is supported, which means that sketches using P3D or P2D will work, but very slowly.
+
+### Hardware I/O
+
+Processing's [Hardware I/O](https://processing.org/reference/libraries/io/index.html) library works with the CHIP's peripherals.
+
+#### GPIO
+
+The pins XIO-P0 to XIO-P7 (see [pinout](http://docs.getchip.com/#how-you-see-gpio)) can be accessed as pins 408 to 415 with [digitalRead()](https://processing.org/reference/libraries/io/GPIO_digitalRead_.html), [digitalWrite()](https://processing.org/reference/libraries/io/GPIO_digitalWrite_.html) etc.
+
+Currently it is neccessary to run Processing with root privileges to access the GPIO pins. For this you need to start Processing like this in a terminal
+
+    sudo processing
+
+#### I2C
+
+The CHIP has two exposed hardware I2C interfaces, TWI1 and TWI2 (see [pinout](http://docs.getchip.com/#pin-headers)). These correspond to `i2c-1` and `i2c-2`.
+
+To use them in Processing it is currently necessary to give the chip user permissions to do so, by running the following commands in a terminal and restarting:
+
+    sudo usermod -a -G i2c chip
+
+#### LEDs
+
+The CHIP's LEDs currently can't be controlled from software.
+
+#### SPI
+
+The CHIP is [said](http://docs.getchip.com/#how-many-accessible-pins-does-chip-have) to have an SPI port, but this is currently not exposed by the CHIP Operating System.
+
+#### PWM
+
+The CHIP has one PWM channel, but it is currently no exposed by the CHIP Operating System.
+
+### Serial
+
+The Pi has one serial port, exposed as UART1-TX and UART1-RX. (see [pinout](http://docs.getchip.com/#pin-headers)) Like all other pins, these operate on 3.3V TTL levels, instead of the RS-232 voltage levels normally expected from a computer's "serial port". The serial port will is called `/dev/ttyACM0`.
+
+Using USB-connected Arduino boards, etc., is possible without any configuration. They will show up as `/dev/ttyUSB0`, etc.
+
+### Other libraries (OpenCV, OpenKinect, Touchscreen, Video, etc)
+
+See [General notes about running Processing on ARM](Supported-Platforms#arm-linux).
