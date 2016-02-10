@@ -16,6 +16,8 @@ Alternatively, if you already have an existing installation of Raspbian you want
 
     curl https://processing.org/download/install-arm.sh | sudo sh
 
+**Warning**: There is an issue with the latest Raspbian release (*February 2016*) that prevents the P2D and P3D renderer from working. Please use the prepared image linked above in the mean time.
+
 ### Graphics
 
 The Pi's graphics core exposes OpenGL ES 2.0, which is supported by Processing P2D and P3D renderer, thanks to specific enablement in the underlying library, JOGL. The graphics driver are built around a closed-source driver (found in `/opt/vc`), which limits our ability to troubleshoot bugs for the moment.
