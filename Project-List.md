@@ -26,14 +26,12 @@ To get a sense of the kinds of project we work on via GSOC, take a look at these
 
 Over the past couple years, we have been developing [p5.js](http://p5js.org), a JavaScript library that starts with the original goal of Processing, to make coding accessible for artists, designers, educators, beginners, and reinterpets this for today's web. Using the original metaphor of a software sketchbook, p5.js has a full set of drawing functionality. However, you’re not limited to your drawing canvas, you can think of your whole browser page as your sketch! For this, p5.js has addon libraries that make it easy to interact with other HTML5 objects, including text, input, video, webcam, and sound. p5.js is a new interpretation, not an emulation or port, and it is in active development.
 
-* Creating an addon for other functionality that could be integrated with p5.js. Serial, OSC? Local storage, database?
+* Creating an addon for other functionality that could be integrated with p5.js. OSC, local storage, database?
 * We are currently in the process of building an IDE, both browser-based and standalone versions. You can read the current info about it [here](https://github.com/processing/p5.js-editor). If you are interested in working on this, or dreaming up new features for it, we'd love to hear. See the [future plans](https://github.com/processing/p5.js-editor#future-plans) section and the [issues list](https://github.com/processing/p5.js-editor/issues) for ideas.
 * Adding and improving p5.js documentation and examples.
 * Fixing [bugs](https://github.com/processing/p5.js/issues)!
 * Thinking about community, outreach, and diversity. How can we make contributing and using p5.js more friendly and inclusive? The goal of this project would be to focus on these aspects of p5.js and setup some structure to keep making progress on this even after the summer ends.
-* Working on the p5.js community video. While at the [p5.js contributors conference](http://p5js.org/contributors-conference/), we recorded video of the participants reading the [community statement](http://p5js.org/community/) we drafted together. We are now in the process of editing and compositing an interactive video and could use help coordinating, coding, and shooting more footage.
-* Last summer, GSOC student Maya Man began work on a new, [internationalized website](github.com/mayaman26/p5js-website). The next step is to help coordinate some translate-a-thons and work with volunteers in various countries to translate the website content to be integrated into the new site.
-* We are very interested in education! The recently released [debugging tutorial](p5js.org/tutorials/debugging/) is one example, but we hope to create many more materials.
+
 
 ## Python Mode
 * [Python Mode for Processing](http://py.processing.org/) allows you to write Processing sketches using the Python programming language.  We are looking for help with [the implementation of Python Mode](https://github.com/jdf/processing.py) and [its documentation](https://github.com/kazimuth/processing-py-site).
