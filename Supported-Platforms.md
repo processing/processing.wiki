@@ -37,7 +37,7 @@ Java on Mac OS X has always dragged behind other platforms.
     using an earlier version, you should consider upgrading because even
     Apple is aggressively dropping support for earlier versions.
 
--   Mac OS X 10.8.3 or later is required to run Processing 3. Mac OS X
+-   Mac OS X 10.8.5 or later is required to run Processing 3. Mac OS X
     10.9+ is recommended. A 64-bit machine is also necessary.
 
 -   Processing 2 was the last version to support OS X 10.7.
