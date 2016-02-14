@@ -34,27 +34,25 @@ To get the latest updates, just run `git pull` from the command line (or GUI cli
 
 ## That didn't work
 
-Oh well, here are more details for what may have gone wrong. 
-* If you are working in a proxy environment use `ant run -autoproxy`.
+Oh well, here are more details for what may have gone wrong: 
 
-* If it was working in the past, try removing the `work` folder. On OS X, that's build/macosx/work, on Windows, it's build/windows/work, and so on. When larger changes occur, sometimes an old work directory can cause problems. 
+* *Remove the work folder* - If it was working in the past, try removing the `work` folder. On OS X, that's build/macosx/work, on Windows, it's build/windows/work, and so on. When larger changes occur, sometimes an old work directory can cause problems. 
 
-* Similarly, using `ant clean` will fix many of the weirdest build errors.
+* *Try cleaning your build* - Similarly, using `ant clean` will fix many of the weirdest build errors. In fact, you may want to start fresh every once in a while by typing `ant clean`. Then `ant run` will do a new build from scratch.
 
-* The build process on Windows and Linux will download its own JRE from Oracle so that it's using the correct/tested version. We only support one version of Java for each release. This helps minimize the ridiculous number of variables we already have to test against. 
-
-* Make sure that `java` is available. From any terminal/console/command prompt, and type `java` and see what happens. If it says something like `command not found`, then it may be the case that
+* *Make sure that `java` is available.* From any terminal/console/command prompt, and type `java` and see what happens. If it says something like `command not found`, then it may be the case that
  * Java may not be installed (did you _really_ skip the first line of the instructions above?)
  * The wrong version of Java is installed (32-bit instead of 64-bit, or vice-versa)
  * The `java` command is [not in your system's PATH](http://www.java.com/en/download/help/path.xml). 
  * Computers don't like you.
 
-* Make sure that `ant` is available. Do the same steps as with `java`, above. 
+* *Make sure that `ant` is available.* Do the same steps as with `java`, above. 
+
+* *Are you behind a proxy?* If you are working in a proxy environment use `ant run -autoproxy`.
 
 * When running ant, the warnings about `unable to locate tools.jar` and mentions of `JAVA_HOME` not being set can be ignored. It's not necessary to set `JAVA_HOME` to build Processing. (Before Processing 2.1, it was necessary. No longer.)
 
-* You may want to start fresh every once in a while by typing `ant clean`. Then `ant run` will do a new build from scratch.
-
+* The build process on Windows and Linux will download its own JRE from Oracle so that it's using the correct/tested version. We only support one version of Java for each release. This helps minimize the already ridiculous number of variables we already have to test against. 
 
 ## A faster download
 
@@ -81,17 +79,17 @@ That means it'll go looking for JDK 8u51 on your system. You can change that val
 * A full JDK 8 is required (unlike Windows or Linux, where a JRE is enough). In Processing 3, we moved to Java 8, because support for Java 7 ended in April 2015. Apple's Java 6 no longer works. 
 * Installing Xcode is recommended. After installing Xcode, be sure to add the command line tools. This is in Preferences → Downloads → Command Line Tools.
 * We use a modified version of Oracle's appbundler project to bundle the Processing application (and as a skeleton for exported applications). You can browse the code [here](https://github.com/processing/processing/tree/master/build/macosx/appbundler). 
- * The appbundler.jar file created by that build process is included in the Processing source, so that it's not necessary to have a full Xcode tools installation just to build Processing. 
+ * The `appbundler.jar` file created by that build process is included in the Processing source, so that it's not necessary to have a full Xcode tools installation just to build Processing. 
  * To build appbundler, you'll need a full Xcode installation. You'll also need the OS X 10.10 SDK installed so that the necessary header files are present. (Older or newer versions will not work.)
 
 ### Windows Notes 
 
-* As of Processing 2.1, a full JDK is no longer required on Windows. Only the JRE is necessary.
+* Since Processing 2.1, a full JDK is no longer required on Windows. Only the JRE is necessary.
 * The trickiest thing on Windows is usually adding `ant` to the PATH and installing the right 32-bit or 64-bit Java that will work from the Command Prompt or whatever shell you're using. To test, type `java` in the Command Prompt (or whatever shell you're using) and see if it picks up your JRE installation. If it doesn't, then you may be using a 32-bit shell and a 64-bit JRE, or vice versa.
 
 ### Linux Notes
 
-* As of Processing 2.1, a full JDK is no longer required on Linux. Just the JRE.
+* Since Processing 2.1, a full JDK is no longer required on Linux. Just the JRE.
 * Use Oracle's Java. We don't test with OpenJDK, and over the years it's been problematic. Please just download the version of Java from Oracle. You may think that Oracle is evil incarnate and that the name is an acronym for “One Rich Asshole Called Larry Ellison”. However, this saves me time because you won't be filing bugs about OpenJDK quirks breaking the build or Processing itself.
 
 ### Other Notes
@@ -119,8 +117,8 @@ And then click Next.
 
   * When building the Android project, you'll also need to set an ANDROID_LIB classpath variable (Preferences → Java → Build Path → Classpath Variables), that points at the android.jar file for SDK 10. i.e. /path/to/android-sdk/platforms/android-10/android.jar
 
-  * For bonus points, you can also set `processing/build/formatter.xml` as the code formatter for your workspace. This is an incomplete implementation of the style guidelines, but it's a start. (Anyone want to perfect this?)
+  * For bonus points, you can also set `processing/build/formatter.xml` as the code formatter for your workspace. This is an incomplete implementation of the style guidelines, but it's a start. (Anyone want to [help fix this](https://github.com/processing/processing/issues/3426)?)
 
-  * Be sure the Eclipse execution environment is set to Java 1.7, since that's what's used for the PDE. 
+  * Be sure the Eclipse execution environment is set to Java 1.8, since that's what's used for the PDE. 
 
   * Make sure your working directory is set to `processing/build/<platform>/work` if you want to run Processing from Eclipse for debugging.
