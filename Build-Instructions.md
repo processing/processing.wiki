@@ -7,7 +7,7 @@ Let's try the easy route first:
 * Install Java 8
  * On Windows and Linux, install the latest [JRE 8](http://www.oracle.com/technetwork/java/javase/downloads) from Oracle. 
  * On Mac OS X, download and install [JDK 8](http://www.oracle.com/technetwork/java/javase/downloads). 
- * Previous versions of Java are [not supported](http://wiki.processing.org/w/Supported_Platforms#Java_Versions).
+ * Previous versions of Java are [not supported](https://github.com/processing/processing/wiki/Supported-Platforms#java-versions).
 
 * Install [Apache Ant](http://ant.apache.org/), using their instructions.
  * Ant 1.8 or later is required.
