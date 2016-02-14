@@ -30,7 +30,7 @@ ant run
 ```
 With any luck, there will be all sorts of console spew for a few moments, followed by a Processing window showing up. Hooray! 
 
-To get the latest updates, just run `git pull` from the command line (or GUI client) and repeat the two lines above.
+To get the latest updates, just run `git pull` from the command line (or GUI client) and do `ant run` from inside the `build` folder as shown above.
 
 ## That didn't work
 
