@@ -8,7 +8,7 @@ On the Pi 2 it is also possible to run other unmodified Linux distributions, suc
 
 ### Download
 
-Starting with Processing 3.0.1, releases are available on the download page. A full Raspbian image with Processing pre-installed is available [**here**](http://download.processing.org/processing-3.0.1-linux-raspbian.zip).
+Starting with Processing 3.0.1, releases are available on the download page. A full Raspbian image with Processing pre-installed is available [**here**](http://download.processing.org/processing-3.0.2-linux-raspbian.zip).
 
 See the *Writing an image to the SD card* section on this page for detailed steps how to do this on your operating system: [Installing Operating System Images](https://www.raspberrypi.org/documentation/installation/installing-images/README.md)
 
