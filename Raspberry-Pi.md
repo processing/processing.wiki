@@ -94,7 +94,7 @@ The two example sketches the library comes with explain how to use it. Please fi
 
 ### Video library
 
-The current version of Processing's video library makes use of the 0.10 version of GStreamer, which is only partially supported by the latest version of Raspbian. Andres Colubri is working on an updated video library for Processing, which will work with GStreamer 1.x. This is still an [ongoing effort](https://github.com/processing/processing-video/commits/gst1-java-core), but if you're having issues with the video library from the Contribution Manager, you could try uninstalling it, and installing [this beta version](http://sukzessiv.net/~gohai/p5-arm/processing-video-gst1-java-core-36294f5.tar.bz2), taken from his gst1-java-core branch, instead.
+The current version of Processing's video library makes use of the 0.10 version of GStreamer, which is only partially supported by the latest version of Raspbian. Andres Colubri is working on an updated video library for Processing, which will work with GStreamer 1.x. This is still an [ongoing effort](https://github.com/processing/processing-video/commits/gst1-java-core), but if you're having issues with the video library from the Contribution Manager, you could try uninstalling it, and installing [this beta version](http://sukzessiv.net/~gohai/p5-arm/processing-video-gst1-java-core-36294f5.zip), taken from his gst1-java-core branch, instead.
 
 ### Other libraries (OpenCV, OpenKinect, etc)
 
