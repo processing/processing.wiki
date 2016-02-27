@@ -98,8 +98,8 @@ frame.setIconImage(titlebaricon.getImage());
 or for a Processing 3.0 version:
 
 ``` {.processing}
-PImage icon = loadImage("myicon.png");
-surface.setIcon(icon);
+PImage titlebaricon = loadImage("myicon.png");
+surface.setIcon(titlebaricon);
 ```
 
 -   Linux is just a shell script, which can probably be used on most
