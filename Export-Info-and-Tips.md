@@ -95,11 +95,11 @@ ImageIcon titlebaricon = new ImageIcon(loadBytes("myicon.gif"));
 frame.setIconImage(titlebaricon.getImage());
 ```
 
-or a more Processing-centric version:
+or for a Processing 3.0 version:
 
 ``` {.processing}
-PImage icon = loadImage("myicon.gif");
-frame.setIconImage((Image) icon.getNative());
+PImage icon = loadImage("myicon.png");
+surface.setIcon(icon);
 ```
 
 -   Linux is just a shell script, which can probably be used on most
