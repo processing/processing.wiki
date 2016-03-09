@@ -14,7 +14,10 @@ In particular, you might take a look through all of the [issues tagged enhanceme
 
 ## GSOC 2016
 
-The Processing Foundation has participated in Google Summer of Code since 2011.  This year we are again applying to be a mentoring organization for [Google Summer of Code for 2016](https://summerofcode.withgoogle.com/dashboard/org-admin/application-summary/).  If we are accepted into the program, we will update this page will links and information on how to apply. 
+~~The Processing Foundation has participated in Google Summer of Code since 2011.  This year we are again applying to be a mentoring organization for [Google Summer of Code for 2016](https://summerofcode.withgoogle.com/dashboard/org-admin/application-summary/).  If we are accepted into the program, we will update this page will links and information on how to apply.~~
+
+
+Unfortunately, the Processing Foundation did not become accepted for this year’s Google Summer of Code (GSoC) as a mentor organization. Here is a complete list of the [accepted orgs](https://summerofcode.withgoogle.com/organizations/).
 
 ### Previous year GSOC reports
 To get a sense of the kinds of project we work on via GSOC, take a look at these reports.
