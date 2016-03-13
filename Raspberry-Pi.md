@@ -16,7 +16,7 @@ Alternatively, if you already have an existing installation of Raspbian you want
 
     curl https://processing.org/download/install-arm.sh | sudo sh
 
-**Warning**: There is an issue with the recent Raspbian releases (*February 2016*) that relates to the P2D and P3D renderer. It is suggested to use the prepared image linked above.
+**Warning**: There is an issue with the recent Raspbian releases (*February 2016*) that relates to the P2D and P3D renderer. It is suggested to use the prepared image linked above. Alternatively, you can try running the following command *once*: `sudo aptitude remove libgles1-mesa libgles2-mesa`. (see [issue](https://github.com/anholt/mesa/issues/24) for details)
 
 ### Graphics
 
