@@ -62,6 +62,9 @@ names.
 It's important that you're in both groups, and that you completely log
 out and log back in again.
 
+NOTE: In current version of Ubuntu (14.04, 16.04...) and derivatives, the group to add yourself must be "dialout".
+At least, to communicate to Arduino UNO or similar, which is seen as a /dev/ttyACMx device
+
 -   Running processing as root will often get rid of the errors, but
     that's obviously not a good solution for a million reasons (among
     them: beta code that runs as root and handles files? yeah great...)
