@@ -41,5 +41,6 @@
 
 [[Examples Overview|Examples-Overview]]: How to create an Examples package for the Contribution Manager
 
+[Research paper Writing Service](https://writingservice.essayhave.com/research-paper-writing-service.html)
+
 [[Project List|Project-List]]: List of work to be done, and how you can help
-[https://writingservice.essayhave.com/research-paper-writing-service.html](Research paper Writing Service)
