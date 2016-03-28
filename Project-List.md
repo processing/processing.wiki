@@ -34,6 +34,7 @@ Over the past couple years, we have been developing [p5.js](http://p5js.org), a 
 * Adding and improving p5.js reference and example generation scripts.
 * Fixing [bugs](https://github.com/processing/p5.js/issues)!
 * Working on features for Processing and p5.js to support accessibility, making it easier to use for seeing or hearing impaired programmers.
+* Community outreach initiatives, especially those aimed at reaching and supporting more diverse audiences.
 
 
 ## Python Mode
