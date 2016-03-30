@@ -96,7 +96,9 @@ The two example sketches the library comes with explain how to use it. Please fi
 
 ### Video library
 
-The current version of Processing's video library makes use of the 0.10 version of GStreamer, which is only partially supported by the latest version of Raspbian. Andres Colubri is working on an updated video library for Processing, which will work with GStreamer 1.x. This is still an [ongoing effort](https://github.com/processing/processing-video/commits/gst1-java-core), but if you're having issues with the video library from the Contribution Manager, you could try uninstalling it, and installing [this beta version](http://sukzessiv.net/~gohai/p5-arm/processing-video-gst1-java-core-36294f5.zip), taken from his gst1-java-core branch, instead.
+The current version of Processing's video library makes use of the 0.10 version of GStreamer, which is only partially supported by the latest version of Raspbian.
+
+There is also an alternative library for use with the Raspberry Pi that enables hardware-accelerated decoding and playback of H.264 video files: [GL Video](https://github.com/gohai/processing-glvideo). (This is currently work in progress.)
 
 ### Video library: Capture
 
