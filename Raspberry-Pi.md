@@ -98,6 +98,10 @@ The two example sketches the library comes with explain how to use it. Please fi
 
 The current version of Processing's video library makes use of the 0.10 version of GStreamer, which is only partially supported by the latest version of Raspbian. Andres Colubri is working on an updated video library for Processing, which will work with GStreamer 1.x. This is still an [ongoing effort](https://github.com/processing/processing-video/commits/gst1-java-core), but if you're having issues with the video library from the Contribution Manager, you could try uninstalling it, and installing [this beta version](http://sukzessiv.net/~gohai/p5-arm/processing-video-gst1-java-core-36294f5.zip), taken from his gst1-java-core branch, instead.
 
+### Video library: Capture
+
+If you're receiving the error `IllegalArgumentException: No such Gstreamer factory: v4l2src`, install the necessary package by executing `sudo aptitude install gstreamer0.10-plugins-good` in a terminal.
+
 ### Other libraries (OpenCV, OpenKinect, etc)
 
 See [General notes about running Processing on ARM](Supported-Platforms#arm-linux).
