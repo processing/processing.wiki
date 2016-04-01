@@ -14,8 +14,11 @@ Current ITP students, 1st and 2nd years (graduating international students are n
 * Interns are hired as NYU employees at $20 / hour.
 * The interns should work 200 hours (~17 hours per week).
 
-### Links for project ideas
-* Project list: https://github.com/processing/processing/wiki/Project-List
+### Project Ideas
+We are seeking proposals for projects that contribute to Processing, p5.js, Processing.py, Processing for Android, and other potential initiatives related to the core mission of the Processing Foundation.  You do not need to propose something from this list, we are looking for your new ideas. However, if you are searching for ideas, here are some links to get you started:
+* General website - for processing.org, p5js.org, py.processing.org, we need HTML/CSS design work as well as assistance in updating and incorporating new tutorials.
+* Processing Foundation project list: https://github.com/processing/processing/wiki/Project-List
+* Processing Fellowship ideas list: https://github.com/processing/processing/wiki/Processing-Fellowships
 * Current fellowships: https://processingfoundation.org/fellowships
 * GSoC 2015: https://github.com/shiffman/GSOC-2015-Report/blob/gh-pages/report.md
 
