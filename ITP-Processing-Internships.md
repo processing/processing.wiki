@@ -10,9 +10,8 @@ Current ITP students, 1st and 2nd years (graduating international students are n
 * Monday, June 29th - “midterm” internship evaluation
 * Monday, August 15 - internships end
 
-### Hours / Pay
-* Interns are hired as NYU employees at $20 / hour.
-* The interns should work 200 hours (~17 hours per week).
+### Application:
+* http://goo.gl/forms/AKmaObYDjA
 
 ### Project Ideas
 We are seeking proposals for projects that contribute to Processing, p5.js, Processing.py, Processing for Android, and other potential initiatives related to the core mission of the Processing Foundation.  You do not need to propose something from this list, we are looking for your new ideas. However, if you are searching for ideas, here are some links to get you started:
