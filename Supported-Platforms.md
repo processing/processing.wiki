@@ -110,8 +110,8 @@ multiple displays or even window sizing. Bottom line: use the version
 from Oracle.
 
 If you get Processing to run properly, the Sketch → Show Sketch Folder
-command may not be available. Processing will attempt to find kde-open
-and gnome-open, and if neither is available, the menu item will be
+command may not be available. Processing will attempt to find xdg-, kde-,
+and gnome-open, and if none is available, the menu item will be
 dimmed. To fix this, you must set a launcher for your platform. Add a
 line to \~/.processing/preferences.txt that specifies its location:
 
