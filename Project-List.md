@@ -79,7 +79,7 @@ Over the past couple years, we have been developing [p5.js](http://p5js.org), a 
 
 ### Bugs
 * Bug Exterminator: The software always has [issues](https://github.com/processing/processing/issues?direction=desc&sort=updated&state=open) to be dealt with.  In addition, there are [web site and reference issues](https://github.com/processing/processing-web/issues?state=open).  Contributions are always welcome!
-* Bug Evaluator: Our [http://forum.processing.org/two/](forum) tends to fill up with reports of actual bugs, while the [issues](https://github.com/processing/processing/issues) list fills with nitpicks that aren't really bugs. Someone to deal with these things and assess the real situation would be huge.
+* Bug Evaluator: Our [forum](http://forum.processing.org/two/) tends to fill up with reports of actual bugs, while the [issues](https://github.com/processing/processing/issues) list fills with nitpicks that aren't really bugs. Someone to deal with these things and assess the real situation would be huge.
 
 ### Smaller, Isolated Projects and Fixes
 
