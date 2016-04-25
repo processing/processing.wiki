@@ -396,6 +396,8 @@ All "Import Library" does is add the `import yourlibrary.*`; statement to the to
 So that your library can notify the host applet that something interesting has happened, this is how you implement an event method in the style of `serialEvent`, `serverEvent`, etc.
 
 ```java
+import java.lang.reflect.*;
+
 public class FancyLibrary {
   Method fancyEventMethod;
 
