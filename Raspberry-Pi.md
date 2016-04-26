@@ -104,6 +104,12 @@ There is also an alternative library for use with the Raspberry Pi that enables 
 
 If you're receiving the error `IllegalArgumentException: No such Gstreamer factory: v4l2src`, install the necessary package by executing `sudo aptitude install gstreamer0.10-plugins-good` in a terminal.
 
+To use the Raspberry Pi camera, add the following line to your `/etc/modules` file and reboot:
+
+    bcm2835_v4l2
+
+After the reboot your camera should show up as `/dev/video0'.
+
 ### Other libraries (OpenCV, OpenKinect, etc)
 
 See [General notes about running Processing on ARM](Supported-Platforms#arm-linux).
