@@ -108,7 +108,7 @@ To use the Raspberry Pi camera, add the following line to your `/etc/modules` fi
 
     bcm2835_v4l2
 
-After the reboot your camera should show up as `/dev/video0'. However, it seems that the camera isn't working with the Video library at this time (`gst_value_list_get_size: assertion 'GST_VALUE_HOLDS_LIST (value)`): this is being investigated.
+After the reboot your camera should show up as `/dev/video0`. However, it seems that the camera isn't working with the Video library at this time (`gst_value_list_get_size: assertion 'GST_VALUE_HOLDS_LIST (value)`), this is being investigated.
 
 ### Other libraries (OpenCV, OpenKinect, etc)
 
