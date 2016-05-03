@@ -82,5 +82,5 @@ found in 1.x releases:
 ### Known Issues
 
 -   [OpenGL
-    Issues](https://code.google.com/p/processing/issues/list?can=2&q=OpenGL&colspec=Stars+ID+Type+Status+Priority+Owner+Summary&cells=tiles)
+    Issues](https://github.com/processing/processing/labels/opengl)
     in the bugs database.
