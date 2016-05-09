@@ -8,17 +8,21 @@ On the Pi 2 it is also possible to run other unmodified Linux distributions, suc
 
 ### Download
 
-Starting with Processing 3.0.1, releases are available on the download page. A full Raspbian image with Processing pre-installed is available [**here**](http://download.processing.org/processing-3.0.2-linux-raspbian.zip).
+You can download a full Raspbian image with Processing pre-installed [**here**](http://download.processing.org/processing-3.1-linux-raspbian.zip). This image is based on Processing 3.1 and Raspbian release *March 2016*, and works on all versions of the Pi.
 
-**Raspberry Pi 3**: An experimental image that supports the Raspberry Pi 3 is available [**here**](http://sukzessiv.net/~gohai/p5-arm/processing-3.0.2.1-linux-raspbian.tar.bz2).
+**Important**: Since the image file contained in the ZIP is larger than 4 GB you might need to use extraction utilities that can handle large files, such as [The Unarchiver](http://unarchiver.c3.cx/unarchiver) on OS X.
 
-See the *Writing an image to the SD card* section on this page for detailed steps how to do this on your operating system: [Installing Operating System Images](https://www.raspberrypi.org/documentation/installation/installing-images/README.md)
+See the *Writing an image to the SD card* section on this page for the actual steps on how to transfer the extracted IMG (image) file onto a microSD card: [Installing Operating System Images](https://www.raspberrypi.org/documentation/installation/installing-images/README.md)
 
-Alternatively, if you already have an existing installation of Raspbian you want to keep, you can install Processing by running the following in a terminal:
+*Alternatively*, if you already have an existing installation of Raspbian you want to keep, you can install Processing by running the following in a terminal:
 
     curl https://processing.org/download/install-arm.sh | sudo sh
 
-**Warning**: There is an issue with the recent Raspbian releases (*2016-02-03* to *2016-03-18*) that relates to the P2D and P3D renderer. It is suggested to use the prepared image linked above. Alternatively, you can try running the following command *once*: `sudo aptitude remove libgles1-mesa libgles2-mesa`. (see [issue](https://github.com/anholt/mesa/issues/24) for details)
+**Important**: Due to an issue with recent Raspbian releases, it is necessary to uninstall the packages `libgles1-mesa` and `libgles2-mesa` before using Processing, to prevent startup errors related to the P2D and P3D renderers. The Raspbian image linked above already has them pre-removed - but on all other Raspbian installations you might need to run the following command *once*:
+
+    sudo aptitude remove libgles1-mesa libgles2-mesa
+
+(see [issue](https://github.com/anholt/mesa/issues/24) for details)
 
 ### Graphics
 
