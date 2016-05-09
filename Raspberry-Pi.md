@@ -86,6 +86,12 @@ After this, [PWM.list()](https://processing.org/reference/libraries/io/PWM_list_
 
 Unfortunately, the Linux kernel doesn't send out notifications to user-space after a new channel has been requested, which would allow the udev program to change its permissions. Because of this, it is currently necessary to run Processing as the root user to use PWM output.
 
+### Upload to Pi tool
+
+The [Upload to Pi](https://github.com/gohai/processing-uploadtopi) Processing tool automatically uploads sketches to attached Raspberry Pi devices and executes them there. (also available from the Contribution Manager)
+
+See the [Readme](https://github.com/gohai/processing-uploadtopi/blob/master/README.md) file for all features and configuration options.
+
 ### Serial
 
 The Pi has one serial port, exposed on pins 8 (TXD) and 10 (RXD). (see [pinout](https://pi.gadgetoid.com/pinout)) Like all other pins, these operate on 3.3V TTL levels, instead of the RS-232 voltage levels normally expected from a computer's "serial port". By default, the serial port is used to be able to command the Pi remotely, by offering a "shell", through which one can type in commands and receive screen output as on a local terminal.
