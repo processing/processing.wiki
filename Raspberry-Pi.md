@@ -12,7 +12,7 @@ You can download a full Raspbian image with Processing pre-installed [**here**](
 
 **Important**: Since the image contained in the ZIP file is larger than 4 GB it is necessary to use extraction utilities that can handle large files, such as [The Unarchiver](http://unarchiver.c3.cx/unarchiver) on OS X. (Try this if extracting yields a file with CPGZ extension.)
 
-See the *Writing an image to the SD card* section on [this page](https://www.raspberrypi.org/documentation/installation/installing-images/README.md) for how to transfer the contents of the extracted IMG file onto a microSD card. Those are different depending on the operating system you are using.
+See the *Writing an image to the SD card* section on [this page](https://www.raspberrypi.org/documentation/installation/installing-images/README.md) for how to transfer the contents of the extracted IMG file onto a microSD card. This differs depending on the operating system you are using.
 
 *Alternatively*, if you already have an existing installation of Raspbian you want to keep, you can install Processing by running the following in a terminal:
 
