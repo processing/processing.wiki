@@ -10,9 +10,9 @@ On the Pi 2 it is also possible to run other unmodified Linux distributions, suc
 
 You can download a full Raspbian image with Processing pre-installed [**here**](http://download.processing.org/processing-3.1-linux-raspbian.zip). This image is based on Processing 3.1 and Raspbian release *March 2016*, and works on all versions of the Pi.
 
-**Important**: Since the image contained in the ZIP file is larger than 4 GB you need to use extraction utilities that can handle large files, such as [The Unarchiver](http://unarchiver.c3.cx/unarchiver) on OS X. (Try this if extracting yields a file with CPGZ extension.)
+**Important**: Since the image contained in the ZIP file is larger than 4 GB it is necessary to use extraction utilities that can handle large files, such as [The Unarchiver](http://unarchiver.c3.cx/unarchiver) on OS X. (Try this if extracting yields a file with CPGZ extension.)
 
-See the *Writing an image to the SD card* section on [this page](https://www.raspberrypi.org/documentation/installation/installing-images/README.md) for the actual steps on how to transfer the extracted IMG file onto a microSD card.
+See the *Writing an image to the SD card* section on [this page](https://www.raspberrypi.org/documentation/installation/installing-images/README.md) for how to transfer the contents of the extracted IMG file onto a microSD card. Those are different depending on the operating system you are using.
 
 *Alternatively*, if you already have an existing installation of Raspbian you want to keep, you can install Processing by running the following in a terminal:
 
