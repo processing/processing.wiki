@@ -90,7 +90,7 @@ Unfortunately, the Linux kernel doesn't send out notifications to user-space aft
 
 The [Upload to Pi](https://github.com/gohai/processing-uploadtopi) Processing tool automatically uploads sketches to attached Raspberry Pi devices and executes them there. (also available from the Contribution Manager)
 
-See the [Readme](https://github.com/gohai/processing-uploadtopi/blob/master/README.md) file for all features and configuration options.
+See the [Readme](https://github.com/gohai/processing-uploadtopi/blob/master/README.md) file for all features and configuration options. Please file issues [here](https://github.com/gohai/processing-uploadtopi/issues/new).
 
 ### Serial
 
@@ -110,7 +110,7 @@ The two example sketches the library comes with explain how to use it. Please fi
 
 Use the new [GL Video](https://github.com/gohai/processing-glvideo) library to make use of the Raspberry Pi's accelerated video decoding hardware. (also available from the Contribution Manager)
 
-[Examples](https://github.com/gohai/processing-glvideo/tree/master/examples) show the various ways the library can be used.
+[Examples](https://github.com/gohai/processing-glvideo/tree/master/examples) show the various ways the library can be used. Please file issues [here](https://github.com/gohai/processing-glvideo/issues/new).
 
 ### Video library: Capture
 
