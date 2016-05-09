@@ -96,25 +96,27 @@ Using USB-connected Arduino boards, etc., is possible without any configuration.
 
 ### Touchscreen
 
-The [simpletouch library](https://github.com/gohai/processing-simpletouch/releases/download/latest/processing-simpletouch.zip) allows you to track up to 10 simultaneous fingers on top of the official [Raspberry Pi display](https://www.raspberrypi.org/blog/the-eagerly-awaited-raspberry-pi-display/), or any other multi-touch-enabled display or touchpad (provided it comes with the necessary kernel drivers).
+The [simpletouch library](https://github.com/gohai/processing-simpletouch/releases/download/latest/processing-simpletouch.zip) allows you to track up to 10 simultaneous fingers on top of the official [Raspberry Pi display](https://www.raspberrypi.org/blog/the-eagerly-awaited-raspberry-pi-display/), or any other multi-touch-enabled display or touchpad (provided it comes with the necessary kernel drivers). (library is also available from the Contribution Manager)
 
 The two example sketches the library comes with explain how to use it. Please file issues [here](https://github.com/gohai/processing-simpletouch/issues/new).
 
 ### Video library
 
-The current version of Processing's video library makes use of the 0.10 version of GStreamer, which is only partially supported by the latest version of Raspbian.
+Use the new [GL Video](https://github.com/gohai/processing-glvideo) library to make use of the Raspberry Pi's accelerated video decoding hardware. (also available from the Contribution Manager)
 
-There is also an alternative library for use with the Raspberry Pi that enables hardware-accelerated decoding and playback of H.264 video files: [GL Video](https://github.com/gohai/processing-glvideo). (This is currently work in progress.)
+[Examples](https://github.com/gohai/processing-glvideo/tree/master/examples) show the various ways the library can be used.
 
 ### Video library: Capture
 
-If you're receiving the error `IllegalArgumentException: No such Gstreamer factory: v4l2src`, install the necessary package by executing `sudo aptitude install gstreamer0.10-plugins-good` in a terminal.
+If you're receiving the error `IllegalArgumentException: No such Gstreamer factory: v4l2src` with the (regular) Video library, try installing the necessary packages by executing `sudo aptitude install gstreamer0.10-plugins-good` in a terminal.
 
-To use the Raspberry Pi camera, add the following line to your `/etc/modules` file and reboot:
+*Alternatively*, the GL Video library also contains some (very limited) functionality for using capture hardware. See [this example](https://github.com/gohai/processing-glvideo/tree/master/examples/SimpleCapture) for details.
+
+If you want to use the Raspberry Pi camera with either library, add the following line to your `/etc/modules` file and reboot:
 
     bcm2835_v4l2
 
-After the reboot your camera should show up as `/dev/video0`. However, it seems that the camera isn't working with the Video library at this time (`gst_value_list_get_size: assertion 'GST_VALUE_HOLDS_LIST (value)`), this is being investigated.
+After the reboot your camera should show up as `/dev/video0`.
 
 ### Other libraries (OpenCV, OpenKinect, etc)
 
