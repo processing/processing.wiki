@@ -102,7 +102,9 @@ Using USB-connected Arduino boards, etc., is possible without any configuration.
 
 ### Touchscreen
 
-The [simpletouch library](https://github.com/gohai/processing-simpletouch/releases/download/latest/processing-simpletouch.zip) allows you to track up to 10 simultaneous fingers on top of the official [Raspberry Pi display](https://www.raspberrypi.org/blog/the-eagerly-awaited-raspberry-pi-display/), or any other multi-touch-enabled display or touchpad (provided it comes with the necessary kernel drivers). (The library is also available from the Contribution Manager)
+The [simpletouch library](https://github.com/gohai/processing-simpletouch/releases/download/latest/processing-simpletouch.zip) makes it possible to use any multi-touch-enabled display or trackpad with Processing, as long as the device is supported by the Linux kernel. This library is available through the Contribution Manager under the name "Simple Touch".
+
+This works well with the official [Raspberry Pi display](https://www.raspberrypi.org/blog/the-eagerly-awaited-raspberry-pi-display/), and allows for tracking of up to 10 fingers.
 
 [Two example sketches](https://github.com/gohai/processing-simpletouch/tree/master/examples) the library comes with explain how to use it. Please file issues [here](https://github.com/gohai/processing-simpletouch/issues/new).
 
