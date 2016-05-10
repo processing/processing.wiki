@@ -118,7 +118,7 @@ If you're receiving the error `IllegalArgumentException: No such Gstreamer facto
 
 *Alternatively*, the GL Video library also contains some (very limited) functionality for using capture hardware. See [this example](https://github.com/gohai/processing-glvideo/tree/master/examples/SimpleCapture) for details.
 
-If you want to use the Raspberry Pi camera with either library, add the following line to your `/etc/modules` file and reboot:
+If you want to use the Raspberry Pi camera with the GL Video library, add the following line to your `/etc/modules` file and reboot:
 
     bcm2835_v4l2
 
