@@ -149,7 +149,7 @@ A test version of [Open Kinect for Processing](http://shiffman.net/p5/kinect/), 
 
 The [simpletouch library](https://github.com/gohai/processing-simpletouch/releases/download/latest/processing-simpletouch.zip) makes it possible to use any multi-touch-enabled display or trackpad with Processing, as long as the device is supported by the Linux kernel. This library is available through the Contribution Manager under the name "Simple Touch".
 
-The two example sketches the library comes with explain how to use it. Please file issues [here](https://github.com/gohai/processing-simpletouch/issues/new).
+[Two example sketches](https://github.com/gohai/processing-simpletouch/tree/master/examples) the library comes with explain how to use it. Please file issues [here](https://github.com/gohai/processing-simpletouch/issues/new).
 
 #### OpenJDK
 
