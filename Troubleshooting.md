@@ -105,13 +105,13 @@ on. Useful things when reporting:
     is not in the "data" folder, it may just hang (and won't work in any
     case). Never use loadXxxx() methods outside setup() and draw().
 
-``` {.processing}
-PFont font = loadFont("blah.vlw");
-
-void setup {
-  // your awesome code
-}
-```
+    ``` {.processing}
+    PFont font = loadFont("blah.vlw");
+    
+    void setup {
+      // your awesome code
+    }
+    ```
 
 **Windows**
 
