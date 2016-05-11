@@ -158,6 +158,19 @@ void setup {
     post them to the [forum](http://forum.processing.org) where someone
     can help you out.
 
+-   For weird hangs/nothing happening on startup. Do the following: 
+
+    Open Applications → Utilities → Terminal.app
+
+    Assuming you have Processing installed in Applications, type: 
+    ```
+    cd /Applications
+    ./Processing.app/Contents/MacOS/Processing 
+    ```
+    If that prints any error messages, report them on the Forum or
+    as a new issue so that we can help troubleshoot the problem and
+    prevent it in the future.
+
 **Linux**
 
 See the Linux section of [Supported
