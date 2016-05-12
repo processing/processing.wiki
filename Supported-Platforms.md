@@ -182,7 +182,7 @@ possible issues should initially be reported to the package maintainer.
 Java Versions
 =============
 
-Across all platforms, Processing has its own copy of Java embedded, so it's never necessary to install Java to use Processing. 
+**It's never necessary to install Java to use Processing.** Across all platforms, Processing uses its own copy of Java that's embedded inside the application.
 
 We [don't yet support](https://github.com/processing/processing/issues/3054) any of the Java 7 and Java 8 language features. [Please help us fix this.](http://github.com/processing/processing) Advanced users (loosely defined as “people who know that these features exist”) can always make use of Java 7 and 8 features from another IDE.
 
