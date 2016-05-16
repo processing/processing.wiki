@@ -1,3 +1,5 @@
+This page covers OpenGL in Processing 3. These advanced OpenGL features in 3.x are significantly different from 2.x. Please note that these methods are not a supported part of the Processing API, but are documented here for advanced users with the caveat that they are may break in future releases of Processing.
+
 ## Textures
 
 All images in Processing are backed up by OpenGL [textures](http://www.learnopengl.com/#!Getting-started/Textures). By default, Processing uses the highest-quality texture filtering mode: `GL_LINEAR_MIPMAP_LINEAR` for the minification filter with mipmaps, `GL_LINEAR` for the magnification filter, and [anisotropic](https://www.opengl.org/registry/specs/EXT/texture_filter_anisotropic.txt) filtering if supported by the hardware. This combination is denoted as trilinear because of the `LINEAR_MIPMAP_LINEAR` and `GL_LINEAR` options. The mipmap generation can be disabled using `hint(DISABLE_TEXTURE_MIPMAPS)`.
