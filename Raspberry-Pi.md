@@ -20,9 +20,9 @@ See the *Writing an image to the SD card* section on [this page](https://www.ras
 
     curl https://processing.org/download/install-arm.sh | sudo sh
 
-**Important**: Due to an issue with recent Raspbian releases, it is necessary to uninstall the packages `libgles1-mesa` and `libgles2-mesa` before using Processing, to prevent startup errors related to the P2D and P3D renderers. The Raspbian image linked above already has them pre-removed - but on all other Raspbian installations you might need to run the following commands in a terminal:
+**Important**: Due to an issue with recent Raspbian releases, it is necessary to uninstall the package `libgles2-mesa` before using Processing, to prevent startup errors related to the P2D and P3D renderers. The Raspbian image linked above already has them pre-removed - but on all other Raspbian installations you might need to run the following commands in a terminal:
 
-    sudo aptitude remove libgles1-mesa libgles2-mesa
+    sudo aptitude remove libgles2-mesa
 
 (see [issue](https://github.com/anholt/mesa/issues/24) for details)
 
