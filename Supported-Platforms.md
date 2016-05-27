@@ -83,12 +83,6 @@ the processing folder and typing
 
 ` ./processing`
 
-On Linux, the Processing application is just a shell script. If you set
-up a launcher (e.g. in Ubuntu), be sure to set the working directory to
-the folder that contains the shell script. It's not smart enough to find
-its own path. (If you can write a version that's smarter, please let us
-know).
-
 Most problems on Linux come from the version of Java that's included in
 the download being incompatible with the OS. In that case, remove (or
 rename) the included ‘java’ folder, and replace it with a usable version
