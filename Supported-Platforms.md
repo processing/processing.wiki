@@ -92,7 +92,7 @@ know).
 Most problems on Linux come from the version of Java that's included in
 the download being incompatible with the OS. In that case, remove (or
 rename) the included ‘java’ folder, and replace it with a usable version
-of the JRE 7. You can also symlink it to a JRE that's installed on your
+of JRE 8. You can also symlink it to a JRE that's installed on your
 machine. Be sure that the symlink is set up relative to the ‘processing’
 shell script such that ./java/bin/java points to the ‘java’ binary. Take
 a look at the folder structure of the included ‘java’ folder to see how
@@ -103,11 +103,14 @@ the PDE. You can get them back by copying the “SourceCode” items from
 the included java/lib/fonts folder to your new java/lib/fonts.
 
 Due to incompatibilities, **OpenJDK is not supported.** You'll need a
-regular Java release downloaded from Sun/Oracle. The GNU Classpath, GCJ,
+regular Java release downloaded from Oracle. The GNU Classpath, GCJ,
 GIJ combination will not work with Processing. OpenJDK and IcedTea also
 have problems, particularly with running sketches full screen or with
 multiple displays or even window sizing. Bottom line: use the version
 from Oracle.
+
+Informations on how to install Java from Oracle on Ubuntu can be found here:
+https://help.ubuntu.com/community/Java.
 
 If you get Processing to run properly, the Sketch → Show Sketch Folder
 command may not be available. Processing will attempt to find xdg-, kde-,
