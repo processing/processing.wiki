@@ -84,15 +84,15 @@ Changes in Processing 2.0
     consistently with the new implementation, which might require some
     changes to your code. To load an XML file, use the following syntax:
 
-`XML xml = loadXML("fancy.xml");`
+    `XML xml = loadXML("fancy.xml");`
 
-do not use:
+    do not use:
 
-`XML xml = new XML("fancy.xml");`
+    `XML xml = new XML("fancy.xml");`
 
-unless you want to do exception handling while loading. It's there for
-advanced users, but not recommended for most. The latter version is not
-supported, and not officially part of the Processing API.
+     unless you want to do exception handling while loading. It's there for
+     advanced users, but not recommended for most. The latter version is not
+     supported, and not officially part of the Processing API.
 
 -   A new **Table** class has been added, making it easy to deal with
     comma- or tab-delimited data files such as a spreadsheet. More on
