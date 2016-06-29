@@ -28,7 +28,7 @@ Using an old Arduino board, with the ATmega chip temporarily removed, is a thrif
 
 It is recommended to ensure you're running the latest version of the CHIP's software. This can be conveniently done through your web browser, by visiting [flash.getchip.com](http://flash.getchip.com/) and following the instructions there. Note that this only works using Google's Chrome browser, and will erase any of your data already stored on the CHIP's on-board memory.
 
-If flashing doesn't succeed, you might find it necessary to use a USB 2.0 hub in between your computer and the CHIP. This, and further caveats are documented in the [Flash CHIP With an OS](http://docs.getchip.com/chip.html#flash-chip-with-an-os) section of the documentation.
+If flashing doesn't succeed, you might find it necessary to use a USB 2.0 hub in between your computer and the CHIP. This, and further caveats, are documented in the [Flash CHIP With an OS](http://docs.getchip.com/chip.html#flash-chip-with-an-os) section of the documentation.
 
 ### Download
 
