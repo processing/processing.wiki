@@ -63,10 +63,6 @@ Currently it is necessary to run Processing with root privileges to access the G
 
 The CHIP has two exposed hardware I2C interfaces, TWI1 and TWI2 (see [pinout](http://docs.getchip.com/#pin-headers)). These correspond to `i2c-1` and `i2c-2`.
 
-To use them in Processing it is currently necessary to give the default user `chip` permissions to do so, by running the following commands in a terminal once, and restarting afterwards:
-
-    sudo usermod -a -G i2c chip
-
 #### LEDs
 
 The CHIP's LEDs currently can't be controlled from software.
