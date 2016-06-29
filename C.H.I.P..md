@@ -77,7 +77,7 @@ The CHIP has one PWM channel, but it is currently no exposed by the CHIP Operati
 
 ### Serial
 
-The Pi has one serial port, exposed as UART1-TX and UART1-RX. (see [pinout](http://docs.getchip.com/#pin-headers)) Like all other pins, these operate on 3.3V TTL levels, instead of the RS-232 voltage levels normally expected from a computer's "serial port". This port is called `/dev/ttyACM0`.
+The Pi has one serial port, exposed as UART1-TX and UART1-RX. (see [pinout](http://docs.getchip.com/#pin-headers)) Like all other pins, these operate on 3.3V TTL levels, instead of the RS-232 voltage levels normally expected from a computer's "serial port". This port is called `/dev/ttyS0`.
 
 Using USB-connected Arduino boards, etc., is possible without any configuration. They will show up as `/dev/ttyUSB0`, etc.
 
