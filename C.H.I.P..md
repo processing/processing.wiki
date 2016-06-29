@@ -39,7 +39,6 @@ After flashing the desired image you can optionally also install individual pack
 
 Install Processing by running the following in a terminal:
 
-    sudo apt-get install curl
     curl https://processing.org/download/install-arm.sh | sudo sh
 
 ### Graphics
