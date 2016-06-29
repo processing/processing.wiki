@@ -51,7 +51,7 @@ Processing's [Hardware I/O](https://processing.org/reference/libraries/io/index.
 
 #### GPIO
 
-The pins XIO-P0 to XIO-P7 (see [pinout](http://docs.getchip.com/#how-you-see-gpio)) can be accessed as pins 408 to 415 with [digitalRead()](https://processing.org/reference/libraries/io/GPIO_digitalRead_.html), [digitalWrite()](https://processing.org/reference/libraries/io/GPIO_digitalWrite_.html) etc.
+The pins XIO-P0 to XIO-P7 (see [pinout](http://docs.getchip.com/#how-you-see-gpio)) can be accessed as pins 1016 to 1023 with [digitalRead()](https://processing.org/reference/libraries/io/GPIO_digitalRead_.html), [digitalWrite()](https://processing.org/reference/libraries/io/GPIO_digitalWrite_.html) etc. *Note: the pin (really: GPIO) numbers changed with recent kernel updates. If you're having having troubles, e.g. when using the Pocket C.H.I.P., which appears to still use an earlier operating system release, also try the following pin numbers for the time being: 408 to 415.*
 
 Currently it is necessary to run Processing with root privileges to access the GPIO pins. For this you need to start Processing like this in a terminal
 
