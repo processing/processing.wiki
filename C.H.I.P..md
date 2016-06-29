@@ -83,6 +83,18 @@ In order to make use of it in Processing  it is currently necessary to give the 
 
     sudo usermod -a -G tty chip
 
+By default, this serial port is used as a serial terminal, allowing remote access and control of the CHIP, similar to a local terminal window. We need to disable this functionality repurpose the port with:
+
+    sudo systemctl stop serial-getty@ttyS0.service
+
+Or, to permanently disable this functionality:
+
+    sudo systemctl disable serial-getty@ttyS0.service
+
+This can later be undone by with:
+
+    sudo systemctl enable serial-getty@ttyS0.service
+
 ### Other libraries (OpenCV, OpenKinect, Touchscreen, Video, etc)
 
 See [General notes about running Processing on ARM](Supported-Platforms#arm-linux).
