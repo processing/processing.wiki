@@ -30,6 +30,11 @@ It is recommended to ensure you're running the latest version of the CHIP's soft
 
 If flashing doesn't succeed, you might find it necessary to use a USB 2.0 hub in between your computer and the CHIP. This, and further caveats, are documented in the [Flash CHIP With an OS](http://docs.getchip.com/chip.html#flash-chip-with-an-os) section of the documentation.
 
+After flashing the desired image you can optionally also install individual package-level updates, which are released more regularly, by running the following in a terminal:
+
+    sudo apt-get update
+    sudo apt-get upgrade
+
 ### Download
 
 Install Processing by running the following in a terminal:
