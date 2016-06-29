@@ -83,8 +83,6 @@ In order to make use of it in Processing  it is currently necessary to give the 
 
     sudo usermod -a -G tty chip
 
-Using USB-connected Arduino boards, etc., is possible without any configuration. They will show up as `/dev/ttyUSB0`, etc.
-
 ### Other libraries (OpenCV, OpenKinect, Touchscreen, Video, etc)
 
 See [General notes about running Processing on ARM](Supported-Platforms#arm-linux).
