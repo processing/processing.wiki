@@ -78,6 +78,12 @@ After restarting, [SPI.list()](https://processing.org/reference/libraries/io/I2C
 
 The interfaces' pins are located on the Pi's header on pins 19 (MOSI), 21 (MISO), 23 (SCLK), 24 (SS, aka CE0) and 26 (SS, aka CE1). (see [pinout](https://pi.gadgetoid.com/pinout)) When using `spidev0.0`, pin 24 (CE0) is being pulled low during a transaction, while pin26 (CE1) remains unchanged. When using `spidev0.1`, pin 26 (CE1) is being pulled low, while pin24 (CE0) remains unchanged. (This is to be able to address two devices on the same data & clock lines.)
 
+#### Servos
+
+Using the Hardware I/O library's [SoftwareServo](https://processing.org/reference/libraries/io/SoftwareServo.html) class, any pin can be used to control standard RC servo motors.
+
+It is recommended to power the motors from an external power source, as shown in [this wiring diagram](https://github.com/processing/processing/blob/master/java/libraries/io/examples/ServoSweep/setup_better.png). See the [ServoSweep](https://github.com/processing/processing/tree/master/java/libraries/io/examples/ServoSweep) example for more information.
+
 #### PWM
 
 The Pi has only one [PWM](https://processing.org/reference/libraries/io/PWM.html) channel exposed on the pin header, which is furthermore disabled by default, as it is shared with the on-board audio output functionality. To **enable** it, add the line `dtoverlay=pwm-overlay` to the bottom of the `/boot/config.txt` file and restart.
