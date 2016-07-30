@@ -1,8 +1,8 @@
 ### Introduction
 
-The original Raspberry Pi contained an ARMv6 CPU, 256 or 512 MB RAM, and Broadcom VideoCore IV graphics. The Raspberry Pi 2 contains a quad-core ARMv7 CPU, 1 GB of RAM, and the same graphics as the original Pi. The Raspberry Pi 3 contains a quad-core ARMv8 (64-bit) CPU, which can also be operated in an ARMv7 compatible mode. It contains the same 1 GB of RAM, and graphics as the Pi 2.
+The original Raspberry Pi contained an ARMv6 CPU, 256 or 512 MB RAM, and Broadcom VideoCore IV graphics. The Raspberry Pi 2 contains a quad-core ARMv7 CPU, 1 GB of RAM, and the same graphics as the original Pi. The Raspberry Pi 3 contains a quad-core ARMv8 (64-bit) CPU, which can also be operated in an ARMv7 compatible mode. It contains the same 1 GB of RAM, and graphics as the Pi 2. The Raspberry Pi Zero features the same CPU as the original Raspberry Pi, and 512 MB RAM.
 
-All three primarily run a modified version of the Debian Linux distribution named [Raspbian](http://www.raspbian.org/) that was made to run on the ARMv6 CPU (and higher).
+All models primarily run a modified version of the Debian Linux distribution named [Raspbian](http://www.raspbian.org/) that was made to run on the ARMv6 CPU (and higher).
 
 On the Pi 2 and 3 it is also possible to run other, unmodified Linux distributions, such as Debian or Fedora, since those settled on the ARMv7 architecture as their "baseline" for modern ARM support. Yet on those distributions you might not have the necessary kernel modules and graphics library to make full use of the Pi's peripherals. This page thus specifically talks about running Processing on Raspbian. (see also: [General notes about running Processing on ARM](Supported-Platforms#arm-linux))
 
@@ -10,7 +10,7 @@ The Pi 3 is currently used in an ARMv7 compatible mode by the Raspbian distribut
 
 ### Download
 
-You can download a full Raspbian image with Processing pre-installed [**here**](http://download.processing.org/processing-3.1.1-linux-raspbian.zip). This image is based on Processing 3.1.1 and Raspbian release *March 2016*, and works on all versions of the Pi.
+You can download a full Raspbian image with Processing pre-installed [**here**](http://download.processing.org/processing-3.1.2-linux-raspbian.zip). This image is based on Processing 3.1.2 and Raspbian release *May 2016*, and works on all versions of the Pi.
 
 **Important**: Since the image contained in the ZIP file is larger than 4 GB it is necessary to use extraction utilities that can handle large files, such as [The Unarchiver](http://unarchiver.c3.cx/unarchiver) on OS X. (Try this if extracting yields a file with CPGZ extension.)
 
