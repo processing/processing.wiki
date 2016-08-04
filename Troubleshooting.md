@@ -2,18 +2,7 @@ Having a problem? Hopefully the information on this page will help.
 
 ### I've found a bug!
 
-*I know you're excited, but please avoid the urge to just e-mail us!*
-especially sending mail to Ben or Casey directly. This includes sending
-"Private Messages" on the [Forum](http://forum.processing.org/) (we
-have to ignore these, sorry). While you may prefer the privacy of a
-personal message, it's much quicker for you to write to the forum, where
-you'll find all sorts of helpful people who are also often at all hours
-of the night. If you e-mail us directly, we'll either not respond or
-just ask you to use the forum anyway.
-
-*We spend a lot of our time helping people with Processing, so reading
-and following these instructions is a way to respect our time 
-so we can focus on helping the community at large.*
+Please use the [forum](https://forum.processing.org) for general troubleshooting questions, especially if it's something like Processing not starting up properly, or sketches not running. 
 
 #### What To Do
 
@@ -26,14 +15,19 @@ in case it's something specific to your operating system.
 database](https://github.com/processing/processing/issues?state=open) to
 see if your problem has already been reported. 
 
+#### What Not To Do
+
+Please do not:
+* Submit an issue saying "Processing is broken" or "Processing won't start"
+* Reinstall Java, it [does nothing](https://github.com/processing/processing/wiki/Supported-Platforms#java-versions) and just adds to the noise.
+
 #### If it's a bug
 
-If you don't find your bug, enter it as a new bug in the database, this
-will help us keep track of the issue.
+If you don't find your problem, [submit a new issue here](https://github.com/processing/processing/issues/new).
 
 When reporting please include information about
 
-1.  The version number (i.e. 3.0 beta 4)
+1.  The version number (i.e. 3.1.2)
 2.  The operating system you're using (Windows, Mac, Linux, etc.), 
     and on what kind of hardware
 3.  A copy of the smallest possible piece of code that will produce the error
@@ -45,12 +39,13 @@ When reporting please include information about
 For best results:
 
 * Write a useful title for the report. "Processing broken" or "visual problem" 
-  are dreadful titles. (You're writing a report, so we know you think Processing
-  is broken. And Processing is used to make visual things, so nearly *all* 
+  are dreadful titles. The first one isn't helpful because you're reporting an 
+  issue, so we already know you think Processing is broken. Saying "visual problem" 
+  isn't helpful because Processing is used to make visual things, so nearly *all* 
   problems are "visual" problems.
 * The people receiving this report work on Processing in their free time because
   they think it's important for the community. Berating or insulting them is 
-  obnoxious, demotivating, and a good way ensure that your report is ignored. 
+  obnoxious, demotivating, and a good way to ensure that your report is ignored. 
   
 For stranger errors during compile time, you can also look inside the
 build folder which contains an intermediate (translated into Java)
