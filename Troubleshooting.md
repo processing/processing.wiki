@@ -18,7 +18,7 @@ see if your problem has already been reported.
 #### What Not To Do
 
 Please do not:
-* Submit an issue saying "Processing is broken" or "Processing won't start"
+* Submit an issue saying "Processing is broken" or "Processing won't start". That's not helpful (see below).
 * Reinstall Java, it [does nothing](https://github.com/processing/processing/wiki/Supported-Platforms#java-versions) and just adds to the noise.
 
 #### If it's a bug
