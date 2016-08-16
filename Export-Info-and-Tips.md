@@ -31,9 +31,9 @@ Some hints and notes follow below. If you find problems, [file a bug](https://gi
     like this:
 
     ``` {.processing}
-static public void main(String args[]) {
-    PApplet.main("YourClassName");
-}
+    static public void main(String args[]) {
+        PApplet.main("YourClassName");
+    }
     ```
 
     Writing your own `main()` method is a bad idea and almost certain to 
@@ -91,11 +91,11 @@ The Presentation Mode simply clears the rest of the screen when running the sket
     ESC from quitting the application:
 
     ``` {.processing}
-void keyPressed() {
-  if (key == ESC) {
-    key = 0;  // Fools! don't let them escape!
-  }
-}
+    void keyPressed() {
+      if (key == ESC) {
+        key = 0;  // Fools! don't let them escape!
+      }
+    }
     ```
 
 -   You can hide the stop button with the `--hide-stop` command line
