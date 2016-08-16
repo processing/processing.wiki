@@ -32,7 +32,7 @@ Some hints and notes follow below. If you find problems, [file a bug](https://gi
 
     ``` {.processing}
     static public void main(String args[]) {
-        PApplet.main("YourClassName");
+      PApplet.main("YourClassName");
     }
     ```
 
