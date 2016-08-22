@@ -133,7 +133,7 @@ public void mouseEvent(MouseEvent event) {
       // do something for mouse dragged
       break;
     case MouseEvent.MOVE:
-      // umm... forgot
+      // so something for mouse moved
       break;
   }
 }
