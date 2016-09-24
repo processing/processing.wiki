@@ -186,11 +186,10 @@ have more information.
     rect(x, y, w, h, tl, tr, br, bl).
 
 -   If you try to run more than one copy of Processing at a time, it
-    will steadfastly refuse (and simply quit again). This isn't quite
-    complete yet. Instead of just quitting the application it needs to
-    bring the existing application to the front, and/or open the
-    document you were trying to open with a new instance of Processing.
-    But this will be sorted before 2.0 is released.
+    will steadfastly refuse (and simply quit again). Instead of just 
+    quitting the application, it will bring the already running 
+    Processing app to the front, and if you were opening a file,
+    it will open that sketch.
 
 -   It's possible to control which display is used when running or
     presenting a sketch. You can find the option in the Preferences
