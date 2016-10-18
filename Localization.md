@@ -1,6 +1,10 @@
-## Help us translate the Processing software to your native language
+We've put a huge amount of work into making it possible for Processing 3 to run in multiple languages. 
 
-We've put a huge amount of work into making it possible for Processing 3 to run in multiple languages. If you'd like to help the community by adding a new language or improving an existing translation, there are two options: 
+This has been an exciting improvement, and it's been great to see all the help from the community, which has provided several new languages and continued to refine them. Join us and contribute!
+
+## Two ways to get started
+
+If you'd like to help the community by adding a new language or improving an existing translation, there are two options: 
 
 * You can [build the code](https://github.com/processing/processing/wiki/Build-Instructions) and modify the `.properties` files inside `processing/build/shared/lib/languages` to add or modify an existing language. When you have updates, submit a [pull request](https://github.com/processing/processing/wiki/Contributing-to-Processing-with-Pull-Requests) with the updates.
 
@@ -43,7 +47,3 @@ If you call it with a language code as an argument:
 It will compare the keys for that language against the keys in the default language .properties file. Again, the behavior with regards to indented lines is similar: those lines appear in the corresponding language file but were removed from the default one.
 
 You can get false positives occasionally from this tool, depending on how the actual code is split into lines. Be sure to check for usages in the source code before removing or renaming any obsolete key.
-
-***
-
-This has been an exciting improvement in recent releases, and it's been great to see all the help from the community, which has provided several new languages and continued to refine them. Join us and contribute!
