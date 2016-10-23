@@ -103,7 +103,7 @@ have problems, particularly with running sketches full screen or with
 multiple displays or even window sizing. Bottom line: use the version
 from Oracle.
 
-Informations on how to install Java from Oracle on Ubuntu can be found here:
+Information on how to install Java from Oracle on Ubuntu can be found here:
 https://help.ubuntu.com/community/Java.
 
 If you get Processing to run properly, the Sketch → Show Sketch Folder
@@ -113,6 +113,30 @@ dimmed. To fix this, you must set a launcher for your platform. Add a
 line to \~/.processing/preferences.txt that specifies its location:
 
 `launcher.linux = /path/to/launcher_app`
+
+To install on Ubuntu Linux 14.04:
+
+- Download the latest installation (processing-3.2.1-linux64.tgz, for example)
+- Open a terminal
+- Copy the installation to your home folder
+- Extract using: tar zxf processing-3.2.1-linux64.tgz
+- Run using ~/processing-3.2.1/processing
+- The splash screen and application should now be displayed
+
+To add an Ubuntu launcher icon:
+
+- Run as above
+- Select the icon in the launcher
+- Right click and select 'Dock to Launcher'
+- Close the application
+- Open a terminal
+- Run 'vim .local/share/applications/processing.desktop' (or use 'nano' in the place of 'vim')
+- Use the following lines to replace the existing ones, with your login name in the place of 'mylogin'
+`
+  Icon=/home/mylogin/processing-3.2.1/lib/icons/pde-48.png
+  Path=/home/mylogin/processing-3.2.1
+  Exec=/home/mylogin/processing-3.2.1/processing
+`
 
 ARM Linux
 =========
