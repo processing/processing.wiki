@@ -50,3 +50,13 @@ The template for building and generating your own Processing library.
 
 [https://github.com/processing/**processing-forum**](https://github.com/processing/processing-library-forum)  
 All the code behind the lovely, lively, and useful [forum](http://forum.processing.org/two/).
+
+## Other Repos…
+
+…not owned by the Processing organization account:
+
+[https://github.com/jdf/processing.py](https://github.com/jdf/processing.py)  
+Python Mode for Processing source.
+
+[https://github.com/kazimuth/processing-py-site](https://github.com/kazimuth/processing-py-site)  
+Source for the Python Mode’s documentation and website, [py.processing.org](http://py.processing.org)
