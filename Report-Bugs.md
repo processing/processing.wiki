@@ -66,6 +66,8 @@ To write an effective issue report:
 - Be precise
 - Be clear
 - Explain the steps required to reproduce the bug
+- Cite your OS and version, and which version of Processing you’re using
+- If reporting an issue on the website, include the URL where the problem is
 - Include only one bug per report
 - Separate fact from speculation
 
