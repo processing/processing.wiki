@@ -51,6 +51,8 @@ The template for building and generating your own Processing library.
 [https://github.com/processing/**processing-forum**](https://github.com/processing/processing-library-forum)  
 All the code behind the lovely, lively, and useful [forum](http://forum.processing.org/two/).
 
+p5.js is maintained separately, and has [its own repositories](https://github.com/processing/p5.js/wiki/Development#repositories).
+
 ## Other Repos…
 
 …not owned by the Processing organization account:
