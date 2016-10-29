@@ -92,9 +92,10 @@ shell script such that ./java/bin/java points to the ‘java’ binary. Take
 a look at the folder structure of the included ‘java’ folder to see how
 it works.
 
-If you replace the 'java' folder, you'll lose the default fonts used for
+~~If you replace the 'java' folder, you'll lose the default fonts used for
 the PDE. You can get them back by copying the “SourceCode” items from
-the included java/lib/fonts folder to your new java/lib/fonts.
+the included java/lib/fonts folder to your new java/lib/fonts.~~
+This is [no longer the case](https://github.com/processing/processing/pull/4639) in releases later than Processing 3.2.1.
 
 Due to incompatibilities, **OpenJDK is not supported.** You'll need a
 regular Java release downloaded from Oracle. The GNU Classpath, GCJ,
