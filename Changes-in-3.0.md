@@ -15,9 +15,9 @@ This page lists the most important changes between Processing 3 for people who a
    - A full-featured, easy to use debugger
    - [Tweak Mode](http://galsasson.com/tweakmode/) has been incorporated
 
-- **New interface** - It's [not yet finished](https://github.com/processing/processing/issues/3072) but the UI is undergoing a major makeover.
+- **New interface** - the UI has received a major makeover.
 
-- **High-res display support** — New methods `pixelDensity()` and `displayDensity()` make it easier to create sketches that will run nicely on high-res ("Retina") displays. It sounds so simple when put like that, but this is a really big deal.
+- **High-res display support** — New methods `pixelDensity()` and `displayDensity()` make it easier to create sketches that will run nicely on high-res ("Retina") displays. It sounds so simple when put that way, but this is a really big deal.
 
 - **Unified Contributions Manager** — We used to have separate windows for installing Libraries, Modes, and Tools. Now a single "Contributions Manager" helps you manage installation and updates for all of these contributions by third-party authors, plus... Examples!
 
@@ -73,7 +73,7 @@ For the curious or insomniac, [this document](https://github.com/processing/proc
 
 ### Deprecated
 
-- The variables `displayWidth` and `displayHeight` are now deprecated, despite being available in 3.0.
+- The variables `displayWidth` and `displayHeight` should not be used. They're still available in 3.0 so that less code breaks in the meantime, but that won't last forever.
 
 ### Removed
 
@@ -91,12 +91,12 @@ For the curious or insomniac, [this document](https://github.com/processing/proc
 
 ### Changes for Libraries, Modes, and Tools 
 
-Some Libraries, and *all* Modes and Tools will need to be updated to be compatible with 3.0. We'll be expanding this documentation to cover those changes and doing our best to support authors of these contributions through the changes. 
+Some Libraries, and *all* Modes and Tools will need to be updated to be compatible with 3.0. If you've written one of these, thank you! and read on:
 
 - For the vast majority of authors, the changes are quite simple, and involve class name or package changes inside `processing.app`. 
   - The exception is any Library where 1) assumptions were made about `PApplet` being a subclass of `Applet` (and `Component`), or 2) relied on AWT-specific features in `processing.core`. More about the changes to core can be found [here](https://github.com/processing/processing/tree/master/core).
 
-- Modes and Tools need slight modifications because much of the UI code for Processing has moved from the `processing.app` package (which had grown unmanageably large) into `processing.app.ui`. This doesn't give us perfect separate of UI and non-UI code, but it's a helpful step in the right direction. 
+- Modes and Tools need slight modifications because much of the UI code for Processing has moved from the `processing.app` package (which had grown unmanageably large) into `processing.app.ui`. This doesn't give us the perfect separate of UI and non-UI code that CS professors dream about, but it's a helpful step in the right direction. 
 
 - Several of the (static) utility functions from `Base` have moved into classes called `Util`, `Messages`, and `Platform` because `Base` was getting enormous. (It still is enormous, but it's now a wee bit more reasonable.) Since enough other things are breaking in 3.0, we're not including accessors for the deprecated version of the functions, just making a clean break. Common changes will include:
   - `Base.isMacOS()` or `Base.isWindows()` becomes `Platform.isMacOS()` and `Platform.isWindows()` (sensible, right?)
@@ -106,10 +106,10 @@ Some Libraries, and *all* Modes and Tools will need to be updated to be compatib
 
 - Modes (and some Tools) will also need to be updated based on the major UI changes in 3.0. The default “Java” Mode is now completely separate from the rest of the code, so it's a decent model for understanding how to use the new `EditorButton` classes and similar. If your Mode subclasses `JavaMode`, you'll want to check out how [Android Mode](https://github.com/processing/processing-android) does this and how it imports the necessary classes from the Java Mode, since they're no longer on the default `CLASSPATH`.
 
-- Starting in 3.0 beta 6, each Tool is only initialized once. This saves lots of time and memory. In beta 7, the `init()` method was changed to pass a `Base` object instead of `Editor`, because it's necessary to call `Base.getActiveEditor()` whenever a Tool's `run()` method is called. See the [Tool Basics](https://github.com/processing/processing/wiki/Tool-Basics) page for an example.
+- Each Tool is only initialized once (in 2.x, this happened repeatedly). This saves lots of time and memory. The `init()` method was changed to pass a `Base` object instead of `Editor`, because it's necessary to call `Base.getActiveEditor()` whenever a Tool's `run()` method is called. See the [Tool Basics](https://github.com/processing/processing/wiki/Tool-Basics) page for an example.
 
-- The 2.0 and 3.0 lists of Libraries, Modes, and Tools are stored separately, so it's possible to maintain both versions, if you'd like to do so. Users also have the ability to use separate sketchbooks for 2.x and 3.x versions of Processing, so they can have separate versions installed while the transition happens.
+- The 2.0 and 3.0 lists of Libraries, Modes, and Tools are stored separately, so it's possible to maintain both versions, if you'd like to do so. (Though it should be noted that all active efforts are on 3.x) Users also have the ability to use separate sketchbooks for 2.x and 3.x versions of Processing, so they can have separate versions installed while the transition happens. 
 
-- Library authors, now is the time to reduce your reliance on AWT! In 3.0, we're moving away from AWT in a big way ([here's why](https://github.com/processing/processing/tree/master/core)). Any library features that require AWT should be treated with suspicion. Modes and Tools can still use AWT, but the OpenGL renderers (`P2D` and `P3D`) and the upcoming `FX2D` renderer don't use AWT at all. 
+- Library authors, now is the time to reduce your reliance on AWT! In 3.0, we've moved away from AWT in a big way ([here's why](https://github.com/processing/processing/tree/master/core)). Any library features that require AWT should be treated with suspicion. Modes and Tools can still use AWT, but the OpenGL renderers (`P2D` and `P3D`) and the upcoming `FX2D` renderer don't use AWT at all. 
   - This is one reason we built the `processing.event` classes in 2.x, and have been removing spurious AWT usage from the core API, documentation, and examples.) It's now been a couple years since we made those changes.
   - The other reason is that we can't rely on AWT features when targeting JavaScript or Android, so it was encouraging bad habits.
