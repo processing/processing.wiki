@@ -315,7 +315,7 @@ When you want to release a new version of your library, here's what you'll need 
 1. Copy your latest release to the static address you gave us earlier (e.g. http://www.example.com/awesomelib.zip)
 1. Copy the `library.properties` file from your latest release to a `.txt` file hosted at an address by the same name as your `.zip`, except instead ending in `.txt` (e.g. http://www.example.com/awesomelib.txt)
 
-### Option 2: Update using the [Eclipse Library Template](https://github.com/processing/processing-templates/wiki/Eclipse-Library-Template)
+### Option 2: Update using the [Processing Library Template for Eclipse](https://github.com/processing/processing-library-template)
 1. Update your `build.properties` file from the `resources` folder.
   * Increment the value of `library.version`. This is an integer that we'll use to check for updates. You can think of it as a counter, counting the total number of releases you've had.
   * Write whatever you want for the new value of `library.prettyVersion` (as long as it's a single word with no spaces).
