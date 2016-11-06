@@ -26,6 +26,7 @@ Over the past few years, we have been developing [p5.js](http://p5js.org), a Jav
 
 #### Strategy / Outreach
 * Community outreach initiatives, especially those aimed at reaching and supporting more diverse audiences.
+* Studying and improving p5.js community management, with a focus on project and community growth and sustainability.
 * Studying and improving p5.js development workflow processes (sometimes referred to as [DevOps](https://en.wikipedia.org/wiki/DevOps)).
 
 #### New Features
