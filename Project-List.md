@@ -12,12 +12,7 @@ In addition to this list, we are track specific bugs and enhancements via github
 
 In particular, you might take a look through all of the [issues tagged enhancement](https://github.com/processing/processing/issues?labels=enhancement&page=1&state=open) as well as those [tagged help](https://github.com/processing/processing/issues?q=is%3Aopen+is%3Aissue+label%3Ahelp) in any of our repos.
 
-## GSOC 2016
-
-~~The Processing Foundation has participated in Google Summer of Code since 2011.  This year we are again applying to be a mentoring organization for [Google Summer of Code for 2016](https://summerofcode.withgoogle.com/dashboard/org-admin/application-summary/).  If we are accepted into the program, we will update this page will links and information on how to apply.~~
-
-
-Unfortunately, the Processing Foundation did not become accepted for this year’s Google Summer of Code (GSoC) as a mentor organization. Here is a complete list of the [accepted orgs](https://summerofcode.withgoogle.com/organizations/).
+## Fellowships 2017
 
 ### Previous year GSOC reports
 To get a sense of the kinds of project we work on via GSOC, take a look at these reports.
@@ -86,3 +81,11 @@ Over the past couple years, we have been developing [p5.js](http://p5js.org), a 
 There are a number of smaller projects that could be handled by someone who doesn't necessarily want to dive all the way in to the code. These are isolated things that I've just never had the time to get around to. We track many of these with the [help label](https://github.com/processing/processing/issues?q=is%3Aopen+is%3Aissue+label%3Ahelp).  Here are a couple to point out here:
 * Undo is not behaving properly ([issue 707](https://github.com/processing/processing/issues/707)). Also related is how sketches are being set modified: sometimes too aggressively, because some key events are coming through as text being typed when they're just modifiers like the alt key. Oh the embarrassment.
 * We've encountered some difficulty supporting all the OS features for Apple retina displays.  We could use some help in tracking problems related retina displays and providing fixes. For example, see ~~[issue 2116](https://github.com/processing/processing/issues/2116) and~~ [issue 2117](https://github.com/processing/processing/issues/2117).
+
+
+## GSOC 2016
+
+~~The Processing Foundation has participated in Google Summer of Code since 2011.  This year we are again applying to be a mentoring organization for [Google Summer of Code for 2016](https://summerofcode.withgoogle.com/dashboard/org-admin/application-summary/).  If we are accepted into the program, we will update this page will links and information on how to apply.~~
+
+
+Unfortunately, the Processing Foundation did not become accepted for this year’s Google Summer of Code (GSoC) as a mentor organization. Here is a complete list of the [accepted orgs](https://summerofcode.withgoogle.com/organizations/).
