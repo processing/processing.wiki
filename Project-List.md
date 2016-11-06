@@ -14,11 +14,11 @@ In particular, you might take a look through all of the [issues tagged enhanceme
 
 ## Fellowships 2017
 
-### Previous year GSOC reports
-To get a sense of the kinds of project we work on via GSOC, take a look at these reports.
-* [GSOC 2015](https://github.com/shiffman/GSOC-2015-Report/blob/gh-pages/report.md)
-* [GSOC 2014](http://shiffman.net/2014/11/01/gsoc-2014/)
-* [GSOC 2013](http://shiffman.net/2013/09/24/gsoc/)
+The Processing Foundation is currently accepting applications for the 2017 Fellowship Program. 
+
+Processing Foundation Fellowships support artists, coders, and collectives whose proposals conceive a new direction for what Processing as a software and a community can do. Projects can range from software development of the existing Processing projects (Processing, p5.js, Processing.py), to creative and exploratory research for new iterations, to community outreach initiatives that address barriers to access and diversity. A list of project ideas follows, but you are welcome to propose ideas that are not on this list.
+
+We encourage proposals that involve investigations into what a fellow may not already know how to do. This can be initiated at any level of expertise, and we are open to applicants from all backgrounds and skill levels. We place more emphasis on proposals that demonstrate enthusiasm and innovation than technical skills.
 
 ## p5.js
 
@@ -87,5 +87,10 @@ There are a number of smaller projects that could be handled by someone who does
 
 ~~The Processing Foundation has participated in Google Summer of Code since 2011.  This year we are again applying to be a mentoring organization for [Google Summer of Code for 2016](https://summerofcode.withgoogle.com/dashboard/org-admin/application-summary/).  If we are accepted into the program, we will update this page will links and information on how to apply.~~
 
-
 Unfortunately, the Processing Foundation did not become accepted for this year’s Google Summer of Code (GSoC) as a mentor organization. Here is a complete list of the [accepted orgs](https://summerofcode.withgoogle.com/organizations/).
+
+### Previous year GSOC reports
+To get a sense of the kinds of project we work on via GSOC, take a look at these reports.
+* [GSOC 2015](https://github.com/shiffman/GSOC-2015-Report/blob/gh-pages/report.md)
+* [GSOC 2014](http://shiffman.net/2014/11/01/gsoc-2014/)
+* [GSOC 2013](http://shiffman.net/2013/09/24/gsoc/)
