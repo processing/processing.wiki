@@ -1,24 +1,44 @@
-There are ideas for Processing Foundation Fellowships, which includes Processing, p5.js, Processing.py, Processing for Android, and other potential initiatives related to the core mission of the Processing Foundation.
+## Fellowships 2017
 
-You do not need to propose something from this list, we are looking for your new ideas. However, if you are searching for ideas this will hopefully help you get started.
+The Processing Foundation is currently accepting applications for the 2017 Fellowship Program. 
+
+Processing Foundation Fellowships support artists, coders, and collectives whose proposals conceive a new direction for what Processing as a software and a community can do. Projects can range from software development of the existing Processing projects (Processing, p5.js, Processing.py), to creative and exploratory research for new iterations, to community outreach initiatives that address barriers to access and diversity. 
+
+A list of project ideas follows, but you are welcome to propose ideas that are not on this list. You might also consider combining elements of different ideas into one proposal.
+
+We encourage proposals that involve investigations into what a fellow may not already know how to do. This can be initiated at any level of expertise, and we are open to applicants from all backgrounds and skill levels. We place more emphasis on proposals that demonstrate enthusiasm and innovation than technical skills.
+
+## p5.js
+
+Over the past few years, we have been developing [p5.js](http://p5js.org), a JavaScript library that starts with the original goal of Processing, to make coding accessible for artists, designers, educators, beginners, and reinterpets this for today's web. Using the original metaphor of a software sketchbook, p5.js has a full set of drawing functionality. However, you’re not limited to your drawing canvas, you can think of your whole browser page as your sketch! For this, p5.js has addon libraries that make it easy to interact with other HTML5 objects, including text, input, video, webcam, and sound. p5.js is a new interpretation, not an emulation or port, and it is in active development.
+
+### Strategy / Outreach
+* Community outreach initiatives, especially those aimed at reaching and supporting more diverse audiences.
+* Studying and improving p5.js community management, with a focus on project and community growth and sustainability.
+* Studying and improving p5.js development workflow processes (sometimes referred to as [DevOps](https://en.wikipedia.org/wiki/DevOps)).
+* Improving documentation for contributors, to make it more accessible for beginners.
+
+### New Features
+* Creating an [addon library](https://github.com/processing/p5.js/wiki/Libraries) for other functionality that could be integrated with p5.js. (Ex: OSC, local storage, database)
+* We are currently in the process of building a [p5.js web editor](https://github.com/processing/p5.js-web-editor). See the [issues list](https://github.com/processing/p5.js-editor/issues) for ideas.
+
+### Improving and Developing Functionality
+* Fixing [bugs](https://github.com/processing/p5.js/issues)!
+* Working on features for Processing and p5.js to support accessibility, making it easier to use for seeing or hearing impaired programmers.
+* Continued development of [WebGL/3D functionality]. See [more info](https://github.com/processing/p5.js/wiki/Getting-started-with-WebGL-in-p5#the-future-custom-shaders-shadow-maps-full-featured-virtual-camera-etc).
+* Adding and improving [p5.js website](https://github.com/processing/p5.js-website), reference, example generation scripts.
 
 Priorities:
 + Community and diversity initiatives: we are very interested in any project that involves reaching new audiences, or makes getting involved with these platforms more welcoming and inclusive.
 + Education resources, tutorials, examples, teacher outreach.
-+ Working on the p5.js community video. While at the [p5.js contributors conference](http://p5js.org/contributors-conference/), we recorded video of the participants reading the [community statement](http://p5js.org/community/) we drafted together. We are now in the process of editing and compositing an interactive video and could use help coordinating, coding, and shooting more footage.
-+  Last summer, GSOC student Maya Man began work on a new, [internationalized p5js.org website](github.com/mayaman26/p5js-website). The next step is to help coordinate some translate-a-thons and work with volunteers in various countries to translate the website content to be integrated into the new site.
-+ Translation infrastructure for Processing and p5
 + Processing.py documentation and web work
 + Projects that expand the IDEs and documentation for accessibility
-+ p5.js documentation and web work
 + Education tools, for example classroom management tool for easy submission, sharing, and review of sketches
 
 Other ideas:
 + Link in a browser to open a Processing or p5.js project in the IDEs
-+ GUI library for p5.js with CSS
 + Rita library extensions and documentation (short book)
 + Shader editor PDE tool
-+ p5.js 3D wizard
 + Processing for Android work
 + Projection Mapping
 + Face Tracker library
