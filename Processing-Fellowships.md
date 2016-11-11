@@ -10,8 +10,6 @@ We encourage proposals that involve investigations into what a fellow may not al
 
 ## Processing Foundation
 
-text.
-
 #### Education
 * Teacher communication and outreach for high schools and community colleges
 * Short and durational activities for high school classrooms related to art, science, and more
