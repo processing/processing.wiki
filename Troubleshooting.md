@@ -401,10 +401,6 @@ workarounds that you can use:
 -   color almostTransparent = color(0, 0, 0, 1);
 -   color almostBlack = color(1, 1, 1, 0);
 
-### Problems with Video
-
-See the [Video Issues](Video Issues "wikilink") page.
-
 ### Problems with the Serial Port
 
 See the [Serial Issues](Serial Issues "wikilink") page.
