@@ -10,7 +10,7 @@ We encourage proposals that involve investigations into what a fellow may not al
 
 ## p5.js
 
-Over the past few years, we have been developing [p5.js](http://p5js.org), a JavaScript library that starts with the original goal of Processing, to make coding accessible for artists, designers, educators, beginners, and reinterpets this for today's web. Using the original metaphor of a software sketchbook, p5.js has a full set of drawing functionality. However, you’re not limited to your drawing canvas, you can think of your whole browser page as your sketch! For this, p5.js has addon libraries that make it easy to interact with other HTML5 objects, including text, input, video, webcam, and sound. p5.js is a new interpretation, not an emulation or port, and it is in active development.
+Over the past few years, we have been developing [p5.js](http://p5js.org), a JavaScript library that starts with the original goal of Processing, to make coding accessible for artists, designers, educators, beginners, and reinterprets this for today's web. Using the original metaphor of a software sketchbook, p5.js has a full set of drawing functionality. However, you’re not limited to your drawing canvas, you can think of your whole browser page as your sketch! For this, p5.js has addon libraries that make it easy to interact with other HTML5 objects, including text, input, video, webcam, and sound. p5.js is a new interpretation, not an emulation or port, and it is in active development.
 
 ### Strategy / Outreach
 * Community outreach initiatives, especially those aimed at reaching and supporting more diverse audiences.
@@ -28,21 +28,25 @@ Over the past few years, we have been developing [p5.js](http://p5js.org), a Jav
 * Continued development of [WebGL/3D functionality]. See [more info](https://github.com/processing/p5.js/wiki/Getting-started-with-WebGL-in-p5#the-future-custom-shaders-shadow-maps-full-featured-virtual-camera-etc).
 * Adding and improving [p5.js website](https://github.com/processing/p5.js-website), reference, example generation scripts.
 
-## Processing Priorities:
-+ Community and diversity initiatives: we are very interested in any project that involves reaching new audiences, or makes getting involved with these platforms more welcoming and inclusive.
-+ Education resources, tutorials, examples, teacher outreach.
-+ Processing.py documentation and web work
-+ Projects that expand the IDEs and documentation for accessibility
-+ Education tools, for example classroom management tool for easy submission, sharing, and review of sketches
+## Processing
 
-## Processing Other Ideas:
+Processing was started in 2001 and remains in active development. With the 3.0 releases starting in September 2015... [MORE]
+
+### Strategy / Outreach
+* Community and diversity initiatives, we are very interested in any project that involves reaching new audiences, or makes getting involved with these platforms more welcoming and inclusive.
+* Projects that expand the IDEs and documentation for accessibility
+
+### Education and Communication
+* Education resources, tutorials, examples, teacher outreach
+* Education tools, for example classroom management tool for easy submission, sharing, and review of sketches
+* Processing.py documentation and web work
+
+### Improving and Developing Functionality
+* Processing for Android enhancements
+* Processing Tool for syntax highlighting that uses the same format as http://colorsublime.com/
+* Shader editor PDE tool
+
+## Other Ideas
 + Link in a browser to open a Processing or p5.js project in the IDEs
-+ Rita library extensions and documentation (short book)
-+ Shader editor PDE tool
-+ Processing for Android work
 + Projection Mapping
-+ Face Tracker library
-+ Physics library
-+ Toxiclibs documentation and revival
-+ Processing Tool for syntax highlighting that uses the same format as http://colorsublime.com/
-+ Augmented Live coding experience with projected table and syntax cards. Would be great in museums and such
++ Augmented Live coding experience with projected table and syntax cards. Would be great in museums, etc.
