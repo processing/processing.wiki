@@ -13,11 +13,11 @@ We encourage proposals that involve investigations into what a fellow may not al
 text.
 
 #### Education
-* Education resources, tutorials, examples, teacher outreach
-* Education tools, for example classroom management tool for easy submission, sharing, and review of sketches
+* Teacher communication and outreach for high schools and community colleges
+* Short and durational activities for high school classrooms related to art, science, and more
 
 #### Communication
-* Community stats
+* Development and communication of community statistics
 
 ## p5.js
 
@@ -41,14 +41,12 @@ Over the past few years, we have been developing [p5.js](http://p5js.org), a Jav
 
 ## Processing
 
-Processing was started in 2001 and remains in active development. With the 3.0 releases starting in September 2015... [MORE]
-
 #### Strategy / Outreach
 * Community and diversity initiatives, we are very interested in any project that involves reaching new audiences, or makes getting involved with these platforms more welcoming and inclusive.
 * Projects that expand the IDEs and documentation for accessibility
 
-#### Education and Communication
-* Processing.py documentation and web work
+#### Education
+* PDE Tools for classroom management for easy submission/upload, sharing, and review of sketches
 
 #### Improving and Developing Functionality
 * Processing for Android enhancements
