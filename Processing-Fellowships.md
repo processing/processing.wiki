@@ -28,14 +28,14 @@ Over the past few years, we have been developing [p5.js](http://p5js.org), a Jav
 * Continued development of [WebGL/3D functionality]. See [more info](https://github.com/processing/p5.js/wiki/Getting-started-with-WebGL-in-p5#the-future-custom-shaders-shadow-maps-full-featured-virtual-camera-etc).
 * Adding and improving [p5.js website](https://github.com/processing/p5.js-website), reference, example generation scripts.
 
-## Priorities:
+## Processing Priorities:
 + Community and diversity initiatives: we are very interested in any project that involves reaching new audiences, or makes getting involved with these platforms more welcoming and inclusive.
 + Education resources, tutorials, examples, teacher outreach.
 + Processing.py documentation and web work
 + Projects that expand the IDEs and documentation for accessibility
 + Education tools, for example classroom management tool for easy submission, sharing, and review of sketches
 
-## Other ideas:
+## Processing Other Ideas:
 + Link in a browser to open a Processing or p5.js project in the IDEs
 + Rita library extensions and documentation (short book)
 + Shader editor PDE tool
