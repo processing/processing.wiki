@@ -13,9 +13,11 @@ We encourage proposals that involve investigations into what a fellow may not al
 text.
 
 #### Education
+* Education resources, tutorials, examples, teacher outreach
+* Education tools, for example classroom management tool for easy submission, sharing, and review of sketches
 
 #### Communication
-
+* Community stats
 
 ## p5.js
 
@@ -46,8 +48,6 @@ Processing was started in 2001 and remains in active development. With the 3.0 r
 * Projects that expand the IDEs and documentation for accessibility
 
 #### Education and Communication
-* Education resources, tutorials, examples, teacher outreach
-* Education tools, for example classroom management tool for easy submission, sharing, and review of sketches
 * Processing.py documentation and web work
 
 #### Improving and Developing Functionality
