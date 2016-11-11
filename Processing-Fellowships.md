@@ -55,7 +55,7 @@ Processing was started in 2001 and remains in active development. With the 3.0 r
 * Processing Tool for syntax highlighting that uses the same format as http://colorsublime.com/
 * Shader editor PDE tool
 
-#### Libraries
-* New Library template that works with GitHub pages
+#### Libraries, Modes, Tools
+* New templates for Libraries, Modes, and Tools that works with GitHub pages
 
 
