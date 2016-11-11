@@ -46,7 +46,4 @@ Processing was started in 2001 and remains in active development. With the 3.0 r
 * Processing Tool for syntax highlighting that uses the same format as http://colorsublime.com/
 * Shader editor PDE tool
 
-## Other Ideas
-+ Link in a browser to open a Processing or p5.js project in the IDEs
-+ Projection Mapping
-+ Augmented Live coding experience with projected table and syntax cards. Would be great in museums, etc.
+
