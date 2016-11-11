@@ -15,7 +15,7 @@ We encourage proposals that involve investigations into what a fellow may not al
 * Short and durational activities for high school classrooms related to art, science, and more
 
 #### Communication
-* Development and communication of community statistics
+* Development and communication of community statistics, for example [https://scratch.mit.edu/statistics/](https://scratch.mit.edu/statistics/)
 
 ## p5.js
 
