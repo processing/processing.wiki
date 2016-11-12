@@ -124,6 +124,6 @@ If you want to use the Raspberry Pi camera with the GL Video library, add the fo
 
 After the reboot your camera should show up as `/dev/video0`.
 
-### Other libraries (OpenCV, OpenKinect, etc)
+### Other libraries (OpenCV, OpenKinect, PureData, etc)
 
 See [General notes about running Processing on ARM](Supported-Platforms#arm-linux).
