@@ -167,6 +167,10 @@ A test version of OpenCV for Processing, with support for armv6hf, can be found 
 
 A test version of [Open Kinect for Processing](http://shiffman.net/p5/kinect/), with support for armv6hf, can be found [here](http://sukzessiv.net/~gohai/p5-arm/processing-openkinect-arm-fixes-4d25eb2.zip). (PR [#1](https://github.com/shiffman/OpenKinect-for-Processing/pull/46) [#2](https://github.com/shiffman/OpenKinect-for-Processing/pull/50)) On most ARM devices this will only work (if at all) with the Kinect 1, because of the high demand on USB throughput of the Kinect 2. Don't forget to place the file [51-kinect.rules](https://raw.githubusercontent.com/OpenKinect/libfreenect/master/platform/linux/udev/51-kinect.rules) in `/etc/udev/rules.d` for Processing to be able to access the Kinect's camera.
 
+#### Library: PureData
+
+The [puredatap5 library](https://github.com/libpd/puredatap5/raw/3abdfad807365259e7378b3c2f9ddce392f93738/pdp5.zip) allows you to write sketches in Processing that control and interact with musical patches prepared in Pure Data. See the accompanying HelloPd example for how it works. This library requires PortAudio to be installed, which seems to be the case for current releases of the Raspbian distribution. This library is not yet available through the Contribution Manager, but support for ARM was merged into the library's [repository](https://github.com/libpd/puredatap5). 
+
 #### Library: Simple Touch
 
 The [simpletouch library](https://github.com/gohai/processing-simpletouch/releases/download/latest/processing-simpletouch.zip) makes it possible to use any multi-touch-enabled display or trackpad with Processing, as long as the device is supported by the Linux kernel. This library is available through the Contribution Manager under the name "Simple Touch".
