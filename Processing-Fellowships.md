@@ -38,18 +38,18 @@ We encourage proposals that involve investigations into what a fellow may not al
 ## Processing
 
 #### Strategy / Outreach
-* Community and diversity initiatives, we are very interested in any project that involves reaching new audiences, or makes getting involved with these platforms more welcoming and inclusive.
-* Projects that expand the IDEs and documentation for accessibility
+* We are very interested in community and diversity initiatives, projects that involves reaching new audiences or make getting involved with Processing more welcoming and inclusive
+* Projects that expand the Processing Development Environment (PDE) and documentation for accessibility
 
 #### Education
 * PDE Tools for classroom management for easy submission/upload, sharing, and review of sketches
+
+#### Libraries, Modes, Tools
+* New templates for Libraries, Modes, and Tools that works with GitHub pages
 
 #### Improving and Developing Functionality
 * Processing for Android enhancements
 * Processing Tool for syntax highlighting that uses the same format as http://colorsublime.com/
 * Shader editor PDE tool
-
-#### Libraries, Modes, Tools
-* New templates for Libraries, Modes, and Tools that works with GitHub pages
 
 
