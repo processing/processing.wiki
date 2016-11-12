@@ -169,7 +169,7 @@ A test version of [Open Kinect for Processing](http://shiffman.net/p5/kinect/), 
 
 #### Library: PureData
 
-The [puredatap5 library](https://github.com/libpd/puredatap5/raw/3abdfad807365259e7378b3c2f9ddce392f93738/pdp5.zip) allows you to write sketches in Processing that control and interact with musical patches prepared in Pure Data. See the accompanying HelloPd example for how it works. This library requires PortAudio to be installed, which seems to be the case for current releases of the Raspbian distribution. This library is not yet available through the Contribution Manager, but support for ARM was merged into the library's [repository](https://github.com/libpd/puredatap5). 
+The [puredatap5 library](https://github.com/libpd/puredatap5/raw/3abdfad807365259e7378b3c2f9ddce392f93738/pdp5.zip) allows you to write sketches in Processing that control and interact with musical patches prepared in Pure Data. See the accompanying HelloPd example for how it works. This library requires PortAudio to be installed, which seems to be the case for current releases of the Raspbian distribution. This library is not yet available through the Contribution Manager, but support for ARM was merged into its main [repository](https://github.com/libpd/puredatap5). 
 
 #### Library: Simple Touch
 
