@@ -1,6 +1,8 @@
 ### Introduction
 
-The C.H.I.P. by Next Thing Co contains an ARMv7 CPU, 512 MB RAM, 8 GB of internal storage, WiFi, Bluetooth, and an ARM Mali 400 graphics core.
+The C.H.I.P. by Next Thing Co contains an ARMv7 CPU, 512 MB RAM, 4 GB of internal storage, WiFi, Bluetooth, and an ARM Mali 400 graphics core.
+The **Alpha** C.H.I.P. by Next Thing Co contains an ARMv7 CPU, 512 MB RAM, **8** GB of internal storage, WiFi, Bluetooth, and an ARM Mali 400 graphics core.
+
 
 The basic board doesn't have an HDMI port, but instead analog (composite) video through a 2.5mm TRRS (Tip-ring-ring-sleeve) connector, which breaks out into a familiar RCA connector, the latter with connections for composite video (yellow) as well as audio (red and black).
 
@@ -8,7 +10,7 @@ Since the CHIP only has a single USB port, it might be useful to have a USB hub 
 
 The ARMv7 architecture is supported by various Linux distributions, such as Debian or Fedora, so one can run different flavors of Linux or potentially other operating systems on the CHIP. Next Thing Co also makes a flavor of Debian available under the name *CHIP Operating System*, which is what this page and their very handy [documentation](http://docs.getchip.com/) assumes.
 
-The CHIP Operating System leaves currently approximately 6 GB of internal storage to the user, to be used by Processing, sketches, data etc.
+The CHIP Operating System leaves currently approximately 3.1 GB  (6GB with Alpha) of internal storage to the user, to be used by Processing, sketches, data etc.
 
 ### Getting started
 
