@@ -1,6 +1,6 @@
 ### Introduction
 
-The C.H.I.P. by Next Thing Co contains an ARMv7 CPU, 512 MB RAM, 4 GB of internal storage, WiFi, Bluetooth, and an ARM Mali 400 graphics core.
+The C.H.I.P. by Next Thing Co contains an ARMv7 CPU, 512 MB RAM, 8 GB of internal storage, WiFi, Bluetooth, and an ARM Mali 400 graphics core.
 
 The basic board doesn't have an HDMI port, but instead analog (composite) video through a 2.5mm TRRS (Tip-ring-ring-sleeve) connector, which breaks out into a familiar RCA connector, the latter with connections for composite video (yellow) as well as audio (red and black).
 
