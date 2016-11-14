@@ -1,6 +1,7 @@
 ### Introduction
 
 The C.H.I.P. by Next Thing Co contains an ARMv7 CPU, 512 MB RAM, 4 GB of internal storage, WiFi, Bluetooth, and an ARM Mali 400 graphics core.
+
 The **Alpha** C.H.I.P. by Next Thing Co contains an ARMv7 CPU, 512 MB RAM, **8** GB of internal storage, WiFi, Bluetooth, and an ARM Mali 400 graphics core.
 
 
