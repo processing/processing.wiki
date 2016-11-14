@@ -8,7 +8,7 @@ Since the CHIP only has a single USB port, it might be useful to have a USB hub 
 
 The ARMv7 architecture is supported by various Linux distributions, such as Debian or Fedora, so one can run different flavors of Linux or potentially other operating systems on the CHIP. Next Thing Co also makes a flavor of Debian available under the name *CHIP Operating System*, which is what this page and their very handy [documentation](http://docs.getchip.com/) assumes.
 
-The CHIP Operating System leaves currently approximately 3.1 GB of internal storage to the user, to be used by Processing, sketches, data etc.
+The CHIP Operating System leaves currently approximately 6 GB of internal storage to the user, to be used by Processing, sketches, data etc.
 
 ### Getting started
 
@@ -43,7 +43,13 @@ Install Processing by running the following in a terminal:
 
 ### Graphics
 
-The CHIP hardware is capable of OpenGL ES 2.0 type graphics, but this is currently not supported by the CHIP Operating System. Only software rasterization is supported, which means that sketches using P3D or P2D will work, albeit at a very slow pace.
+The CHIP hardware is capable of OpenGL ES 2.0 type graphics supported by the CHIP 4.4 Operating System. However the 4.4 operating system also contains an OpenGL 2 software emulated graphics driver installed at the same time.
+
+P3D or P2D will work using hardware acceleration when Processing only detect the EGL driver thus you need to disable the OpenGL 2 driver by making it unavailable to applications on the system:
+
+    cd /usr/lib/arm-linux-gnueabihf
+    sudo mkdir disable-gl
+    sudo mv libGL.so* disable-gl/
 
 ### Hardware I/O
 
