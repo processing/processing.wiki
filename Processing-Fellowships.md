@@ -27,7 +27,7 @@ We encourage proposals that involve investigations into what a fellow may not al
 
 #### New Features
 * Creating an [addon library](https://github.com/processing/p5.js/wiki/Libraries) for other functionality that could be integrated with p5.js. (Ex: OSC, local storage, database)
-* We are currently in the process of building a [p5.js web editor](https://github.com/processing/p5.js-web-editor). See the [issues list](https://github.com/processing/p5.js-editor/issues) for ideas.
+* We are currently in the process of building a [p5.js web editor](https://github.com/processing/p5.js-web-editor). See the [issues list](https://github.com/processing/p5.js-web-editor/issues) for ideas.
 
 #### Improving and Developing Functionality
 * Fixing [bugs](https://github.com/processing/p5.js/issues)!
