@@ -2,10 +2,10 @@
 
 The DragonBoard410c by Arrow Electronics / 96Boards contains an 64bit Cortex A53 Snapdragon 410E CPU, 1GB RAM, 8 GB of internal storage, Wifi, Bluetooth, GPS and an Adreno 306 OpenGL ES 3.0 GPU graphics core.
 
-The DragonBoard410c Linaro Debian 8 based reference system is compiled for aarch64 64bit ARM.
-
-The DragonBoard 410c comes pre-installed with Android however if you want to run processing then you need to switch the Operating System to Linux based Debian. You can find instructions how to install the Linaro supported Debian 8 here:
+The DragonBoard 410c comes pre-installed with Android however if you want to run Processing then you need to switch the Operating System to Linux based Debian. You can find instructions how to install the Linaro supported Debian 8 here:
 http://www.96boards.org/db410c-getting-started/Downloads/Debian.md/
+
+The DragonBoard410c Linaro Debian 8 based reference system is compiled for aarch64 64bit ARM.
 
 ### Download
 
