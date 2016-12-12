@@ -29,3 +29,8 @@ The DragonBoard410c hardware is capable of OpenGL ES 3.0 and OpenGL 2.0 type gra
 The DragonBoard410c Linaro Debian 8 based reference system uses the freesoftware freedreno GPU driver.
 
 ![](http://labb.zafena.se/jogamp/aarch64/processing-3.2.3-aarch64-2016-12-12.png)
+
+### Support
+
+Please use the DragonBoard410c forum if you have questions about this setup:
+http://www.96boards.org/forums/topic/processing-3-2-3-using-gpu-acceleration-on-dragonboard410c/#gsc.tab=0
