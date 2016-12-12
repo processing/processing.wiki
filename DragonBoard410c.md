@@ -35,5 +35,5 @@ The DragonBoard410c Linaro Debian 8 based reference system uses the freesoftware
 
 ### Support
 
-Please use the DragonBoard410c Linaro forum if you have questions about this setup:
+Please use the DragonBoard410c Linaro 96Boards forum if you have questions about this setup:
 http://www.96boards.org/forums/topic/processing-3-2-3-using-gpu-acceleration-on-dragonboard410c/#gsc.tab=0
