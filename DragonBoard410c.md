@@ -27,3 +27,5 @@ Install Processing by running the following in a terminal:
 
 The DragonBoard410c hardware is capable of OpenGL ES 3.0 and OpenGL 2.0 type graphics supported by the Linaro Debian 8 Operating System.
 The DragonBoard410c Linaro Debian 8 based reference system uses the freesoftware freedreno GPU driver.
+
+![](http://labb.zafena.se/jogamp/aarch64/processing-3.2.3-aarch64-2016-12-12.png)
