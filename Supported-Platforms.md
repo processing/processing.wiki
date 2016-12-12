@@ -148,6 +148,7 @@ For new devices, please start a new page:
 
 * [Raspberry Pi, Pi 2, Pi 3, Pi Zero](Raspberry-Pi)
 * [C.H.I.P.](C.H.I.P.) *in progress*
+* [DragonBoard410c](DragonBoard410c) *in progress*
 
 #### FX2D
 
