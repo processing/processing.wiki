@@ -4,6 +4,9 @@ The DragonBoard410c by Arrow Electronics / 96Boards contains an 64bit Cortex A53
 
 The DragonBoard410c Linaro Debian 8 based reference system is compiled for aarch64 64bit ARM.
 
+The DragonBoard 410c comes pre-installed with Android however if you want to run processing then you need to switch the Operating System to Linux based Debian. You can find instructions how to install the Linaro supported Debian 8 here:
+http://www.96boards.org/db410c-getting-started/Downloads/Debian.md/
+
 ### Download
 
 In order for Processing to support aarch64 64bit ARM we need to add aarch64 natives to Processing core/library and use an aarch64 compatible version of java.
