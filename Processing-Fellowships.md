@@ -33,7 +33,6 @@ We encourage proposals that involve investigations into what a fellow may not al
 * Fixing [bugs](https://github.com/processing/p5.js/issues)!
 * Working on features for Processing and p5.js to support accessibility, making it easier to use for seeing or hearing impaired programmers.
 * Continued development of [WebGL/3D functionality]. See [more info](https://github.com/processing/p5.js/wiki/Getting-started-with-WebGL-in-p5#the-future-custom-shaders-shadow-maps-full-featured-virtual-camera-etc).
-* Adding and improving [p5.js website](https://github.com/processing/p5.js-website), reference, example generation scripts.
 
 ## Processing
 
