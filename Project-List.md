@@ -13,11 +13,9 @@ In addition to this list, we are track specific bugs and enhancements via github
 In particular, you might take a look through all of the [issues tagged enhancement](https://github.com/processing/processing/issues?labels=enhancement&page=1&state=open) as well as those [tagged help](https://github.com/processing/processing/issues?q=is%3Aopen+is%3Aissue+label%3Ahelp) in any of our repos.
 
 
-## GSOC 2016
+## Summer 2017
 
-~~The Processing Foundation has participated in Google Summer of Code since 2011.  This year we are again applying to be a mentoring organization for [Google Summer of Code for 2016](https://summerofcode.withgoogle.com/dashboard/org-admin/application-summary/).  If we are accepted into the program, we will update this page will links and information on how to apply.~~
-
-Unfortunately, the Processing Foundation did not become accepted for this year’s Google Summer of Code (GSoC) as a mentor organization. Here is a complete list of the [accepted orgs](https://summerofcode.withgoogle.com/organizations/).
+The Processing Foundation works each summer with students who are interested in contributing to open source. From 2011 through 2015 we participated in Google Summer of Code.  In 2016, we ran an internship program through [ITP](http://itp.nyu.edu) at New York University.  This year we are again applying to be a mentoring organization with [Rails Girls Summer of Code 2017](https://teams.railsgirlssummerofcode.org/) and [Google Summer of Code for 2017](https://summerofcode.withgoogle.com/).  If we are accepted into either or both programs, we will update this page will links and information on how to apply.
 
 ### Previous year GSOC reports
 To get a sense of the kinds of project we work on via GSOC, take a look at these reports.
