@@ -15,7 +15,7 @@ Some hints and notes follow below. If you find problems, [file a bug](https://gi
     box of problems that can happen when people try to run your project.
 
 -   An application for Mac OS X can only be exported from OS X. This is
-    due because of the complexity of how Oracle's JDK works on OS X, and
+    due to the complexity of how Oracle's JDK works on OS X, and
     the limitations of the appbundler that we use.
 
 -   The "application.xxxx" folders will be removed completely during export 
