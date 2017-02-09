@@ -15,7 +15,11 @@ In particular, you might take a look through all of the [issues tagged enhanceme
 
 ## Summer 2017
 
-The Processing Foundation works each summer with students who are interested in contributing to open source. From 2011 through 2015 we participated in Google Summer of Code.  In 2016, we ran an internship program through [ITP](http://itp.nyu.edu) at New York University.  This year we have beeen accepted as a mentoring organization with [Rails Girls Summer of Code 2017](https://teams.railsgirlssummerofcode.org/) and are in the process of applying to [Google Summer of Code for 2017](https://summerofcode.withgoogle.com/).  If we are accepted into Google Summer of Code, we will update this page will links and information on how to apply.
+The Processing Foundation works each summer with students who are interested in contributing to open source. From 2011 through 2015 we participated in Google Summer of Code.  In 2016, we ran an internship program through [ITP](http://itp.nyu.edu) at New York University.  This year we have beeen accepted as a mentoring organization with [Rails Girls Summer of Code 2017](https://teams.railsgirlssummerofcode.org/) and are in the process of applying to [Google Summer of Code for 2017](https://summerofcode.withgoogle.com/).
+
+### Apply!
+* [Rails Girls Summer of Code Application and Info](http://railsgirlssummerofcode.org/)
+* If we are accepted into Google Summer of Code 2017, we will update this page with links and more info on how to apply.
 
 ### Previous year GSOC reports
 To get a sense of the kinds of project we work on via GSOC, take a look at these reports.
