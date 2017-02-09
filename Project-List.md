@@ -23,7 +23,7 @@ The Processing Foundation works each summer with students who are interested in 
 
 ### Previous year GSOC reports
 To get a sense of the kinds of project we work on via GSOC, take a look at these reports.
-* [GSOC 2015](https://github.com/shiffman/GSOC-2015-Report/blob/gh-pages/report.md)
+* [Processing Foundation GSOC Page](https://processingfoundation.org/advocacy/google-summer-of-code)
 * [GSOC 2014](http://shiffman.net/2014/11/01/gsoc-2014/)
 * [GSOC 2013](http://shiffman.net/2013/09/24/gsoc/)
 
