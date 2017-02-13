@@ -74,8 +74,7 @@ Over the past few years, we have been developing [p5.js](http://p5js.org), a Jav
  * (Caveat: the GL Video library is partially written in [C using JNI](https://github.com/gohai/processing-glvideo/blob/master/src/native/impl.c).)
 
 ### Processing for Android
-* An amazing project VR project showcasing the new Cardboard/Daydream support!
-* Likewise for watch faces!
+* We are incorporating support for [live wallpapers](http://android.processing.org/tutorials/wallpapers/index.html), [watch faces](http://android.processing.org/tutorials/watchfaces/index.html), and [VR (Cardboard/Daydream)](http://android.processing.org/tutorials/cardboard_intro/index.html) in the latest versions of the Android mode. Creative applications of these new platforms would make a great summer project. 
 * Interface/back-end: In release 0194, the run/stop/cancel interface took a step backwards, as changes were made to get things working under the new 'mode' system. This needs some care. It involves staring at some difficult multi-threaded code that handles the build and run cycle, launching an emulator, making sure that an AVD is setup and installed, and so on. In addition, on Windows in particular, we aren't getting very helpful errors out of the ant build scripts. Some tinkering should improve the situation. All this is very important for Android development.
 * Video/Media library for Processing Android? This would probably wrap the [media engine](http://developer.android.com/reference/android/media/package-summary.html) and [player](http://developer.android.com/reference/android/media/MediaPlayer.html) already available in Android. A former GSoC student developed a [video library](https://github.com/omerjerk/processing-video-android) for the Android mode, supports video playback and camera capture through OpenGL textures for good performance. Perhaps it can be continued/expanded. 
 * Improving stroke rendering in P2D, right now is ridiculously slow.
