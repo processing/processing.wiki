@@ -77,13 +77,15 @@ Over the past few years, we have been developing [p5.js](http://p5js.org), a Jav
 
 ### Video
 * The video library for Processing uses an engine built on top of [GStreamer](http://gstreamer.freedesktop.org/). During the previous years there have been different efforts to update GStreamer to more contemporary (1.x) versions, but it has proven to be quite a challenge.
-* The most recent contender is the [GL Video library](https://github.com/gohai/processing-glvideo), developed by [@gohai](https://github.com/gohai) in order to get hardware-accelerated video playback to run on the resource-constrained Raspberry Pi computer. As of now, this library runs on the Raspberry Pi, Desktop Linux and macOS. An effort could be made to turn this into a proper replacement for Processing's proper video, for which it would need to run on all platforms, and work at least equally well as what we have currently. Specific tasks that are left to be done:
-** Implement Windows support ([issue](https://github.com/gohai/processing-glvideo/issues/7))
-** Implement a pixelcopy fallback so that the library can also be used with the default render
-** Work with the gstreamer community to figure out capture device enumeration on macOS and Windows ([issue](https://github.com/gohai/processing-glvideo/issues/8)
-** Finish Capture support ([issue](https://github.com/gohai/processing-glvideo/issues/21)
-** Follow up on bug reports
-** (Caveat: the GL Video library is partially written in [C using JNI](https://github.com/gohai/processing-glvideo/blob/master/src/native/impl.c).)
+
+* The most recent contender is the [GL Video library](https://github.com/gohai/processing-glvideo), developed by [@gohai](https://github.com/gohai) in order to get hardware-accelerated video playback to run on the resource-constrained Raspberry Pi computer. As of now, this library runs on the Raspberry Pi, Desktop Linux and macOS. An effort could be made to turn this into a proper replacement for Processing's main Video library, for which it would need to run on all platforms, and work at least equally well as what we have currently. Specific tasks that are left to be done:
+* Implement Windows support ([issue](https://github.com/gohai/processing-glvideo/issues/7))
+* Implement a pixelcopy fallback so that the library can also be used with the default render
+* Work with the gstreamer community to figure out capture device enumeration on macOS and Windows ([issue](https://github.com/gohai/processing-glvideo/issues/8)
+* Finish Capture support ([issue](https://github.com/gohai/processing-glvideo/issues/21)
+* Follow up on bug reports
+* (Caveat: the GL Video library is partially written in [C using JNI](https://github.com/gohai/processing-glvideo/blob/master/src/native/impl.c).)
+
 * ~~During [GSOC 2014](http://shiffman.net/2014/11/01/gsoc-2014/), [Roland Elek](https://github.com/octachoron) created a [system](https://github.com/octachoron/gir2java) to generate the Java bindings for GStreamer 1.x automatically from the [.gir](https://wiki.gnome.org/action/show/Projects/GObjectIntrospection) files. Although the major hurdle has been solved, some issues still need to be addressed (memory management, higher level API) in order to make the new bindings usable from Processing.~~
 * ~~As a entirely different direction of work, we could look into alternative low-level libraries for video playback and capture, ideally lighter than GStreamer. Some options that appear to be actively developed right now: [Webcam capture](http://webcam-capture.sarxos.pl/), [jlibav](https://code.google.com/p/jlibav/), the FFmpeg components in [JavaCV](https://code.google.com/p/javacv/) and its capture modules (libdc1394, FLYCapture, etc.)~~
 
