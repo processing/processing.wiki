@@ -81,8 +81,8 @@ Over the past few years, we have been developing [p5.js](http://p5js.org), a Jav
 * The most recent contender is the [GL Video library](https://github.com/gohai/processing-glvideo), developed by [@gohai](https://github.com/gohai) in order to get hardware-accelerated video playback to run on the resource-constrained Raspberry Pi computer. As of now, this library runs on the Raspberry Pi, Desktop Linux and macOS. An effort could be made to turn this into a proper replacement for Processing's main Video library, for which it would need to run on all platforms, and work at least equally well as what we have currently. Specific tasks that are left to be done:
  * Implement Windows support ([issue](https://github.com/gohai/processing-glvideo/issues/7))
  * Implement a pixelcopy fallback so that the library can also be used with the default render
- * Work with the gstreamer community to figure out capture device enumeration on macOS and Windows ([issue](https://github.com/gohai/processing-glvideo/issues/8)
- * Finish Capture support ([issue](https://github.com/gohai/processing-glvideo/issues/21)
+ * Work with the gstreamer community to figure out capture device enumeration on macOS and Windows ([issue](https://github.com/gohai/processing-glvideo/issues/8))
+ * Finish Capture support ([issue](https://github.com/gohai/processing-glvideo/issues/21))
  * Follow up on bug reports
  * (Caveat: the GL Video library is partially written in [C using JNI](https://github.com/gohai/processing-glvideo/blob/master/src/native/impl.c).)
 
