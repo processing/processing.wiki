@@ -94,7 +94,6 @@ Over the past few years, we have been developing [p5.js](http://p5js.org), a Jav
 
 ### Python Mode
 * [Python Mode for Processing](http://py.processing.org/) allows you to write Processing sketches using the Python programming language.  We are looking for help with [the implementation of Python Mode](https://github.com/jdf/processing.py) and [its documentation](https://github.com/kazimuth/processing-py-site).
-* Python mode is not currently compatible with the 3.0x releases due to recent changes in `PApplet`. This is one major task we are looking for help with.
 
 ### Bugs
 * Bug Exterminator: The software always has [issues](https://github.com/processing/processing/issues?direction=desc&sort=updated&state=open) to be dealt with.  In addition, there are [web site and reference issues](https://github.com/processing/processing-web/issues?state=open).  Contributions are always welcome!
