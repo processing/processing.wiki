@@ -51,12 +51,7 @@ Over the past few years, we have been developing [p5.js](http://p5js.org), a Jav
 
 ### Libraries
 * Is there something you think Processing should do, but it currently doesn't?  Processing can be extended through [libraries](http://processing.org/reference/libraries/) and we're always looking for contributions.  Instructions for building libraries are here on the [GitHub wiki](https://github.com/processing/processing/wiki).
-* The libraries that allow Processing to communicate with the MS Kinect are out of date and in need of updating. This includes [openkinect](http://shiffman.net/p5/kinect/) and [simpleopenni](https://code.google.com/p/simple-openni/).
-* Some useful 1.x libraries still have not been updated for Processing 2/3:
-  * [MSAFluid](http://www.memo.tv/ofxmsafluid/)
-  * [toxiclibs](http://toxiclibs.org/)
-  * [TUIO Client](http://www.tuio.org/?processing)
-  * [SurfaceMapper](http://www.ixagon.se/surfacemapper/)
+* The libraries that allow Processing to communicate with the MS Kinect could use work and updating. See: includes [openkinect](https://github.com/shiffman/OpenKinect-for-Processing).
 * Invent your own idea for a library!
 
 ### Tools for the Processing Development Environment (PDE)
@@ -67,12 +62,9 @@ Over the past few years, we have been developing [p5.js](http://p5js.org), a Jav
 * Central repository of shaders, probably connected somehow with the editor. Also, an advanced shader tutorial following the introductory one [here](http://processing.org/tutorials/pshader/) is also needed.
 * A library for advanced shaders (geometry, tessellation)
 * A library to do calculations on the GPU using the OpenCL API. This library could work in coordination with the OpenGL renderers to allow handling large particles systems, very complex dynamic meshes, etc. A prototype OpenCL library for an early Processing 2.0 alpha release, which implemented traer.physics solvers with OpenCL kernels, is available [here](https://code.google.com/p/clphysics/).
-* ~~Working in collaboration with the p5.js team to implement the shader API in a webGL renderer for p5, that ideally can share GLSL shaders seamlessly between Processing 3 and p5.js~~ _This is done, right?_
-* ~~Visual quality fine-tuning: although the OpenGL renderer primary aim is performance rather than quality, work has been done in Processing 3.0 to make the output of P2D and P3D as good as possible - within the constrains of OpenGL - and specially when comparing P2D with the default renderer (JAVA2D). There are still several bugs related to visual quality that could be taken care of, for example: [#115](https://github.com/processing/processing/issues/115), [#1185](https://github.com/processing/processing/issues/1185), [#1997](https://github.com/processing/processing/issues/1997), [#2014](https://github.com/processing/processing/issues/2014), [#2018](https://github.com/processing/processing/issues/2018), [#2065](https://github.com/processing/processing/issues/2065).~~
 
 ### Video
 * The video library for Processing uses an engine built on top of [GStreamer](http://gstreamer.freedesktop.org/). During the previous years there have been different efforts to update GStreamer to more contemporary (1.x) versions, but it has proven to be quite a challenge.
-
 * The most recent contender is the [GL Video library](https://github.com/gohai/processing-glvideo), developed by [@gohai](https://github.com/gohai) in order to get hardware-accelerated video playback to run on the resource-constrained Raspberry Pi computer. As of now, this library runs on the Raspberry Pi, Desktop Linux and macOS. An effort could be made to turn this into a proper replacement for Processing's main Video library, for which it would need to run on all platforms, and work at least equally well as what we have currently. Specific tasks that are left to be done:
  * Implement Windows support ([issue](https://github.com/gohai/processing-glvideo/issues/7))
  * Implement a pixelcopy fallback so that the library can also be used with the default render
@@ -81,16 +73,12 @@ Over the past few years, we have been developing [p5.js](http://p5js.org), a Jav
  * Follow up on bug reports
  * (Caveat: the GL Video library is partially written in [C using JNI](https://github.com/gohai/processing-glvideo/blob/master/src/native/impl.c).)
 
-* ~~During [GSOC 2014](http://shiffman.net/2014/11/01/gsoc-2014/), [Roland Elek](https://github.com/octachoron) created a [system](https://github.com/octachoron/gir2java) to generate the Java bindings for GStreamer 1.x automatically from the [.gir](https://wiki.gnome.org/action/show/Projects/GObjectIntrospection) files. Although the major hurdle has been solved, some issues still need to be addressed (memory management, higher level API) in order to make the new bindings usable from Processing.~~
-* ~~As a entirely different direction of work, we could look into alternative low-level libraries for video playback and capture, ideally lighter than GStreamer. Some options that appear to be actively developed right now: [Webcam capture](http://webcam-capture.sarxos.pl/), [jlibav](https://code.google.com/p/jlibav/), the FFmpeg components in [JavaCV](https://code.google.com/p/javacv/) and its capture modules (libdc1394, FLYCapture, etc.)~~
-
 ### Processing for Android
 * An amazing project VR project showcasing the new Cardboard/Daydream support!
 * Likewise for watch faces!
 * Interface/back-end: In release 0194, the run/stop/cancel interface took a step backwards, as changes were made to get things working under the new 'mode' system. This needs some care. It involves staring at some difficult multi-threaded code that handles the build and run cycle, launching an emulator, making sure that an AVD is setup and installed, and so on. In addition, on Windows in particular, we aren't getting very helpful errors out of the ant build scripts. Some tinkering should improve the situation. All this is very important for Android development.
 * Video/Media library for Processing Android? This would probably wrap the [media engine](http://developer.android.com/reference/android/media/package-summary.html) and [player](http://developer.android.com/reference/android/media/MediaPlayer.html) already available in Android. A former GSoC student developed a [video library](https://github.com/omerjerk/processing-video-android) for the Android mode, supports video playback and camera capture through OpenGL textures for good performance. Perhaps it can be continued/expanded. 
 * Improving stroke rendering in P2D, right now is ridiculously slow.
-* ~~Additional Libraries to extend support to mobile device APIs for networking, mapping, and reading sensor data. We'd like to start with simple examples for different features (as we've done in the most recent release), and as these are ironed out, make them into libraries. We are not looking for a monolithic library to support all types of sensors, but lots of small examples of how to use different features. These libraries are not intended to be comprehensive, but rather focus on simple ways of using devices.~~ _This is covered by the [ketai library](https://github.com/ketai/ketai), isn't it? I believe they will be making a new release compatible with the latest version of the mode sometime soon._
 
 ### Python Mode
 * [Python Mode for Processing](http://py.processing.org/) allows you to write Processing sketches using the Python programming language.  We are looking for help with [the implementation of Python Mode](https://github.com/jdf/processing.py) and [its documentation](https://github.com/kazimuth/processing-py-site).
