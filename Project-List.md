@@ -47,11 +47,6 @@ Over the past few years, we have been developing [p5.js](http://p5js.org), a Jav
 * Continued development of [WebGL/3D functionality]. See [more info](https://github.com/processing/p5.js/wiki/Getting-started-with-WebGL-in-p5#the-future-custom-shaders-shadow-maps-full-featured-virtual-camera-etc).
 * Adding and improving [p5.js website](https://github.com/processing/p5.js-website), reference, example generation scripts.
 
-
-## Python Mode
-* [Python Mode for Processing](http://py.processing.org/) allows you to write Processing sketches using the Python programming language.  We are looking for help with [the implementation of Python Mode](https://github.com/jdf/processing.py) and [its documentation](https://github.com/kazimuth/processing-py-site).
-* Python mode is not currently compatible with the 3.0x releases due to recent changes in `PApplet`. This is one major task we are looking for help with.
-
 ## Processing
 
 ### Libraries
@@ -96,6 +91,10 @@ Over the past few years, we have been developing [p5.js](http://p5js.org), a Jav
 * Video/Media library for Processing Android? This would probably wrap the [media engine](http://developer.android.com/reference/android/media/package-summary.html) and [player](http://developer.android.com/reference/android/media/MediaPlayer.html) already available in Android. A former GSoC student developed a [video library](https://github.com/omerjerk/processing-video-android) for the Android mode, supports video playback and camera capture through OpenGL textures for good performance. Perhaps it can be continued/expanded. 
 * Improving stroke rendering in P2D, right now is ridiculously slow.
 * ~~Additional Libraries to extend support to mobile device APIs for networking, mapping, and reading sensor data. We'd like to start with simple examples for different features (as we've done in the most recent release), and as these are ironed out, make them into libraries. We are not looking for a monolithic library to support all types of sensors, but lots of small examples of how to use different features. These libraries are not intended to be comprehensive, but rather focus on simple ways of using devices.~~ _This is covered by the [ketai library](https://github.com/ketai/ketai), isn't it? I believe they will be making a new release compatible with the latest version of the mode sometime soon._
+
+### Python Mode
+* [Python Mode for Processing](http://py.processing.org/) allows you to write Processing sketches using the Python programming language.  We are looking for help with [the implementation of Python Mode](https://github.com/jdf/processing.py) and [its documentation](https://github.com/kazimuth/processing-py-site).
+* Python mode is not currently compatible with the 3.0x releases due to recent changes in `PApplet`. This is one major task we are looking for help with.
 
 ### Bugs
 * Bug Exterminator: The software always has [issues](https://github.com/processing/processing/issues?direction=desc&sort=updated&state=open) to be dealt with.  In addition, there are [web site and reference issues](https://github.com/processing/processing-web/issues?state=open).  Contributions are always welcome!
