@@ -49,19 +49,18 @@ Over the past few years, we have been developing [p5.js](http://p5js.org), a Jav
 
 ## Processing
 
-### Libraries
-* Is there something you think Processing should do, but it currently doesn't?  Processing can be extended through [libraries](http://processing.org/reference/libraries/) and we're always looking for contributions.  Instructions for building libraries are here on the [GitHub wiki](https://github.com/processing/processing/wiki).
-* The libraries that allow Processing to communicate with the MS Kinect could use work and updating. See: includes [openkinect](https://github.com/shiffman/OpenKinect-for-Processing).
-* Invent your own idea for a library!
+Last month, the desktop version of Processing had 250,000 unique users. Daily, there are 25-30,000 people who make use of the PDE. We want to improve the experience those people have with the software, and need far more people than just the tiny team of contributors.
 
-### Tools for the Processing Development Environment (PDE)
-* We've build a system that allows the PDE to be extended to enhance the action of programming. There's an [extensive list of potential tools](https://github.com/processing/processing/wiki/Tool-Ideas) on the Processing Wiki that are waiting to be programmed. Instructions for building tools are here on the [GitHub wiki](https://github.com/processing/processing/wiki/Tool-Overview).
-    
-### OpenGL 
-* Right now, editing of GLSL shaders is not supported by the PDE. An external tool allowing to code shaders side by side with the sketch code could be very useful.
-* Central repository of shaders, probably connected somehow with the editor. Also, an advanced shader tutorial following the introductory one [here](http://processing.org/tutorials/pshader/) is also needed.
-* A library for advanced shaders (geometry, tessellation)
-* A library to do calculations on the GPU using the OpenCL API. This library could work in coordination with the OpenGL renderers to allow handling large particles systems, very complex dynamic meshes, etc. A prototype OpenCL library for an early Processing 2.0 alpha release, which implemented traer.physics solvers with OpenCL kernels, is available [here](https://code.google.com/p/clphysics/).
+### Help us with the PDE
+* The initial experience of using Processing could be improved. We have 100s of examples, and a better way to get people started with the PDE would be to introduce more of them, along with the tutorials, as part of the initial experience with the PDE. This work might also include improving or expanding upon the tutorials as well.
+* The Processing Development Environment (PDE) is currently built in Java, using custom components that make use of Java's “Swing” library, which is even more outdated now than when it was first released. An interesting project would be a prototype replacement for the PDE itself with a JavaScript-based solution that would 1) allow more people to contribute to its further development, 2) provide better support for building the UI, 3) have more visually consistent cross-platform results, and 4) potentially open up other ways to distribute the PDE. Behind the scenes the code would remain Java-based, but rebuilding the UI into something more flexible would be a worthwhile exercise. 
+
+### Python & Python Mode
+* [Python Mode for Processing](http://py.processing.org/) allows you to write Processing sketches using the Python programming language.  We are looking for help with [the implementation of Python Mode](https://github.com/jdf/processing.py) and [its documentation](https://github.com/kazimuth/processing-py-site).
+* We'd love for someone to take on a native (C Python) version of Processing. While it wouldn't have the advantage of library support that we get from the current Jython-based implementation, it'd open up other ways to extend Processing with Python's syntax, features (numpy, scipy), and considerable base of support.
+
+### Sound
+* We could really use more cross-platform help with the [Sound](https://github.com/processing/processing-sound) Library. 
 
 ### Video
 * The video library for Processing uses an engine built on top of [GStreamer](http://gstreamer.freedesktop.org/). During the previous years there have been different efforts to update GStreamer to more contemporary (1.x) versions, but it has proven to be quite a challenge.
@@ -78,17 +77,20 @@ Over the past few years, we have been developing [p5.js](http://p5js.org), a Jav
 * We are incorporating support for [live wallpapers](http://android.processing.org/tutorials/wallpapers/index.html), [watch faces](http://android.processing.org/tutorials/watchfaces/index.html), and [VR (Cardboard/Daydream)](http://android.processing.org/tutorials/cardboard_intro/index.html) in the latest versions of the Android mode. Creative applications of these new platforms would make a great summer project. 
 * Improving stroke rendering in P2D, right now is ridiculously slow. The reason for this is the stroke geometry is computed using a [highly unoptimized code](https://github.com/processing/processing-android/blob/master/core/src/processing/opengl/PGraphicsOpenGL.java#L11684) in the GL renderer that first produces a line path that is then tessellated using GLU's tessellator. This needs to be done more efficiently, and any improvements will also benefit P2D in the Java mode as the code is shared between the two modes.
 * Video/Media library for Processing Android? This would probably wrap the [media engine](http://developer.android.com/reference/android/media/package-summary.html) and [player](http://developer.android.com/reference/android/media/MediaPlayer.html) already available in Android. A former GSoC student developed a [video library](https://github.com/omerjerk/processing-video-android) for the Android mode, supports video playback and camera capture through OpenGL textures for good performance. Perhaps it can be continued/expanded. 
-* Interface/back-end: In release 0194, the run/stop/cancel interface took a step backwards, as changes were made to get things working under the new 'mode' system. This needs some care. It involves staring at some difficult multi-threaded code that handles the build and run cycle, launching an emulator, making sure that an AVD is setup and installed, and so on. In addition, on Windows in particular, we aren't getting very helpful errors out of the ant build scripts. Some tinkering should improve the situation. All this is very important for Android development.
 
-### Python Mode
-* [Python Mode for Processing](http://py.processing.org/) allows you to write Processing sketches using the Python programming language.  We are looking for help with [the implementation of Python Mode](https://github.com/jdf/processing.py) and [its documentation](https://github.com/kazimuth/processing-py-site).
+### OpenGL 
+* Right now, editing of GLSL shaders is not supported by the PDE. An external tool allowing to code shaders side by side with the sketch code could be very useful.
+* Central repository of shaders, probably connected somehow with the editor. Also, an advanced shader tutorial following the introductory one [here](http://processing.org/tutorials/pshader/) is also needed.
+* A library for advanced shaders (geometry, tessellation)
+* A library to do calculations on the GPU using the OpenCL API. This library could work in coordination with the OpenGL renderers to allow handling large particles systems, very complex dynamic meshes, etc. A prototype OpenCL library for an early Processing 2.0 alpha release, which implemented traer.physics solvers with OpenCL kernels, is available [here](https://code.google.com/p/clphysics/).
 
-### Bugs
-* Bug Exterminator: The software always has [issues](https://github.com/processing/processing/issues?direction=desc&sort=updated&state=open) to be dealt with.  In addition, there are [web site and reference issues](https://github.com/processing/processing-web/issues?state=open).  Contributions are always welcome!
-* Bug Evaluator: Our [forum](http://forum.processing.org/two/) tends to fill up with reports of actual bugs, while the [issues](https://github.com/processing/processing/issues) list fills with nitpicks that aren't really bugs. Someone to deal with these things and assess the real situation would be huge.
+### Libraries
+* Is there something you think Processing should do, but it currently doesn't?  Processing can be extended through [Libraries](http://processing.org/reference/libraries/) and we're always looking for contributions.  Instructions for building libraries are here on the [GitHub wiki](https://github.com/processing/processing/wiki).
+* The libraries that allow Processing to communicate with the MS Kinect could use work and updating. See: includes [openkinect](https://github.com/shiffman/OpenKinect-for-Processing).
+* Think up your own idea for a library!
 
+### Tools for the Processing Development Environment (PDE)
+* There's an [extensive list of potential tools](https://github.com/processing/processing/wiki/Tool-Ideas) on the Processing Wiki that are waiting to be programmed. Instructions for building tools are here on the [GitHub wiki](https://github.com/processing/processing/wiki/Tool-Overview).
+    
 ### Smaller, Isolated Projects and Fixes
-
-There are a number of smaller projects that could be handled by someone who doesn't necessarily want to dive all the way in to the code. These are isolated things that I've just never had the time to get around to. We track many of these with the [help label](https://github.com/processing/processing/issues?q=is%3Aopen+is%3Aissue+label%3Ahelp).  Here are a couple to point out here:
-* Undo is not behaving properly ([issue 707](https://github.com/processing/processing/issues/707)). Also related is how sketches are being set modified: sometimes too aggressively, because some key events are coming through as text being typed when they're just modifiers like the alt key. Oh the embarrassment.
-* We've encountered some difficulty supporting all the OS features for Apple retina displays.  We could use some help in tracking problems related retina displays and providing fixes. For example, see ~~[issue 2116](https://github.com/processing/processing/issues/2116) and~~ [issue 2117](https://github.com/processing/processing/issues/2117).
+There are a number of smaller projects that could be handled by someone who doesn't necessarily want to dive all the way in to the code. Often these are isolated things that we've just never had the time to get around to. We track many of these with the [help label](https://github.com/processing/processing/issues?q=is%3Aopen+is%3Aissue+label%3Ahelp). Please help!
