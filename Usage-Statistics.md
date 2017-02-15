@@ -24,9 +24,9 @@ These are all in TSV format (tab separated values) for you numberly-minded folks
 Enjoy!
 
 
-## Ways to use this code from Processing ##
+## Example
 
-The simplest is to grab a URL via `loadStrings()` or `loadTable()`. Here's a short example:
+The simplest is to grab a URL via `loadStrings()` or `loadTable()`. Here's an example of putting that to use to chart things out:
 
 ```processing
 Table stats;
