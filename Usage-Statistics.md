@@ -2,11 +2,13 @@ In an attempt to ~~grossly violate people's privacy~~ get a sense of how people 
 
 Those stats are now available so that other developers can see what's being used via a simple set of endpoints. You could call it a REST API in the Cloud, which would be correct, but overdoing it. 
 
-Use this URL to get the number of unique users who have used the PDE in the last seven days:
+Use this URL to get the number of unique users who have opened the Contribution Manager in the last 30 days:
 ```
-http://download.processing.org/stats/users
+http://download.processing.org/stats/manager
 ```
 As an inclusive community, we don't make a value judgement on who is unique and who is boring, 'unique' in this context means that we're not counting the same person twice in one month. 
+
+Note that this is different from the number of actual Processing users during that period: a rough estimate is that only a tenth of the users will open the Contribution Manager and be counted this way. (We may add more stats for user numbers in the future.)
 
 These next four links each provide a list of contributions (Library, Mode, Tool, or Examples) ranked by most-used, including the number of users for that type, and a URL to the item itself. 
 ```
