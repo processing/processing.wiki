@@ -1,0 +1,18 @@
+In an attempt to ~grossly violate people's privacy~ get a sense of how people are using Processing, we record what Libraries, Modes, Tools, and Examples that are installed when the PDE checks for updates for those items. (This can, of course, be turned off in Preferences, or by simply never using the Contribution Manager.) This is really helpful information for us to help understand the community, and to help us prioritize where we should put our very limited resources and time toward helping folks out.
+
+Those stats are now available so that other developers can see what's being used via a simple set of endpoints. You could call it a REST API in the Cloud, which would be correct, but overdoing it. 
+
+Use this URL to get the number of unique users who have used the PDE in the last seven days:
+```
+http://download.processing.org/stats/users
+```
+As an inclusive community, we don't make a value judgement on who is unique and who is boring, 'unique' in this context means that we're not counting the same person twice in one week. 
+
+These next four links each provide a list of contributions (Library, Mode, Tool, or Examples) ranked by most-used, including the number of users for that type, and a URL to the item itself. 
+```
+http://download.processing.org/stats/libraries
+http://download.processing.org/stats/modes
+http://download.processing.org/stats/tools
+http://download.processing.org/stats/examples
+```
+These are all in TSV format (tab separated values) for you numberly-minded folks to visualize to your hearts' content. 
