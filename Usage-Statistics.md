@@ -26,7 +26,7 @@ Enjoy!
 
 ## Example
 
-The simplest is to grab a URL via `loadStrings()` or `loadTable()`. Here's an example of putting that to use to chart things out:
+The simplest is to grab a URL via `loadStrings()` or `loadTable()`. Here's a 15-minute sketch you can use as a starting point for something more interesting:
 
 ```processing
 Table stats;
