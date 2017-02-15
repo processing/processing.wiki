@@ -6,7 +6,7 @@ Use this URL to get the number of unique users who have used the PDE in the last
 ```
 http://download.processing.org/stats/users
 ```
-As an inclusive community, we don't make a value judgement on who is unique and who is boring, 'unique' in this context means that we're not counting the same person twice in one week. 
+As an inclusive community, we don't make a value judgement on who is unique and who is boring, 'unique' in this context means that we're not counting the same person twice in one month. 
 
 These next four links each provide a list of contributions (Library, Mode, Tool, or Examples) ranked by most-used, including the number of users for that type, and a URL to the item itself. 
 ```
@@ -15,8 +15,8 @@ http://download.processing.org/stats/modes
 http://download.processing.org/stats/tools
 http://download.processing.org/stats/examples
 ```
-So for instance, visiting [http://download.processing.org/stats/libraries](http://download.processing.org/stats/libraries) will provide a list of Libraries (up to 100), ranked in order of how often they've been used in the past week, along with the number of users for each. Divide this number by the 'users' link above to get the percentage of the Processing community that's using your contribution. 
+So for instance, visiting [http://download.processing.org/stats/libraries](http://download.processing.org/stats/libraries) will provide a list of Libraries (up to 100), ranked in order of how often they've been used in the past month, along with the number of users for each. Divide this number by the 'users' link above to get the percentage of the Processing community that's using your contribution. 
 
-These are all in TSV format (tab separated values) for you numberly-minded folks to visualize to your hearts' content. 
+These are all in TSV format (tab separated values) for you numberly-minded folks to visualize to your hearts' content. The stats will be updated every 24 hours, and again, are relevant for the last 30 days (not calendar month). 
 
 Enjoy!
