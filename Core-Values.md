@@ -2,7 +2,6 @@
 + Made for teaching and learning
 + Media for learning (tutorials, videos, books)
 + FLOSS (Free, Libre, Open-Source Software)
-
 + Bridge to other languages
 + Simple publishing for sharing
 + Community infrastructure
