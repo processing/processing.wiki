@@ -1,6 +1,6 @@
-Let's say you want to run a Processing sketch on a server. Like maybe you want to generate [several million PDF and JPEG images](http://fathom.info/yearinnikefuel) using a handful of [Amazon EC2](http://aws.amazon.com/ec2) instances.
+Let's say you want to run a Processing sketch on a server. Like maybe you want to generate [several million PDF and JPEG images](http://fathom.info/yearinnikefuel) using a handful of [Amazon EC2](http://aws.amazon.com/ec2) instances. This is called “headless” mode, and to do so, it's necessary to install what's known as a virtual frame buffer. 
 
-This is called “headless” mode, and to do so, it's necessary to install what's known as a virtual frame buffer. 
+(Note, this is unlikely to work on a Raspberry Pi, though [these instructions](https://nocduro.ca/2016/01/06/running-an-exported-processing-3-sketch-on-a-headless-raspberry-pi/) may help.)
 
 On Ubuntu 14.04, these are the things you need to install first:
 ```
