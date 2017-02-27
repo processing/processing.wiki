@@ -13,6 +13,12 @@ sudo Xvfb :1 -screen 0 1024x768x24
 export DISPLAY=":1"
 ```
 
+If the `Xvfb` command hangs and doesn't return a prompt, try adding `</dev/null &` to the end of the command to ignore any output:
+
+```
+sudo Xvfb :1 -screen 0 1024x768x24 </dev/null &
+```
+
 Finally, run a sketch that's been exported as a Linux application from the PDE.
 
 The above assumes that Java is already installed.  If Java is not installed, you'll need to do something like:
