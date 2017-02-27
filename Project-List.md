@@ -19,7 +19,7 @@ The Processing Foundation works each summer with students who are interested in 
 
 ### Apply!
 * [Rails Girls Summer of Code Application and Info](http://railsgirlssummerofcode.org/)
-* If we are accepted into Google Summer of Code 2017, we will update this page with links and more info on how to apply.
+* [Google Summer of Code Application and Info](https://summerofcode.withgoogle.com/)
 
 ### Previous year GSOC reports
 To get a sense of the kinds of project we work on via GSOC, take a look at these reports.
