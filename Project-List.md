@@ -42,8 +42,7 @@ Over the past few years, we have been developing [p5.js](http://p5js.org), a Jav
 * We are currently in the process of building a [p5.js web editor](https://github.com/processing/p5.js-web-editor). See the [issues list](https://github.com/processing/p5.js-editor/issues) for ideas.
 
 ### Improving and Developing Functionality
-* Fixing [bugs](https://github.com/processing/p5.js/issues)!
-* Working on features for Processing and p5.js to support accessibility, making it easier to use for seeing or hearing impaired programmers.
+* Fixing [bugs](https://github.com/processing/p5.js/issues) is an area where we need a lot of help and proposals in this category will be given great consideration. We suggest picking a number of issue reports that pertain to a particular area of the codebase and packaging them as one project.
 * Continued development of [WebGL/3D functionality]. See [more info](https://github.com/processing/p5.js/wiki/Getting-started-with-WebGL-in-p5#the-future-custom-shaders-shadow-maps-full-featured-virtual-camera-etc).
 * Adding and improving [p5.js website](https://github.com/processing/p5.js-website), reference, example generation scripts.
 
