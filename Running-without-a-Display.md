@@ -2,6 +2,8 @@ Let's say you want to run a Processing sketch on a server. Like maybe you want t
 
 (Note, this is unlikely to work on a Raspberry Pi, though [these instructions](https://nocduro.ca/2016/01/06/running-an-exported-processing-3-sketch-on-a-headless-raspberry-pi/) may help.)
 
+### Installation  
+
 On Ubuntu 14.04, these are the things you need to install first:
 ```
 sudo apt-get install xvfb libxrender1 libxtst6 libxi6 
