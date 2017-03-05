@@ -36,7 +36,7 @@ Certain sketches might run out of video memory and throw an exception mentioning
 
 If your windowed sketches are displayed slightly offset to the window decoration on HDMI displays, try setting `disable_overscan=1` in the file `/boot/config.txt` and restarting. This is a [known issue](https://jogamp.org/bugzilla/show_bug.cgi?id=1315) at the moment.
 
-Starting with the February 2016 version, Raspbian also includes an experimental, open source [OpenGL driver](https://dri.freedesktop.org/wiki/VC4/) for the Pi 2. This driver is still in development, but might be worth trying out when experiencing issues with the default one. To enable or disable the driver, run `sudo raspi-config` and select the *GL Driver* option under *Advanced Options*. Note that the new driver currently lacks many features of the existing one, such as the ability to drive screens attached to the DSI interface, support for camera modules or hardware-enabled video decoding.
+Since a couple of releases Raspbian also includes an experimental, open source [OpenGL driver](https://dri.freedesktop.org/wiki/VC4/) for the Pi 2 & 3. This driver is still in development, but might be worth trying out when experiencing issues with the default one. To enable or disable the driver, run `sudo raspi-config` and select the *GL Driver* option under *Advanced Options*. Note that the new driver currently lacks some features of the existing one, such as the ability to drive screens attached to the DSI interface, support for camera modules or hardware-enabled video decoding.
 
 ### Hardware I/O
 
