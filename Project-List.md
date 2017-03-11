@@ -40,7 +40,7 @@ Over the past few years, we have been developing [p5.js](http://p5js.org), a Jav
 
 ### New Features
 * Creating an [addon library](https://github.com/processing/p5.js/wiki/Libraries) for other functionality that could be integrated with p5.js. (Ex: OSC, local storage, database)
-* We are currently in the process of building a [p5.js web editor](https://github.com/processing/p5.js-web-editor). See the [issues list](https://github.com/processing/p5.js-editor/issues) for ideas.
+* We are currently in the process of building a [p5.js web editor](https://github.com/processing/p5.js-web-editor). See the [issues list](https://github.com/processing/p5.js-web-editor/issues) for ideas.
 
 ### Improving and Developing Functionality
 * Fixing [bugs](https://github.com/processing/p5.js/issues) is an area where we need a lot of help and proposals in this category will be given great consideration. We suggest picking a number of issue reports that pertain to a particular area of the codebase and packaging them as one project.
