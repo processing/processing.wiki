@@ -102,7 +102,7 @@ On all Raspberry Pi devices that have Bluetooth, such as the **Pi 3** and the **
 
 After a restart, the serial port will be available to Processing's [Serial](https://processing.org/reference/libraries/serial/index.html) library under the name `/dev/ttyS0`.
 
-On the Pi 3 the high-speed `/dev/ttyAMA0` device is used internally for the Bluetooth functionality. You might be successful in opening this port, but it is not connected to the TXD and RXD pins on the header.
+On those boards, the high-speed `/dev/ttyAMA0` device is used internally for the Bluetooth functionality. You might be successful in opening this port, but it won't be connected to the TXD and RXD pins on the header.
 
 ### Touchscreen
 
