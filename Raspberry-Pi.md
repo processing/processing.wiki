@@ -102,6 +102,8 @@ On the **Raspberry Pi 3**: Open the *Raspberry Pi Configuration* (under *Menu*, 
 
 After a restart, the serial port will be available to Processing's [Serial](https://processing.org/reference/libraries/serial/index.html) library under the name `/dev/ttyS0`.
 
+On the Pi 3 the high-speed `/dev/ttyAMA0` device is used internally for the Bluetooth functionality. You might be successful in opening this port, but it is not connected to the TXD and RXD pins on the header.
+
 ### Touchscreen
 
 The [simpletouch library](https://github.com/gohai/processing-simpletouch/releases/download/latest/processing-simpletouch.zip) makes it possible to use any multi-touch-enabled display or trackpad with Processing, as long as the device is supported by the Linux kernel. This library is available through the Contribution Manager under the name "Simple Touch".
