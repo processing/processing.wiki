@@ -96,7 +96,7 @@ The Pi has one exposed serial port, on pins 8 (TXD) and 10 (RXD). (see [pinout](
 
 On **all Raspberry Pis that don't have Bluetooth**: Open the *Raspberry Pi Configuration* (under *Menu*, *Preferences*), navigate to the *Interfaces* tab, make sure the serial shell hiding under the *Serial* option is disabled, and restart your Pi if necessary. The serial port will be available to Processing's [Serial](https://processing.org/reference/libraries/serial/index.html) library under the name `/dev/ttyAMA0`.
 
-On all Raspberry Pi devices that have Bluetooth, such as the **Pi 3** and the **Pi Zero W**: Open the *Raspberry Pi Configuration* (under *Menu*, *Preferences*), navigate to the *Interfaces* tab, make sure the serial shell hiding under the *Serial* option is disabled. Also enable the device node by running the following in a terminal:
+On **all Raspberry Pi devices that have Bluetooth**, such as the **Pi 3** and the **Pi Zero W**: Open the *Raspberry Pi Configuration* (under *Menu*, *Preferences*), navigate to the *Interfaces* tab, make sure the serial shell hiding under the *Serial* option is disabled. Also enable the device node by running the following in a terminal:
 
     sudo raspi-config nonint set_config_var enable_uart 1 /boot/config.txt
 
