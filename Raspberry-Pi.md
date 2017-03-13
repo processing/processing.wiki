@@ -92,11 +92,15 @@ See the [Readme](https://github.com/gohai/processing-uploadtopi/blob/master/READ
 
 ### Serial
 
-The Pi has one exposed serial port, on pins 8 (TXD) and 10 (RXD). (see [pinout](https://pi.gadgetoid.com/pinout)) Like all other pins, these operate on 3.3V TTL levels, instead of the RS-232 voltage levels normally expected from a computer's "serial port". This port might be set up by the operating system as a "shell", through which the Pi can be controlled remotely. In this mode, Processing is unable to make use of the port.
+The Pi has one exposed serial port, on pins 8 (TXD) and 10 (RXD). (see [pinout](https://pi.gadgetoid.com/pinout)) Like all other pins, these operate on 3.3V TTL levels, instead of the RS-232 voltage levels normally expected from a computer's "serial port".
 
-To use it with Processing's [Serial](https://processing.org/reference/libraries/serial/index.html) library, open the **Raspberry Pi Configuration** (under *Menu*, *Preferences*), navigate to the *Interfaces* tab, disable Serial and then restart your Pi. The serial port will be called `/dev/ttyACM0`.
+On *all Raspberry Pis but the Pi 3*: Open the **Raspberry Pi Configuration** (under *Menu*, *Preferences*), navigate to the *Interfaces* tab, make sure the serial shell hiding under the *Serial* option is disabled, and restart your Pi if necessary. The serial port will be available to Processing's [Serial](https://processing.org/reference/libraries/serial/index.html) library under the name `/dev/ttyACM0`.
 
-Using USB-connected Arduino boards, etc., is possible without any configuration. They will show up as `/dev/ttyUSB0`, etc.
+On the *Raspberry Pi 3*: Open the **Raspberry Pi Configuration** (under *Menu*, *Preferences*), navigate to the *Interfaces* tab, make sure the serial shell hiding under the *Serial* option is disabled. Also enable the device node by running the following in a terminal:
+
+    sudo raspi-config nonint set_config_var enable_uart 1 /boot/config.txt
+
+After a restart, the serial port will be available to Processing's [Serial](https://processing.org/reference/libraries/serial/index.html) library under the name `/dev/ttyS0`.
 
 ### Touchscreen
 
