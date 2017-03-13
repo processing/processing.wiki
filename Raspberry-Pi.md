@@ -94,9 +94,9 @@ See the [Readme](https://github.com/gohai/processing-uploadtopi/blob/master/READ
 
 The Pi has one exposed serial port, on pins 8 (TXD) and 10 (RXD). (see [pinout](https://pi.gadgetoid.com/pinout)) Like all other pins, these operate on 3.3V TTL levels, instead of the RS-232 voltage levels normally expected from a computer's "serial port".
 
-On *all Raspberry Pis but the Pi 3*: Open the **Raspberry Pi Configuration** (under *Menu*, *Preferences*), navigate to the *Interfaces* tab, make sure the serial shell hiding under the *Serial* option is disabled, and restart your Pi if necessary. The serial port will be available to Processing's [Serial](https://processing.org/reference/libraries/serial/index.html) library under the name `/dev/ttyACM0`.
+On **all Raspberry Pis but the Pi 3**: Open the *Raspberry Pi Configuration* (under *Menu*, *Preferences*), navigate to the *Interfaces* tab, make sure the serial shell hiding under the *Serial* option is disabled, and restart your Pi if necessary. The serial port will be available to Processing's [Serial](https://processing.org/reference/libraries/serial/index.html) library under the name `/dev/ttyACM0`.
 
-On the *Raspberry Pi 3*: Open the **Raspberry Pi Configuration** (under *Menu*, *Preferences*), navigate to the *Interfaces* tab, make sure the serial shell hiding under the *Serial* option is disabled. Also enable the device node by running the following in a terminal:
+On the **Raspberry Pi 3**: Open the *Raspberry Pi Configuration* (under *Menu*, *Preferences*), navigate to the *Interfaces* tab, make sure the serial shell hiding under the *Serial* option is disabled. Also enable the device node by running the following in a terminal:
 
     sudo raspi-config nonint set_config_var enable_uart 1 /boot/config.txt
 
