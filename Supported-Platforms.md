@@ -174,7 +174,7 @@ The [puredatap5 library](https://github.com/libpd/puredatap5/raw/3abdfad80736525
 
 #### Library: Processing Sound
 
-Processing's [Sound library](https://github.com/processing/processing-sound) has some experimental support for armv6hf. ([PR](https://github.com/processing/processing-sound/pull/103)) This is not available in a released version, but can be downloaded [here](https://sukzessiv.net/~gohai/p5-arm/processing-sound-arm-b3e2e7b.zip) for the time being.
+A test version of Processing's [Sound library](https://github.com/processing/processing-sound), with support for armv6hf, can be found [here](https://sukzessiv.net/~gohai/p5-arm/processing-sound-arm-b3e2e7b.zip). ([PR](https://github.com/processing/processing-sound/pull/103))
 
 Please file issues [here](https://github.com/processing/processing-sound/issues/new?labels=arm&assignee=gohai).
 
