@@ -172,6 +172,12 @@ A test version of [Open Kinect for Processing](http://shiffman.net/p5/kinect/), 
 
 The [puredatap5 library](https://github.com/libpd/puredatap5/raw/3abdfad807365259e7378b3c2f9ddce392f93738/pdp5.zip) allows you to write sketches in Processing that control and interact with musical patches prepared in Pure Data. See the accompanying HelloPd example for how it works. This library requires `PortAudio` to be installed, which seems to be the case for current releases of the Raspbian distribution. This library is not yet available through the Contribution Manager, but support for ARM was merged into its main [repository](https://github.com/libpd/puredatap5). 
 
+#### Library: Processing Sound
+
+Processing's [Sound library](https://github.com/processing/processing-sound) has some experimental support for armv6hf. ([PR](https://github.com/processing/processing-sound/pull/103)) This is not available in a released version, but can be downloaded [here](https://sukzessiv.net/~gohai/p5-arm/processing-sound-arm-b3e2e7b.zip) for the time being.
+
+Please file issues [here](https://github.com/processing/processing-sound/issues/new?labels=arm&assignee=gohai).
+
 #### Library: Simple Touch
 
 The [simpletouch library](https://github.com/gohai/processing-simpletouch/releases/download/latest/processing-simpletouch.zip) makes it possible to use any multi-touch-enabled display or trackpad with Processing, as long as the device is supported by the Linux kernel. This library is available through the Contribution Manager under the name "Simple Touch".
