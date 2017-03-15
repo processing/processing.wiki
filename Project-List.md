@@ -37,6 +37,7 @@ Over the past few years, we have been developing [p5.js](http://p5js.org), a Jav
 * Studying and improving p5.js community management, with a focus on project and community growth and sustainability.
 * Studying and improving p5.js development workflow processes (sometimes referred to as [DevOps](https://en.wikipedia.org/wiki/DevOps)). Of particular need is an automated release process (see the current release steps [here](https://github.com/processing/p5.js/wiki/Release-steps)).
 * Improving documentation for contributors, to make it more accessible for beginners.
+* Adding [github issue and pull request templates](https://github.com/blog/2111-issue-and-pull-request-templates).
 
 ### Improving and Developing Functionality
 * Fixing [bugs](https://github.com/processing/p5.js/issues) is an area where we need a lot of help and proposals in this category will be given great consideration. We suggest picking a number of issue reports that pertain to a particular area of the codebase and packaging them as one project.
