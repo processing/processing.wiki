@@ -44,7 +44,7 @@ Over the past few years, we have been developing [p5.js](http://p5js.org), a Jav
 
 ### Improving and Developing Functionality
 * Fixing [bugs](https://github.com/processing/p5.js/issues) is an area where we need a lot of help and proposals in this category will be given great consideration. We suggest picking a number of issue reports that pertain to a particular area of the codebase and packaging them as one project.
-* Continued development of [WebGL/3D functionality]. See [more info](https://github.com/processing/p5.js/wiki/Getting-started-with-WebGL-in-p5#the-future-custom-shaders-shadow-maps-full-featured-virtual-camera-etc).
+* Continued development of [WebGL/3D functionality]. See [more info](https://github.com/processing/p5.js/wiki/Getting-started-with-WebGL-in-p5#the-future-custom-shaders-shadow-maps-full-featured-virtual-camera-etc). Here is a list of current [open webgl bugs](https://github.com/processing/p5.js/issues?utf8=%E2%9C%93&q=is%3Aissue%20is%3Aopen%20webgl).
 * Continued development of the [p5.Sound](https://github.com/processing/p5.js-sound/) library.
 * Adding and improving [p5.js website](https://github.com/processing/p5.js-website), reference, example generation scripts.
 
