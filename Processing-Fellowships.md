@@ -1,6 +1,6 @@
 ## Fellowships 2017
 
-The Processing Foundation is currently accepting applications for the 2017 Fellowship Program. See the [open call](https://processingfoundation.org/fellowships) for more information.
+~~The Processing Foundation is currently accepting applications for the 2017 Fellowship Program. See the [open call](https://processingfoundation.org/fellowships) for more information.~~
 
 Processing Foundation Fellowships support artists, coders, and collectives whose proposals conceive a new direction for what Processing as a software and a community can do. Projects can range from software development of the existing Processing projects (Processing, p5.js, Processing.py), to creative and exploratory research for new iterations, to community outreach initiatives that address barriers to access and diversity. 
 
