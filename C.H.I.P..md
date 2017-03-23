@@ -107,3 +107,5 @@ This can later be undone by with:
 ### Other libraries (OpenCV, OpenKinect, Touchscreen, Video, etc)
 
 See [General notes about running Processing on ARM](Supported-Platforms#arm-linux).
+
+https://github.com/Lana-chan/chip-processing - Processing 3+ sketches optimized for the PocketCHIP
