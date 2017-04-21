@@ -15,20 +15,18 @@ Let's try the easy route first:
 
 * Clone the [source repository](http://github.com/processing/processing) from Github. 
     * On the command line, enter:
-```
-git clone https://github.com/processing/processing.git
-``` 
- * You can probably use [Git for Windows](http://windows.github.com/) or [Git for Mac](http://mac.github.com/) instead of the command line, however these aren't tested/supported and we only use the command line for development.
+    git clone https://github.com/processing/processing.git
+
+    * You can probably use [Git for Windows](http://windows.github.com/) or [Git for Mac](http://mac.github.com/) instead of the command line, however these aren't tested/supported and we only use the command line for development.
 
 * When building for the first time on Windows and Linux, you'll need to have an internet connection, because additional files need to be downloaded. 
 
 * In Processing 3, examples are not included in the build by default. You'll have to clone [processing-docs](https://github.com/processing/processing-docs) alongside the processing folder if you want to use the examples.
 
 * Open a terminal/console/command prompt, change to the directory where you cloned Processing, and type:
-```
-cd build
-ant run
-```
+    cd build
+    ant run
+
 With any luck, there will be all sorts of console spew for a few moments, followed by a Processing window showing up. Hooray! 
 
 To get the latest updates, just run `git pull` from the command line (or GUI client) and do `ant run` from inside the `build` folder as shown above.
