@@ -20,7 +20,7 @@ Windows is generally the the best platform for running Java
 applications. It's not because we like Windows (we don't) but that's
 just how it is.
 
-We are not supporting or testing with Windows Vista. We went straight from Windows XP to Windows 7.
+Windows 7 and later is supported. No XP, no Vista.
 
 We do a bit of testing on Windows 10, because Microsoft seems to have fiddled with things in ways that sometimes break Processing.
 
