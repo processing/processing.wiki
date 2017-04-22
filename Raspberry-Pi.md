@@ -122,9 +122,9 @@ Use the new [GL Video](https://github.com/gohai/processing-glvideo) library to m
 
 If you're receiving the error `IllegalArgumentException: No such Gstreamer factory: v4l2src` with the (regular) Video library, try installing the necessary packages by executing `sudo aptitude install gstreamer0.10-plugins-good` in a terminal.
 
-*Alternatively*, the GL Video library also contains some (very limited) functionality for using capture hardware. See [this example](https://github.com/gohai/processing-glvideo/tree/master/examples/SimpleCapture) for details.
+*Alternatively*, the [GL Video](https://github.com/gohai/processing-glvideo) library also contains some (very limited) functionality for using capture hardware. See [this example](https://github.com/gohai/processing-glvideo/tree/master/examples/SimpleCapture) for details.
 
-If you want to use the Raspberry Pi camera with the GL Video library, add the following line to your `/etc/modules` file and reboot:
+If you want to use the Raspberry Pi camera with the [GL Video](https://github.com/gohai/processing-glvideo) library, add the following line to your `/etc/modules` file and reboot:
 
     bcm2835_v4l2
 
