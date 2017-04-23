@@ -6,7 +6,7 @@ All models primarily run a modified version of the Debian Linux distribution nam
 
 On the Pi 2 and 3 it is also possible to run other, unmodified Linux distributions, such as Debian or Fedora, since those settled on the ARMv7 architecture as their "baseline" for modern ARM support. Yet on those distributions you might not have the necessary kernel modules and graphics library to make full use of the Pi's peripherals. This page thus specifically talks about running Processing on Raspbian. (see also: [General notes about running Processing on ARM](Supported-Platforms#arm-linux))
 
-The Pi 3 is currently used in an ARMv7 compatible mode by the Raspbian distribution, therefore it is equally compatible with Processing and libraries as its other two siblings. (64-bit ARMv8 support is planned for a later stage.)
+The Pi 3 is currently used in an ARMv7 compatible mode by the Raspbian distribution, and we very much recommend this configuration. However, if you want to try running your Pi 3 with a _64-bit_ ("arm64" or "aarch64") Linux operating system, you should be able to use Processing there as well. (Support for this was added in Processing 3.3.1. _[Found an issue?](https://github.com/processing/processing/issues/new?labels=arm64&assignee=gohai)_)
 
 ### Download
 
