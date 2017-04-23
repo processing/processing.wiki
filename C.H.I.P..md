@@ -1,9 +1,6 @@
 ### Introduction
 
-The C.H.I.P. by Next Thing Co contains an ARMv7 CPU, 512 MB RAM, 4 GB of internal storage, WiFi, Bluetooth, and an ARM Mali 400 graphics core.
-
-The **Alpha** C.H.I.P. by Next Thing Co contains an ARMv7 CPU, 512 MB RAM, **8** GB of internal storage, WiFi, Bluetooth, and an ARM Mali 400 graphics core.
-
+The C.H.I.P. by Next Thing Co contains an ARMv7 CPU, 512 MB RAM, 4 GB of internal storage, WiFi, Bluetooth, and an ARM Mali 400 graphics core. The _Alpha C.H.I.P._ by Next Thing Co contains the same specifications but 8 GB of internal storage.
 
 The basic board doesn't have an HDMI port, but instead analog (composite) video through a 2.5mm TRRS (Tip-ring-ring-sleeve) connector, which breaks out into a familiar RCA connector, the latter with connections for composite video (yellow) as well as audio (red and black).
 
@@ -11,7 +8,7 @@ Since the CHIP only has a single USB port, it might be useful to have a USB hub 
 
 The ARMv7 architecture is supported by various Linux distributions, such as Debian or Fedora, so one can run different flavors of Linux or potentially other operating systems on the CHIP. Next Thing Co also makes a flavor of Debian available under the name *CHIP Operating System*, which is what this page and their very handy [documentation](http://docs.getchip.com/) assumes.
 
-The CHIP Operating System leaves currently approximately 3.1 GB  (6GB with Alpha) of internal storage to the user, to be used by Processing, sketches, data etc.
+The CHIP Operating System leaves currently approximately 3.1 GB of internal storage to the user, to be used by Processing, sketches, data etc.
 
 ### Getting started
 
@@ -46,13 +43,7 @@ Install Processing by running the following in a terminal:
 
 ### Graphics
 
-The CHIP hardware is capable of OpenGL ES 2.0 type graphics supported by the CHIP 4.4 Operating System. However the 4.4 operating system also contains an OpenGL 2 software emulated graphics driver installed at the same time.
-
-P3D or P2D will work using hardware acceleration when Processing only detect the EGL driver thus you need to disable the OpenGL 2 driver by making it unavailable to applications on the system:
-
-    cd /usr/lib/arm-linux-gnueabihf
-    sudo mkdir disable-gl
-    sudo mv libGL.so* disable-gl/
+The CHIP hardware is capable of OpenGL ES 2.0 type graphics when running version 4.4 or higher of the CHIP Operating System.
 
 ### Hardware I/O
 
@@ -108,4 +99,4 @@ This can later be undone by with:
 
 See [General notes about running Processing on ARM](Supported-Platforms#arm-linux).
 
-https://github.com/Lana-chan/chip-processing - Processing 3+ sketches optimized for the PocketCHIP
+[Processing sketches optimized for the PocketCHIP by @Lana-chan](https://github.com/Lana-chan/chip-processing)
