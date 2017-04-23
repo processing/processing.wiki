@@ -99,4 +99,4 @@ This can later be undone by with:
 
 See [General notes about running Processing on ARM](Supported-Platforms#arm-linux).
 
-[Processing sketches optimized for the PocketCHIP by @Lana-chan](https://github.com/Lana-chan/chip-processing)
+[Processing sketches optimized for the PocketCHIP](https://github.com/Lana-chan/chip-processing) by [@Lana-chan](https://github.com/Lana-chan/)
