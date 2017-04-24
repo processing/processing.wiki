@@ -43,7 +43,7 @@ Install Processing by running the following in a terminal:
 
 ### Graphics
 
-The CHIP hardware is capable of OpenGL ES 2.0 type graphics when running version 4.4 or higher of the CHIP Operating System.
+Processing's P2D and P3D renderer can make use of the CHIP's hardware-accelerated OpenGL ES 2.0 type graphics when running version 4.4 or higher of the CHIP Operating System.
 
 ### Hardware I/O
 
