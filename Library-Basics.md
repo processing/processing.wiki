@@ -401,7 +401,7 @@ import java.lang.reflect.*;
 public class FancyLibrary {
   Method fancyEventMethod;
 
-  public YourLibrary(PApplet parent) {
+  public FancyLibrary(PApplet parent) {
     // your library init code here...
 
     // check to see if the host applet implements
