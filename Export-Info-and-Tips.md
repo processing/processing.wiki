@@ -53,8 +53,8 @@ Some hints and notes follow below. If you find problems, [file a bug](https://gi
 -   On Windows, use this code to set the icon used in the title bar:
 
     ``` {.processing}
-PImage titlebaricon = loadImage("myicon.png");
-surface.setIcon(titlebaricon);
+    PImage titlebaricon = loadImage("myicon.png");
+    surface.setIcon(titlebaricon);
     ```
 
 -   Linux is just a shell script, which can probably be used on most
@@ -78,7 +78,7 @@ surface.setIcon(titlebaricon);
     setup():
 
     ``` {.processing}
-surface.setTitle("This is in the titlebar!"); 
+    surface.setTitle("This is in the titlebar!"); 
     ```
 
 ### Presentation Mode Features
