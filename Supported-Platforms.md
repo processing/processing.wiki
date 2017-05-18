@@ -1,14 +1,14 @@
-This page describes our relationship to Mac OS X, Windows, and GNU/Linux. Scroll to the bottom, and you can even read about different versions of Java.
+This page describes our relationship to macOS, Windows, and GNU/Linux. Scroll to the bottom, and you can even read about different versions of Java.
 
 The Processing Development Environment (PDE) is currently tested on:
 
-1.  Mac OS X 10.11 (and a little 10.9, but not much 10.10 anymore)
-2.  Windows 7 (32-bit and 64-bit)
+1.  macOS 10.12
+2.  Windows 10 (64-bit)
 3.  Ubuntu Linux 16.04 (64-bit)
-4.  Windows 10 (maybe 8.1 if we have to)
+4.  Windows 7 (32-bit and 64-bit)
 5.  Ubuntu Linux 14.04 (32-bit)
 
-This list is in order of what gets the most testing, with primary development happening on OS X. Most of the cross-platform work is done from a certain developer's laptop that has seven or eight VMware images to deal with all this mess. 
+This list is ordered by what gets the most testing, with primary development happening on macOS. Most of the cross-platform work is done from a certain developer's laptop that has seven or eight VMware images to deal with all this mess. 
 Things that can't be tested from a VM are run from machines at the Processing Release Testing And Quality Assurance Center (the PRTAQAC, which is currently a number of machines laying about [Fathom's studio](http://fathom.info)).
 
 *Also check out the [Troubleshooting](Troubleshooting "wikilink") page for platform-specific issues.*
@@ -22,23 +22,21 @@ just how it is.
 
 Windows 7 and later is supported. No XP, no Vista.
 
-We do a bit of testing on Windows 10, because Microsoft seems to have fiddled with things in ways that sometimes break Processing.
+Most testing happens on Windows 10, with some additional on 7. Very little testing happens on Windows 8. When we do, we only use the latest version (8.1).
 
-Very little testing happens on Windows 8. When we do, we only use the latest version (8.1).
-
-Recent Server editions of Windows are not supported, but are reported to work.
+Some editions of Windows Server are reported to work, but are not supported.
 
 Mac OS X
 ========
 
 Java on Mac OS X has always dragged behind other platforms.
 
--   As of Processing 3.0, OS X 10.11 receives the most testing. If you're
+-   Starting May 2017, macOS 10.12 will receive the most testing. If you're
     using an earlier version, you should consider upgrading because even
     Apple is aggressively dropping support for earlier versions.
 
 -   Mac OS X 10.8.5 or later is required to run Processing 3. Mac OS X
-    10.9+ is recommended. A 64-bit machine is also necessary.
+    10.11+ is recommended. A 64-bit machine is also necessary.
 
 -   Processing 2 was the last version to support OS X 10.7.
 
