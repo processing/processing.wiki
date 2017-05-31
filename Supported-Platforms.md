@@ -158,6 +158,10 @@ Most libraries from the Contribution Manager work just fine without any change n
 
 If you come across a library that's not working, or if you need help compiling a library for ARM, please open an [issue](https://github.com/processing/processing/issues/new?labels=arm&assignee=gohai).
 
+#### Library: OpenCV
+
+ARM devices are supported by Greg Borenstein's [OpenCV library](https://github.com/atduskgreg/opencv-processing) starting with version 0.5.4 (available in the Contribution Manager).
+
 #### Library: OpenKinect
 
 A test version of [Open Kinect for Processing](http://shiffman.net/p5/kinect/), with support for armv6hf, can be found [here](http://sukzessiv.net/~gohai/p5-arm/processing-openkinect-arm-fixes-4d25eb2.zip). (PR [#1](https://github.com/shiffman/OpenKinect-for-Processing/pull/46) [#2](https://github.com/shiffman/OpenKinect-for-Processing/pull/50)) On most ARM devices this will only work (if at all) with the Kinect 1, because of the high demand on USB throughput of the Kinect 2. Don't forget to place the file [51-kinect.rules](https://raw.githubusercontent.com/OpenKinect/libfreenect/master/platform/linux/udev/51-kinect.rules) in `/etc/udev/rules.d` for Processing to be able to access the Kinect's camera.
@@ -168,9 +172,7 @@ The [puredatap5 library](https://github.com/libpd/puredatap5/raw/3abdfad80736525
 
 #### Library: Processing Sound
 
-A test version of Processing's [Sound library](https://github.com/processing/processing-sound), with support for armv6hf, can be found [here](https://sukzessiv.net/~gohai/p5-arm/processing-sound-arm-b3e2e7b.zip). ([PR](https://github.com/processing/processing-sound/pull/103))
-
-Please file issues [here](https://github.com/processing/processing-sound/issues/new?labels=arm&assignee=gohai).
+ARM devices are supported by Processing's [Sound library](https://github.com/processing/processing-sound) starting with version 1.4.0 (available in the Contribution Manager).
 
 #### Library: Simple Touch
 
