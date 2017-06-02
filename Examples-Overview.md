@@ -123,4 +123,4 @@ When you want to release a new version of your library, here's what you'll need 
   * Increment the value of `version`. This is an integer that we'll use to check for updates. You can think of it as a counter, counting the total number of releases you've had.
   * Write whatever you want for the new value of `prettyVersion`.
 1. Copy your latest release to the static address you gave us earlier (e.g. http://www.example.com/awesomeExamples.zip)
-1. Copy the `examples.properties` file from your latest release to a `.txt` file hosted at an address by the same name as your `.zip`, except instead ending in `.txt` (e.g. https://onlineessay.us/awesomeExamples.txt)
+1. Copy the `examples.properties` file from your latest release to a `.txt` file hosted at an address by the same name as your `.zip`, except instead ending in `.txt` (e.g. [Examples.txt](https://onlineessay.us/)
