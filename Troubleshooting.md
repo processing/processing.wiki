@@ -396,31 +396,37 @@ both int/color for a color, and also an int for a gray. Since this is
 unlikely to be fixed anytime soon (if ever), there are multiple
 workarounds that you can use:
 
--   use fill(0, 0, 0, 0)
--   fill(c, 0) where c = color(0, 0, 0);
--   color almostTransparent = color(0, 0, 0, 1);
--   color almostBlack = color(1, 1, 1, 0);
+-   use `fill(0, 0, 0, 0)`
+-   `fill(c, 0)` where `c = color(0, 0, 0)`
+-   `color almostTransparent = color(0, 0, 0, 1);`
+-   `color almostBlack = color(1, 1, 1, 0);`
 
-### Problems with the Serial Port
+### Key Repeat on macOS Sierra
 
-See the [Serial Issues](Serial Issues "wikilink") page.
+In macOS Sierra, Apple changed how key repeat works. In most applications, when you press and hold a key for some characters, a small menu will pop up that shows possible alternates. For instance, holding `u` might pop up a menu that includes `ü` and others like it. Unfortunately, this means that pressing and holding `u` inside a Processing sketch won't work properly. To fix this, you'll have to turn off that menu, by opening Applications → Utilities → Terminal and entering: 
+```
+defaults write -g ApplePressAndHoldEnabled -bool false
+```
+You'll probably need to restart Processing after using this command.
 
-### Problems with OpenGL
-
-See the [OpenGL Issues](OpenGL Issues "wikilink") page.
+Note that this will turn off the menu for your other applications as well, so if you need to bring back the old behavior, do the following:
+```
+defaults write -g ApplePressAndHoldEnabled -bool true
+```
 
 ### Common Issues (That Are Not Bugs)
 
 Things that are often perceived as bugs, but aren't actually "broken":
 
-- Typing a semicolon after an `if()` statement and before its associated code block nullifies the `if()` statement. (Lesson learned: Be careful when placing semicolons!) For example, see the sample code below. The semicolon immediately following `if()` should *not* be present here, as it effectively closes the `if()` logic, so the code block beneath it will *always* run (regardless of whether or not `somethingAmazing` is `true` or `false`).
-
+- Typing a semicolon after an `if()` statement and before its associated code block causes the `if` statement to do nothing: 
 ``` {.processing}
 if (somethingAmazing == true);
 {
   println("This happens, whether or not something is amazing.");
 }
 ```
+The semicolon immediately following `if ()` should *not* be present here, as it effectively closes the `if` logic, so the code block beneath it will *always* run (regardless of whether or not `somethingAmazing` is `true` or `false`).
+
 
 -   If you write informal code (some test lines, no setup()) and want to
     add a function (eg. `void foo() { println("Foo"); }`) you will get
@@ -446,8 +452,7 @@ void keyPressed() {
   
 ```
 
--   An UnsupportedClassVersionError means that you're using code that was compiled for a later version of Java than is supported by Processing. As of the 3.0 releases, Processing supports Java 1.8. A message like `java.lang.UnsupportedClassVersionError: (Unsupported major.minor version 53.0)` means that the code was compiled for Java 1.9, which is not currently
-used with Processing.
+-   An `UnsupportedClassVersionError` means that you're using code that was compiled for a later version of Java than is supported by Processing. As of the 3.0 releases, Processing supports Java 1.8. A message like `java.lang.UnsupportedClassVersionError: (Unsupported major.minor version 53.0)` means that the code was compiled for Java 1.9, which is not currently used with Processing.
 
 -   Any code that accesses the `pixels[]` array should be placed inside
     `loadPixels()` and `updatePixels()`. This can be confusing because it
