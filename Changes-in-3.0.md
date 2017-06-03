@@ -80,12 +80,13 @@ For the curious or insomniac, [this document](https://github.com/processing/proc
 - Lots of bugs
 
 
-### Known Issues and What's Coming
+### Known Issues
 
 - There are [plenty of issues](https://github.com/processing/processing/issues) and we could use some help!
 - On Windows, launch4j [doesn't work](https://github.com/processing/processing/issues/3543) from folders with non-native charsets. On an English version of a Windows system, any characters in CP1252 are fine. 
 - When using `cursor()` in P2D and P3D, the [cursor images](https://github.com/processing/processing/issues/3791) do not match what you expect from the OS. 
 - When using `selectInput()`, `selectOutput()`, and `selectFolder()` with OpenGL on Windows, the [sketch window will close](https://github.com/processing/processing/issues/3831) until the file is selected. We're waiting for an upstream fix from the JOGL project. 
+- It's not really a 3.0 change, but Apple changed how key repeat works in macOS Sierra, which will break some projects. See [here](https://github.com/processing/processing/wiki/Troubleshooting#key-repeat-on-macos-sierra) for details and how to fix it.
 
 ***
 
