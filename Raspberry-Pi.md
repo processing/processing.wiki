@@ -92,9 +92,9 @@ To enable the serial port device to be used with Processing, start the text-base
 
 With the arrow-keys and Enter, navigate to *Interfacing Options*, *Serial*. In the dialog that appears, answer *No* to the question whether or not to use the port for a login shell. Answer *Yes* to the question whether the serial port hardware should be enabled. Reboot the Raspberry Pi for the changes to have effect.
 
-On **all Raspberry Pis that don't have Bluetooth**: The serial port will be available to Processing's [Serial](https://processing.org/reference/libraries/serial/index.html) library under the name `/dev/ttyAMA0`.
+On all Raspberry Pis that don't have Bluetooth: The serial port will be available to Processing's [Serial](https://processing.org/reference/libraries/serial/index.html) library under the name `/dev/ttyAMA0`.
 
-On **all Raspberry Pi devices that have Bluetooth**, such as the **Pi 3** and the **Pi Zero W**: The serial port will be available to Processing's [Serial](https://processing.org/reference/libraries/serial/index.html) library under the name `/dev/ttyS0`. (On those boards, the high-speed `/dev/ttyAMA0` device is used internally for the Bluetooth functionality. You might be successful in opening this port, but it won't be connected to the TXD and RXD pins on the header.)
+On all Raspberry Pi devices that do have Bluetooth, such as the Pi 3 and the Pi Zero W: The serial port will be available to Processing's [Serial](https://processing.org/reference/libraries/serial/index.html) library under the name `/dev/ttyS0`. (On those boards, the high-speed `/dev/ttyAMA0` device is used internally for the Bluetooth functionality.)
 
 ### Touchscreen
 
