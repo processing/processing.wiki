@@ -1,4 +1,4 @@
-This page covers OpenGL in Processing 3. These advanced OpenGL features in 3.x are significantly different from 2.x. Please note that these methods are not a supported part of the Processing API, but are documented here for advanced users with the caveat that they are may break in future releases of Processing.
+This page covers OpenGL in Processing 3. These advanced OpenGL features in 3.x are significantly different from 2.x. Please note that these methods are not a supported part of the Processing API, but are documented here for advanced users with the caveat that they may break in future releases of Processing.
 
 ## Textures
 
