@@ -6,6 +6,7 @@ Many operating systems have a system-wide setting that will invert colors on all
 
 1. OS X: System Preferences > Accessibility > Display > Invert Color
 2. Windows 7: Magifier > Preferences > Turn on color inversion
+3. Linux: in a terminal type `xrandr --output DP1 --brightness -1` (where `DP1` is your current display, and `-1` means inverted colors, `1` means normal)
 
 ## Change PDE colors only
 
