@@ -10,7 +10,7 @@ The Pi 3 is currently used in an ARMv7 compatible mode by the Raspbian distribut
 
 ### Download
 
-You can download a full Raspbian image with Processing pre-installed [**here**](https://github.com/processing/processing/releases/download/processing-0260-3.3.3/processing-3.3.3-linux-raspbian.zip). This image is based on Processing 3.3.3 and Raspbian release *January 2017*, and works on all versions of the Pi.
+You can download a full Raspbian image with Processing pre-installed [**here**](https://github.com/processing/processing/releases/download/processing-0262-3.3.5/processing-3.3.5-linux-raspbian.zip). This image is based on Processing 3.3.5 and Raspbian release *August 2017*, and works on all versions of the Pi.
 
 **Important**: Since the image contained in the ZIP file is larger than 4 GB it is necessary to use extraction utilities that can handle large files, such as [The Unarchiver](http://unarchiver.c3.cx/unarchiver) on OS X. (Try this if extracting yields a file with CPGZ extension.)
 
