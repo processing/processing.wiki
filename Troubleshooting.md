@@ -7,7 +7,7 @@ Please use the [forum](https://forum.processing.org) for general troubleshooting
 #### What To Do
 
 * First, read through this page. 
-* Second, also check the [Supported Platforms](Supported Platforms "wikilink") page 
+* Second, also check the [Supported Platforms](Supported_Platforms "wikilink") page 
 in case it's something specific to your operating system.
 * Third, check [the Forum](http://forum.processing.org). The Forum is the place for 
   "this isn't working" type questions. 
