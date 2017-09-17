@@ -42,10 +42,10 @@ Oh well, here are more details for what may have gone wrong:
 * *Try cleaning your build* - Similarly, using `ant clean` will fix many of the weirdest build errors. In fact, you may want to start fresh every once in a while by typing `ant clean`. Then `ant run` will do a new build from scratch.
 
 * *Make sure that `java` is available.* From any terminal/console/command prompt, and type `java` and see what happens. If it says something like `command not found`, then it may be the case that
- * Java may not be installed (did you _really_ skip the first line of the instructions above?)
- * The wrong version of Java is installed (32-bit instead of 64-bit, or vice-versa)
- * The `java` command is [not in your system's PATH](http://www.java.com/en/download/help/path.xml). 
- * Computers don't like you.
+  * Java may not be installed (did you _really_ skip the first line of the instructions above?)
+  * The wrong version of Java is installed (32-bit instead of 64-bit, or vice-versa)
+  * The `java` command is [not in your system's PATH](http://www.java.com/en/download/help/path.xml). 
+  * Computers don't like you.
 
 * *Make sure that `ant` is available.* Do the same steps as with `java`, above. 
 
