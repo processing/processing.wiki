@@ -64,6 +64,11 @@ if (emptyBlock) {
  * `String s = "this is an " + "excessive use " + "of quotes to demonstrate concatenation.";`
  * `String s = "this is the "+adjective+" wrong way "+exclamation+" and is tough to read";`
 
+* Spaces before/after operators in nearly all cases:
+  * `if (a == b)` not `if (a==b)`
+  * `for (int i = 0; i < 10; i++) {`
+* ...with an exception for cases where it helps clarify order of operations: 
+  * `int a = 13 + b*12 + c*7 + d` is ok to keep the * adjacent for easier reading
 
 ## Brace yourself
 
