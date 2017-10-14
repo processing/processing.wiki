@@ -104,6 +104,8 @@ No blank line after the function definition or before the closing brace.
 
 * Use `String[] lines` instead of `String lines[]`
 
+* Use `if (blah == null)` instead of `if (null == blah)`. It reads better to most people. Putting `null` on the left is good practice in C, C++, and perhaps other languages, but the error that it avoids is impossible in Java anyway. And if you want to be really pedantic, the compiler may even produce less efficient code with `if (null ==` because `if_acmpne` is used, which requires two variables, instead of `ifnonnull`. 
+
 * Only use the `?` operator if it saves multiple lines of code. One probably use is a short function that returns a result immediately, i.e. `return (something == null) ? 0 : Integer.parseInt(something)`
 
 * Place || &&  etc on the end, not the start, of the line. This keeps variables lined up with one another. (This is different from Oracle style)
