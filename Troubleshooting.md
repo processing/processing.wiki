@@ -168,12 +168,12 @@ on. Useful things when reporting:
 
 **Linux**
 
-See the [Linux section of Supported
+See the [Linux section](https://github.com/processing/processing/wiki/Supported-Platforms#linux) of [Supported
 Platforms](Supported-Platforms) for additional notes.
 
 ### This used to work and now it doesn't
 
-Read the [[Changes]] section of the reference.
+Read the [[Changes-in-3.0]] section of the reference.
 
 #### Other Common Problems
 
