@@ -145,7 +145,7 @@ on. Useful things when reporting:
 **Mac OS X**
 
 -   Make sure your version of OS X is supported. See the [Supported
-    Platforms](Supported Platforms "wikilink") page for more
+    Platforms](Supported-Platforms) page for more
     information.
 
 -   Open Console.app, found in Applications → Utilities → Console.app
@@ -168,12 +168,12 @@ on. Useful things when reporting:
 
 **Linux**
 
-See the Linux section of [Supported
-Platforms](Supported Platforms "wikilink") for additional notes.
+See the [Linux section of Supported
+Platforms](Supported-Platforms) for additional notes.
 
 ### This used to work and now it doesn't
 
-Read the [Changes](Changes "wikilink") section of the reference.
+Read the [[Changes]] section of the reference.
 
 #### Other Common Problems
 
