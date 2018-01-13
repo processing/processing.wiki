@@ -12,18 +12,15 @@ In addition to this list, we are track specific bugs and enhancements via github
 
 In particular, you might take a look through all of the [issues tagged enhancement](https://github.com/processing/processing/issues?labels=enhancement&page=1&state=open) as well as those [tagged help](https://github.com/processing/processing/issues?q=is%3Aopen+is%3Aissue+label%3Ahelp) in any of our repos.
 
-
-## Summer 2017
-
-The Processing Foundation works each summer with students who are interested in contributing to open source. From 2011 through 2015 we participated in Google Summer of Code.  In 2016, we ran an internship program through [ITP](http://itp.nyu.edu) at New York University.  This year we have beeen accepted as a mentoring organization with [Rails Girls Summer of Code 2017](https://teams.railsgirlssummerofcode.org/) and [Google Summer of Code for 2017](https://summerofcode.withgoogle.com/).
+## Summer 2018
+The Processing Foundation works each summer with students who are interested in contributing to open source. From 2011 through 2015 we participated in Google Summer of Code.  In 2016, we ran an internship program through [ITP](http://itp.nyu.edu) at New York University.  Last year we participated in [GSoC]((https://summerofcode.withgoogle.com/) as well as [Rails Girls Summer of Code](https://teams.railsgirlssummerofcode.org/). We are in the process of applying for GSoC 2018 and will post updates here if we are accepted.
 
 ### Apply!
-* [Rails Girls Summer of Code Application and Info](http://railsgirlssummerofcode.org/)
-* [Google Summer of Code Application and Info](https://summerofcode.withgoogle.com/)
-* [Processing Foundation Google Summer of Code Page](https://summerofcode.withgoogle.com/organizations/4962961559912448/)
+* Links coming soon pending our application to GSoC.
 
 ### Previous year GSOC reports
 To get a sense of the kinds of project we work on via GSOC, take a look at these reports.
+* [GSOC 2017 wrap-up post](https://medium.com/@ProcessingOrg/2017-google-summer-of-code-grand-wrap-up-post-16680b1438db)
 * [Processing Foundation GSOC Page](https://processingfoundation.org/advocacy/google-summer-of-code)
 * [GSOC 2014](http://shiffman.net/2014/11/01/gsoc-2014/)
 * [GSOC 2013](http://shiffman.net/2013/09/24/gsoc/)
