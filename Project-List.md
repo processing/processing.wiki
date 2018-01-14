@@ -32,9 +32,7 @@ Over the past few years, we have been developing [p5.js](http://p5js.org), a Jav
 ### Strategy / Outreach
 * Community outreach initiatives, especially those aimed at reaching and supporting more diverse audiences.
 * Studying and improving p5.js community management, with a focus on project and community growth and sustainability.
-* Studying and improving p5.js development workflow processes (sometimes referred to as [DevOps](https://en.wikipedia.org/wiki/DevOps)). Of particular need is an automated release process (see the current release steps [here](https://github.com/processing/p5.js/wiki/Release-steps)).
 * Improving documentation for contributors, to make it more accessible for beginners.
-* Adding [github issue and pull request templates](https://github.com/blog/2111-issue-and-pull-request-templates).
 
 ### Improving and Developing Functionality
 * __(high priority)__ Continued development of WebGL/3D functionality. See [more info and roadmap](https://github.com/processing/p5.js/wiki/Getting-started-with-WebGL-in-p5#the-future-custom-shaders-shadow-maps-full-featured-virtual-camera-etc). Here is a list of [current open webgl issues](https://github.com/processing/p5.js/issues?utf8=%E2%9C%93&q=is%3Aissue%20is%3Aopen%20webgl).
@@ -45,7 +43,6 @@ Over the past few years, we have been developing [p5.js](http://p5js.org), a Jav
 
 ### New Features (lower priority)
 * Creating an [addon library](https://github.com/processing/p5.js/wiki/Libraries) for other functionality that could be integrated with p5.js. (Ex: OSC, local storage, database)
-* We are currently in the process of building a [p5.js web editor](https://github.com/processing/p5.js-web-editor). See the [issues list](https://github.com/processing/p5.js-web-editor/issues) for ideas.
 
 
 ## Processing
