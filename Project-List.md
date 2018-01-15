@@ -30,7 +30,7 @@ To get a sense of the kinds of project we work on via GSOC, take a look at these
 Over the past few years, we have been developing [p5.js](http://p5js.org), a JavaScript library that starts with the original goal of Processing, to make coding accessible for artists, designers, educators, beginners, and reinterpets this for today's web. Using the original metaphor of a software sketchbook, p5.js has a full set of drawing functionality. However, you’re not limited to your drawing canvas, you can think of your whole browser page as your sketch! For this, p5.js has addon libraries that make it easy to interact with other HTML5 objects, including text, input, video, webcam, and sound. p5.js is a new interpretation, not an emulation or port, and it is in active development.
 
 ### Strategy / Outreach
-* Community outreach initiatives, especially those aimed at reaching and supporting more diverse audiences.
+* Community outreach initiatives, especially those aimed at reaching and supporting more diverse audiences. You might read through [this guide](https://opensource.guide/building-community/) and see if there are strategies we could incorporate.
 * Studying and improving p5.js community management, with a focus on project and community growth and sustainability.
 * Improving documentation for contributors, to make it more accessible for beginners.
 
