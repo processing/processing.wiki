@@ -40,6 +40,7 @@ Over the past few years, we have been developing [p5.js](http://p5js.org), a Jav
 * Continued development of the [p5.Sound](https://github.com/processing/p5.js-sound/) library.
 * Adding and improving [p5.js website](https://github.com/processing/p5.js-website), reference, example generation scripts.
 * Continued development of mobile functionality. See [current open issues](https://github.com/processing/p5.js/issues?utf8=%E2%9C%93&q=is%3Aissue%20is%3Aopen%20label%3Aarea%3Amobile%20).
+* Improvements to file I/O methods, see [current issues](https://github.com/processing/p5.js/issues?q=is%3Aissue+is%3Aopen+label%3Aarea%3Aio)
 
 ### New Features (lower priority)
 * Creating an [addon library](https://github.com/processing/p5.js/wiki/Libraries) for other functionality that could be integrated with p5.js. (Ex: OSC, local storage, database)
