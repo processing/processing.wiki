@@ -68,6 +68,7 @@ Last month, the desktop version of Processing had 250,000 unique users. Daily, t
 ### Processing for Android
 * Community outreach: right now the project is managed in a very centralized way, we could do much better in terms of reaching out the communities of Android developers, coders/artists, and in general anybody who may be interested in programming their mobile devices. This would involve improving the website and documentation to facilitate contributions, write more introductory tutorials in several formats (website, video, instructables), etc. Open to suggestions here! 
 * Translation of the Android mode into different languages, which is also part of the previous item.
+* Implement line-by-line debugging.
 * Create maven artifact so the processing-core library can be imported into gradle/Android Studio projects from JCentral 
 * An Augmented Reality (AR) renderer based on [ARCore](https://developers.google.com/ar/).
 * We have incorporated support for [live wallpapers](http://android.processing.org/tutorials/wallpapers/index.html), [watch faces](http://android.processing.org/tutorials/watchfaces/index.html), and [VR (Cardboard/Daydream)](http://android.processing.org/tutorials/vr_intro/index.html) in the latest versions of the Android mode. It would be great to see original applications of these new app types on the Android platform. 
