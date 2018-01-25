@@ -219,8 +219,10 @@ People often reinstall Java when they have problems with Processing. Even though
 
 ### Java 8
 
-Processing 3 uses Java 8. We only support the version of Java 8 that's included with the download (as of this writing, 8u144).
+Processing 3 uses Java 8. We only support the version of Java 8 that's included with the download (as of this writing, 8u162).
 
 ### Java 9 
 
 Java 9 includes major changes to how the VM interacts with the OS, particularly on macOS. It will require rewriting and testing some fundamental code (how files are opened, how some menus work), which may take some time. There is no estimated date for when this work will be done. If you find a problem with Java 9, file an issue for it, though it'll be considered an "enhancement" for the time being. 
+
+Unfortunately, Oracle's [Java Road Map](http://www.oracle.com/technetwork/java/eol-135779.html) looks like a complete mess for upcoming versions. Java 9 will already be unsupported as of March 2018, at which point they'll switch to a year.month numbering scheme (18.3, 18.9) and won't have a long-term support release until September 2018.
