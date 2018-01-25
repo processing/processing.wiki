@@ -2,13 +2,16 @@ This page describes our relationship to macOS, Windows, and GNU/Linux. Scroll to
 
 The Processing Development Environment (PDE) is currently tested on:
 
-1.  macOS 10.12
+1.  macOS 10.13
 2.  Windows 10 (64-bit)
 3.  Ubuntu Linux 16.04 (64-bit)
-4.  Windows 7 (32-bit and 64-bit)
-5.  Ubuntu Linux 14.04 (32-bit)
 
-This list is ordered by what gets the most testing, with primary development happening on macOS. Most of the cross-platform work is done from a certain developer's laptop that has seven or eight VMware images to deal with all this mess. 
+This list is ordered by what gets the most testing, with primary development happening on macOS. These get a little testing as well:
+
+1.  Windows 7 (32-bit and 64-bit)
+2.  Ubuntu Linux 14.04 (32-bit)
+
+…meaning that if something is broken on one of those platforms, we'll try to fix it. Most of the cross-platform work is done from a certain developer's laptop that has seven or eight VMware images to deal with all this mess. 
 Things that can't be tested from a VM are run from machines at the Processing Release Testing And Quality Assurance Center (the PRTAQAC, which is currently a number of machines laying about [Fathom's studio](http://fathom.info)).
 
 *Also check out the [Troubleshooting](Troubleshooting "wikilink") page for platform-specific issues.*
