@@ -67,6 +67,7 @@ Last month, the desktop version of Processing had 250,000 unique users. Daily, t
 
 ### Processing for Android
 * Community outreach: right now the project is managed in a very centralized way, we could do much better in terms of reaching out the communities of Android developers, coders/artists, and in general anybody who may be interested in programming their mobile devices. This would involve improving the website and documentation to facilitate contributions, write more introductory tutorials in several formats (website, video, instructables), etc. Open to suggestions here! 
+* Clean-up the build toolchain, at this moment it still uses Ant, although Gradle build file are also included, and includes a number of manual steps (updating dependencies, etc).
 * Translation of the Android mode into different languages, which is also part of the previous item.
 * Implement line-by-line debugger, like in the Java mode.
 * Improve SDK updater, so it properly shows download and installation progress, and also it's able to apply patches.
