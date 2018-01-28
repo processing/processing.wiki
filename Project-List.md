@@ -37,13 +37,6 @@ You can learn more about the current WebGl architecture [here](https://github.co
 * Possible Mentors: Kate Hollenbach, Stalgia Grigg
 * Difficulty: intermediate, advanced
 
-### Title
-Continued development of the [p5.Sound](https://github.com/processing/p5.js-sound/) library.
-* Expected Outcomes:
-* Skills Required:
-* Possible Mentors:
-* Difficulty:
-
 ### Testing and updating mobile functionality
 We have a set of mobile functionality including use of touch interaction and accelerometer. These functions need to first be tested across mobile devices and platforms and issues opened for unsupported functionality. Then these issues can be addressed, along with some known ones, including: [accelerationXYZ problems on Android](https://github.com/processing/p5.js/issues/2218), [<Select> elements not responsive on some browsers](https://github.com/processing/p5.js/issues/1875), [mousePressed and touchStarted broken in chrome mobile](https://github.com/processing/p5.js/issues/1815), and [missing cross browser support for deviceMoved() and deviceTurned()](https://github.com/processing/p5.js/issues/1282). Reference documentation could be updated to reflect technical hardware and browsers limitations for this functionality as well. Finally, the examples in the [reference](https://p5js.org/reference/) and under "Mobile" on the [examples page](https://p5js.org/examples/) need testing and possible updating.
 * Expected Outcomes: Mobile functionality tested and improved, issues logged, documentation and examples updated
@@ -60,6 +53,13 @@ Improvements to file I/O methods, see [current issues](https://github.com/proces
 
 ### Creating an addon library
 Creating an [addon library](https://github.com/processing/p5.js/wiki/Libraries) for other functionality that could be integrated with p5.js. (Ex: OSC, local storage, database)
+* Expected Outcomes:
+* Skills Required:
+* Possible Mentors:
+* Difficulty:
+
+### Title
+Continued development of the [p5.Sound](https://github.com/processing/p5.js-sound/) library.
 * Expected Outcomes:
 * Skills Required:
 * Possible Mentors:
