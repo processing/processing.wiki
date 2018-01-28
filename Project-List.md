@@ -29,6 +29,21 @@ To get a sense of the kinds of project we work on via GSOC, take a look at these
 
 Over the past few years, we have been developing [p5.js](http://p5js.org), a JavaScript library that starts with the original goal of Processing, to make coding accessible for artists, designers, educators, beginners, and reinterpets this for today's web. Using the original metaphor of a software sketchbook, p5.js has a full set of drawing functionality. However, you’re not limited to your drawing canvas, you can think of your whole browser page as your sketch! For this, p5.js has addon libraries that make it easy to interact with other HTML5 objects, including text, input, video, webcam, and sound. p5.js is a new interpretation, not an emulation or port, and it is in active development.
 
+### Title
+Description
+expected outcomes
+skills required
+possible mentors
+easy/med/hard
+
+### Improving p5.js WebGL/3D functionality
+This project would involve extending the 3D API by implementing missing primitives in p5.js WebGL mode, including a subset of [point](https://github.com/processing/p5.js/issues/2184), [arc](https://github.com/processing/p5.js/issues/2181), [image](https://github.com/processing/p5.js/issues/2182), [text](https://github.com/processing/p5.js/issues/2183), [bezierVertex](https://github.com/processing/p5.js/issues/2185), [curveVertex](https://github.com/processing/p5.js/issues/2186), and [quadraticVertex](https://github.com/processing/p5.js/issues/2187).
+You can learn more about the current WebGl architecture [here](https://github.com/processing/p5.js/wiki/WebGL-Module-Architecture) and see all open issues [here](https://github.com/processing/p5.js/issues?utf8=%E2%9C%93&q=is%3Aissue%20is%3Aopen%20webgl).
+Skills Required: Experience with WebGL or GL programming, familiarity with Github or version control
+Possible Mentors: Kate Hollenbach, Stalgia Grigg
+Difficulty: medium / hard
+
+
 ### Strategy / Outreach
 * Community outreach initiatives, especially those aimed at reaching and supporting more diverse audiences. You might read through [this guide](https://opensource.guide/building-community/) and see if there are strategies we could incorporate.
 * Studying and improving p5.js community management, with a focus on project and community growth and sustainability.
@@ -38,7 +53,6 @@ Over the past few years, we have been developing [p5.js](http://p5js.org), a Jav
 * __(high priority)__ Continued development of WebGL/3D functionality. See [more info and roadmap](https://github.com/processing/p5.js/wiki/WebGL-Module-Architecture#next-steps). Here is a list of [current open webgl issues](https://github.com/processing/p5.js/issues?utf8=%E2%9C%93&q=is%3Aissue%20is%3Aopen%20webgl).
 * Fixing [bugs](https://github.com/processing/p5.js/issues) is an area where we need a lot of help and proposals in this category will be given great consideration. We suggest picking a number of issue reports that pertain to a particular area of the codebase and packaging them as one project.
 * Continued development of the [p5.Sound](https://github.com/processing/p5.js-sound/) library.
-* Adding and improving [p5.js website](https://github.com/processing/p5.js-website), reference, example generation scripts.
 * Continued development of mobile functionality. See [current open issues](https://github.com/processing/p5.js/issues?utf8=%E2%9C%93&q=is%3Aissue%20is%3Aopen%20label%3Aarea%3Amobile%20).
 * Improvements to file I/O methods, see [current issues](https://github.com/processing/p5.js/issues?q=is%3Aissue+is%3Aopen+label%3Aarea%3Aio)
 
