@@ -31,10 +31,10 @@ Over the past few years, we have been developing [p5.js](http://p5js.org), a Jav
 
 ### Title
 Description
-* expected outcomes
-* skills required
-* possible mentors
-* easy/med/hard
+* Expected Outcomes:
+* Skills Required:
+* Possible Mentors:
+* Difficulty:
 
 ### Improving p5.js WebGL/3D functionality
 This project would involve extending the 3D API by implementing missing primitives in p5.js WebGL mode, including a subset of [point](https://github.com/processing/p5.js/issues/2184), [arc](https://github.com/processing/p5.js/issues/2181), [image](https://github.com/processing/p5.js/issues/2182), [text](https://github.com/processing/p5.js/issues/2183), [bezierVertex](https://github.com/processing/p5.js/issues/2185), [curveVertex](https://github.com/processing/p5.js/issues/2186), and [quadraticVertex](https://github.com/processing/p5.js/issues/2187). In addition to implementing the code functionality, a successful project would also address documentation, updated examples, and unit tests.
@@ -44,21 +44,54 @@ You can learn more about the current WebGl architecture [here](https://github.co
 * Possible Mentors: Kate Hollenbach, Stalgia Grigg
 * Difficulty: medium / hard
 
+### Title
+Continued development of the [p5.Sound](https://github.com/processing/p5.js-sound/) library.
+* Expected Outcomes:
+* Skills Required:
+* Possible Mentors:
+* Difficulty:
 
-### Strategy / Outreach
-* Community outreach initiatives, especially those aimed at reaching and supporting more diverse audiences. You might read through [this guide](https://opensource.guide/building-community/) and see if there are strategies we could incorporate.
-* Studying and improving p5.js community management, with a focus on project and community growth and sustainability.
-* Improving documentation for contributors, to make it more accessible for beginners.
+### Title
+Continued development of mobile functionality. See [current open issues](https://github.com/processing/p5.js/issues?utf8=%E2%9C%93&q=is%3Aissue%20is%3Aopen%20label%3Aarea%3Amobile%20).
+* Expected Outcomes:
+* Skills Required:
+* Possible Mentors:
+* Difficulty:
 
-### Improving and Developing Functionality
-* __(high priority)__ Continued development of WebGL/3D functionality. See [more info and roadmap](https://github.com/processing/p5.js/wiki/WebGL-Module-Architecture#next-steps). Here is a list of [current open webgl issues](https://github.com/processing/p5.js/issues?utf8=%E2%9C%93&q=is%3Aissue%20is%3Aopen%20webgl).
-* Fixing [bugs](https://github.com/processing/p5.js/issues) is an area where we need a lot of help and proposals in this category will be given great consideration. We suggest picking a number of issue reports that pertain to a particular area of the codebase and packaging them as one project.
-* Continued development of the [p5.Sound](https://github.com/processing/p5.js-sound/) library.
-* Continued development of mobile functionality. See [current open issues](https://github.com/processing/p5.js/issues?utf8=%E2%9C%93&q=is%3Aissue%20is%3Aopen%20label%3Aarea%3Amobile%20).
-* Improvements to file I/O methods, see [current issues](https://github.com/processing/p5.js/issues?q=is%3Aissue+is%3Aopen+label%3Aarea%3Aio)
+### Title
+Improvements to file I/O methods, see [current issues](https://github.com/processing/p5.js/issues?q=is%3Aissue+is%3Aopen+label%3Aarea%3Aio)
+* Expected Outcomes:
+* Skills Required:
+* Possible Mentors:
+* Difficulty:
 
-### New Features (lower priority)
-* Creating an [addon library](https://github.com/processing/p5.js/wiki/Libraries) for other functionality that could be integrated with p5.js. (Ex: OSC, local storage, database)
+### Creating an addon library
+Creating an [addon library](https://github.com/processing/p5.js/wiki/Libraries) for other functionality that could be integrated with p5.js. (Ex: OSC, local storage, database)
+* Expected Outcomes:
+* Skills Required:
+* Possible Mentors:
+* Difficulty:
+
+### Title
+Improving documentation for contributors, to make it more accessible for beginners.
+* Expected Outcomes:
+* Skills Required:
+* Possible Mentors:
+* Difficulty:
+
+### Title
+Community outreach initiatives, especially those aimed at reaching and supporting more diverse audiences. You might read through [this guide](https://opensource.guide/building-community/) and see if there are strategies we could incorporate.
+* Expected Outcomes:
+* Skills Required:
+* Possible Mentors:
+* Difficulty:
+
+### Title
+Studying and improving p5.js community management, with a focus on project and community growth and sustainability.
+* Expected Outcomes:
+* Skills Required:
+* Possible Mentors:
+* Difficulty:
 
 
 ## Processing
