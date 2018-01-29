@@ -43,11 +43,11 @@ We have a set of mobile functionality including use of touch interaction and acc
 * Difficulty: beginner, intermediate, advanced
 
 ### + New JavaScript console in [p5.js web editor](https://github.com/processing/p5.js-web-editor/)
-The [p5.js web editor](https://alpha.editor.p5js.org/) includes a console to display output of `console.log()` as well as error messages. The console is meant to be simple and friendly, however some features found in more sophisticated browser developer tools would be useful here. For example:
+The [p5.js web editor](https://alpha.editor.p5js.org/) includes a console to display output of `console.log()` as well as error messages. The console is meant to be simple and friendly, however some features found in more sophisticated browser developer tools would be useful here.
+* Expected Outcomes: Create simple test version of new proposed console outside of p5.js web editor. Integrate new console into web editor. Desired features include:
     * Interactive console
     * Folding / unfolding of console logged objects
     * Repeated console logs are not duplicated (but displayed with a number displaying times logged).
-* Expected Outcomes: Create simple test version of new proposed console outside of p5.js web editor. Integrate new console into web editor.
 * Skills Required: Familiarity with Github and version control, JavaScript knowledge, experience with React a plus.
 * Possible Mentors: Cassie Tarakajian, Daniel Shiffman
 * Difficulty: intermediate, advanced
