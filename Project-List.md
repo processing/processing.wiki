@@ -125,13 +125,6 @@ The initial experience of using Processing should be improved. We have 100s of e
 
 ## Processing for Android
 
-### + Community Outreach (High Priority)
-Processing for Android tries to make the programming of Android apps easier to people who are not professional Android developers, and allow everyone, including seasoned developers, to experiment with new ideas in mobile graphics and audio, interaction, use of sensor data, etc. Because of those aim, it occupies a somewhat unusual place between learning to program for mobile, more technical applications, and creative experimentation, which may make it harder for the beginner Processing users to move beyond simple apps and eventually contribute to the project, and for advanced Android developers to become more interested and incorporate it into their toolkit, and contributing to the project as well. Reaching out both communities, and everyone in between, would require an effort in different directions: improving online presence, engaging more actively with different groups of users, and showcasing projects that demonstrate the possibilities that Processing can bring to Android development. 
-* Expected Outcomes: better website and other online presence, events for users of different levels (workshops, meetups), curated list of projects 
-* Skills Required: Communication (online and face-to-face), familiarity with Processing and Android communities, event organization
-* Possible Mentors: 
-* Difficulty: beginner technical, advanced community organization
-
 ### + Augmented Reality (Priority)
 Google will be releasing the stable version of the [ARCore](https://developers.google.com/ar/) API in the coming months, and more generally there is a great interest in the creative applications of AR. Processing for Android currently does not have form of support for AR, and so it would very important to implement a simplified AR API in Processing allowing users to quickly create AR apps in combination with the rest of the Processing core and Android API.
 * Expected Outcomes: New AR renderer, examples, and documentation
@@ -199,6 +192,12 @@ There are a number of smaller projects that could be handled by someone who does
 * Improve SDK updater, so it properly shows download and installation progress, and also it's able to apply patches.
 * Incorporate support for the kotlin language, which is very popular among Android developers.
 * Video/Media library for Processing Android? This would probably wrap the [media engine](http://developer.android.com/reference/android/media/package-summary.html) and [player](http://developer.android.com/reference/android/media/MediaPlayer.html) already available in Android. A former GSoC student developed a [video library](https://github.com/omerjerk/processing-video-android) for the Android mode, supports video playback and camera capture through OpenGL textures for good performance. Perhaps it can be continued/expanded. 
+
+### + Processing Android Community Outreach
+Processing for Android tries to make the programming of Android apps easier to people who are not professional Android developers, and allow everyone, including seasoned developers, to experiment with new ideas in mobile graphics and audio, interaction, use of sensor data, etc. Because of those aim, it occupies a somewhat unusual place between learning to program for mobile, more technical applications, and creative experimentation, which may make it harder for the beginner Processing users to move beyond simple apps and eventually contribute to the project, and for advanced Android developers to become more interested and incorporate it into their toolkit, and contributing to the project as well. Reaching out both communities, and everyone in between, would require an effort in different directions: improving online presence, engaging more actively with different groups of users, and showcasing projects that demonstrate the possibilities that Processing can bring to Android development. 
+* Expected Outcomes: better website and other online presence, events for users of different levels (workshops, meetups), curated list of projects 
+* Skills Required: Communication (online and face-to-face), familiarity with Processing and Android communities, event organization
+* Difficulty: beginner technical, advanced community organization
 
 ## Processing.py
 
