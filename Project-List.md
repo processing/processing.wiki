@@ -187,7 +187,7 @@ Processing for Android tries to make the programming of Android apps easier to p
 * Expected Outcomes: better website and other online presence, events for users of different levels (workshops, meetups), curated list of projects 
 * Skills Required: Communication (online and face-to-face), familiarity with Processing and Android communities, event organization
 * Possible Mentors: 
-* Difficulty: Low in Tech, High in Community organization and outreach
+* Difficulty: Low in Tech, High in community organization
 
 ### Augmented Reality
 An Augmented Reality (AR) renderer based on [ARCore](https://developers.google.com/ar/).
