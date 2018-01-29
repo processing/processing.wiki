@@ -120,7 +120,7 @@ JOGL's development [has slowed down](https://github.com/sgothel/jogl/commits/mas
 The initial experience of using Processing should be improved. We have 100s of examples, and a better way to get people started with the PDE would be to introduce more of them, along with the tutorials, as part of the initial experience with the PDE. This work might also include improving or expanding upon the tutorials as well.
 * Expected Outcomes: Variable; maybe a set of loading screens, documentation built-in to the editor, a set of new Tools to guide beginners
 * Skills Required: Java
-* Possible Mentors: Scott Murray
+* Possible Mentors: Scott Murray, Daniel Shiffman
 * Difficulty: beginner, intermediate
 
 ## Processing for Android
