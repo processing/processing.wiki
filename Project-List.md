@@ -27,7 +27,7 @@ To get a sense of the kinds of project we work on via GSOC, take a look at these
 
 [p5.js](http://p5js.org) is a JavaScript library that starts with the original goal of Processing, to make coding accessible for artists, designers, educators, beginners, and reinterprets this for today's web. Using the original metaphor of a software sketchbook, p5.js has a full set of drawing functionality. However, you’re not limited to your drawing canvas, you can think of your whole browser page as your sketch! p5.js has addon libraries that make it easy to interact with other HTML5 objects, including text, input, video, webcam, and sound. p5.js is a new interpretation of Processing, not an emulation or port, and it is in active development.
 
-### Improving p5.js WebGL/3D functionality
+### + Improving p5.js WebGL/3D functionality
 This project would involve extending the 3D API by implementing missing primitives in p5.js WebGL mode, including a subset of [point](https://github.com/processing/p5.js/issues/2184), [arc](https://github.com/processing/p5.js/issues/2181), [image](https://github.com/processing/p5.js/issues/2182), [text](https://github.com/processing/p5.js/issues/2183), [bezierVertex](https://github.com/processing/p5.js/issues/2185), [curveVertex](https://github.com/processing/p5.js/issues/2186), and [quadraticVertex](https://github.com/processing/p5.js/issues/2187). In addition to implementing the code functionality, a successful project would also address documentation, updated examples, and unit tests.
 You can learn more about the current WebGl architecture [here](https://github.com/processing/p5.js/wiki/WebGL-Module-Architecture) and see all open issues [here](https://github.com/processing/p5.js/issues?utf8=%E2%9C%93&q=is%3Aissue%20is%3Aopen%20webgl).
 * Expected Outcomes: Implementation of additional WebGL primitives, updated documentation and tests
@@ -35,14 +35,14 @@ You can learn more about the current WebGl architecture [here](https://github.co
 * Possible Mentors: Kate Hollenbach, Stalgia Grigg
 * Difficulty: intermediate, advanced
 
-### Testing and updating mobile functionality
+### + Testing and updating mobile functionality
 We have a set of mobile functionality including use of touch interaction and accelerometer. These functions need to first be tested across mobile devices and platforms and issues opened for unsupported functionality. Then these issues can be addressed, along with some known ones, including: [accelerationXYZ problems on Android](https://github.com/processing/p5.js/issues/2218), [<Select> elements not responsive on some browsers](https://github.com/processing/p5.js/issues/1875), [mousePressed and touchStarted broken in chrome mobile](https://github.com/processing/p5.js/issues/1815), and [missing cross browser support for deviceMoved() and deviceTurned()](https://github.com/processing/p5.js/issues/1282). Reference documentation could be updated to reflect technical hardware and browsers limitations for this functionality as well. Finally, the examples in the [reference](https://p5js.org/reference/) and under "Mobile" on the [examples page](https://p5js.org/examples/) need testing and possible updating.
 * Expected Outcomes: Mobile functionality tested and improved, issues logged, documentation and examples updated
 * Skills Required: Familiarity with Github or version control, basic programming knowledge, experience working with mobile development
 * Possible Mentors: Kate Hollenbach, Lauren McCarthy
 * Difficulty: beginner, intermediate, advanced
 
-### Utilize the Audio Worklet in [p5.Sound](https://github.com/processing/p5.js-sound/) library
+### + Utilize the Audio Worklet in [p5.Sound](https://github.com/processing/p5.js-sound/) library
 [Audio Worklet](https://googlechromelabs.github.io/web-audio-samples/audio-worklet/) (now available in Chrome Beta) opens up many exciting possibilities for the Web Audio API. It allows us to process audio efficiently on the audio thread, and it will replace the deprecated ScriptProcessorNode.
 * Expected Outcomes:
   - Phase out use of the ScriptProcessorNode in favor of the Audio Worklet, with a fallback for unsupported browsers
@@ -52,7 +52,7 @@ We have a set of mobile functionality including use of touch interaction and acc
 * Possible Mentors: Jason Sigal
 * Difficulty: intermediate
 
-### Algorithmic Composition with [p5.Sound](https://github.com/processing/p5.js-sound/)
+### + Algorithmic Composition with [p5.Sound](https://github.com/processing/p5.js-sound/)
 Build off of last summer’s GSoC work (development of p5 Synth, Effects, and p5.SoundLoop—the audio equivalent to p5’s `draw` loop) to create examples that apply concepts from Nature of Code and Processing to sound & music composition.
 * Expected Outcomes:
   - A collection of examples that can be used by educators and people with an interest in music + code
@@ -62,9 +62,8 @@ Build off of last summer’s GSoC work (development of p5 Synth, Effects, and p5
 * Possible Mentors: Jason Sigal
 * Difficulty: intermediate
 
-### Modularize [p5.Sound](https://github.com/processing/p5.js-sound/) library & improve infrastructure
+### + Modularize [p5.Sound](https://github.com/processing/p5.js-sound/) library & improve infrastructure
 There are several issues that a GSoC student could address, with a focus on utilizing p5.sound in modern web projects and decoupling the components of the library.
-
 * Expected Outcomes:
   - Our GitHub becomes focused on issues, rather than questions, because we have examples covering common usage scenarios
   - Create examples that show how to upload sound files to a server (#[211](https://github.com/processing/p5.js-sound/issues/211))
@@ -82,42 +81,42 @@ Decouple p5.sound from p5.js
 
 The desktop version of Processing has ~250,000 unique users. Daily, there are 25-30,000 people who make use of the PDE. We want to improve the experience those people have with the software, and need far more people than just the tiny team of contributors.
 
-### Development Environment: Beginner/New User Experience Features
+### + Development Environment: Beginner/New User Experience Features
 The initial experience of using Processing should be improved. We have 100s of examples, and a better way to get people started with the PDE would be to introduce more of them, along with the tutorials, as part of the initial experience with the PDE. This work might also include improving or expanding upon the tutorials as well.
 * Expected Outcomes: Variable; maybe a set of loading screens, documentation built-in to the editor, a set of new Tools to guide beginners
 * Skills Required: Java
 * Possible Mentors: Scott Murray
 * Difficulty: beginner, intermediate
 
-### Development Environment: JavaScript Prototype (Priority)
+### + Development Environment: JavaScript Prototype (Priority)
 The Processing Development Environment (PDE) is currently built in Java, using custom components that make use of Java's “Swing” library, which is even more outdated now than when it was first released. An interesting project would be a prototype replacement for the PDE itself with a JavaScript-based solution that would 1) allow more people to contribute to its further development, 2) provide better support for building the UI, 3) have more visually consistent cross-platform results, and 4) potentially open up other ways to distribute the PDE. Behind the scenes the code would remain Java-based, but rebuilding the UI into something more flexible would be a worthwhile exercise. 
 * Expected Outcomes: Working prototype of a JavaScript IDE for Processing
 * Skills Required: JavaScript, Java
 * Possible Mentors: Manindra Moharana, Casey Reas
 * Difficulty: intermediate, advanced
 
-### Analytical Visualization Tools (Priority)
+### + Analytical Visualization Tools (Priority)
 Implement a better way to understand how people use Processing. We collect stats on the number of people using Processing, what version they're on, what OS, etc. We also collect stats for what people have installed so that we know where to put our efforts for Libraries, Modes, and Tools. At the moment, these are looked at manually (SQL on the command line) when we're trying to make decisions. But it'd be great to have a better way to share these with the community in an ongoing basis (Scratch does a [nice job](https://scratch.mit.edu/statistics/) with this), and also for us to keep an eye on how things are going.
 * Expected Outcomes: Series of scripts and web visualizations
 * Skills Required: JavaScript, HTML/CSS
 * Possible Mentors: Casey Reas
 * Difficulty: beginner tech / advanced design
 
-### Sound (High Priority)
+### + Sound (High Priority)
 The [Sound](https://github.com/processing/processing-sound) Library need to be updated to work with recent changes to OS X and Windows 10. We feel the library has the correct API, but it needs core infrastructure work to operate better.
 * Expected Outcomes: Updated full release of the Sound library
 * Skills Required: Java, JNI
 * Possible Mentors: Wilm Thoben
 * Difficulty: intermediate
 
-### Video (Priority)
+### + Video (Priority)
 The video library for Processing uses an engine built on top of [GStreamer](http://gstreamer.freedesktop.org/). During the previous years there have been different efforts to update GStreamer to more contemporary (1.x) versions, and we currently have a [2.0 beta version](https://github.com/processing/processing-video/releases/tag/r3-v2.0-beta1) of the video library that uses the most recent version of GStreamer 1.x (1.12.3) and the [gst1-java-core](https://github.com/gstreamer-java/gst1-java-core) Java-GStreamer bindings, based on this [fork](https://github.com/gohai/processing-video) from [Gottfried Haider](https://github.com/gohai). Even though this beta version of the library works on Linux, macOS, and Windows, it needs addressing [some issues](https://github.com/processing/processing-video/pull/84#issue-276600018) to become the default.
 * Expected Outcomes: Updated stable 2.0 release of the Video library
 * Skills Required: Java, GStreamer, JNA
 * Possible Mentors: Gottfried Haider, Andres Colubri
 * Difficulty: intermediate, advanced
 
-### New OpenGL Renderer (Priority)
+### + New OpenGL Renderer (Priority)
 JOGL's development [has slowed down](https://github.com/sgothel/jogl/commits/master) considerably during the last few years, so it may be a good idea to work on a [LWJGL](https://www.lwjgl.org/)-based renderer, even as a contributed library at first. We have created a fork of [processing-core](https://github.com/codeanticode/processing) that uses LWJGL, it runs but is is not yet completely functional, but could serve as a starting point.
 * Expected Outcomes: New library using LWJGL that can later be integrated into the core renderer
 * Skills Required: Java, OpenGL
@@ -126,51 +125,52 @@ JOGL's development [has slowed down](https://github.com/sgothel/jogl/commits/mas
 
 ## Processing for Android
 
-### Community outreach (High Priority)
+### + Community Outreach (High Priority)
 Processing for Android tries to make the programming of Android apps easier to people who are not professional Android developers, and allow everyone, including seasoned developers, to experiment with new ideas in mobile graphics and audio, interaction, use of sensor data, etc. Because of those aim, it occupies a somewhat unusual place between learning to program for mobile, more technical applications, and creative experimentation, which may make it harder for the beginner Processing users to move beyond simple apps and eventually contribute to the project, and for advanced Android developers to become more interested and incorporate it into their toolkit, and contributing to the project as well. Reaching out both communities, and everyone in between, would require an effort in different directions: improving online presence, engaging more actively with different groups of users, and showcasing projects that demonstrate the possibilities that Processing can bring to Android development. 
 * Expected Outcomes: better website and other online presence, events for users of different levels (workshops, meetups), curated list of projects 
 * Skills Required: Communication (online and face-to-face), familiarity with Processing and Android communities, event organization
 * Possible Mentors: 
 * Difficulty: beginner technical, advanced community organization
 
-### Augmented Reality (Priority)
+### + Augmented Reality (Priority)
 Google will be releasing the stable version of the [ARCore](https://developers.google.com/ar/) API in the coming months, and more generally there is a great interest in the creative applications of AR. Processing for Android currently does not have form of support for AR, and so it would very important to implement a simplified AR API in Processing allowing users to quickly create AR apps in combination with the rest of the Processing core and Android API.
 * Expected Outcomes: New AR renderer, examples, and documentation
 * Skills Required: Java, Android, ARcore
 * Possible Mentors: Sara Di Bartolomeo, Andres Colubri
 * Difficulty: Moderate
 
-### Android mode translations (Priority)
+### + Android mode translations (Priority)
 Many users around the world will benefit from a translated Android mode into their native languages. The mode has a relatively small number of text messages that would need to be translated. But this can be solved in general by implementing a new mechanism by which translations can be added to any mode
 * Expected Outcomes: System to add translations of a Processing mode
 * Skills Required: 
 * Possible Mentors:
 * Difficulty: Medium
 
-### New build toolchain
+### + New build toolchain
 The Android mode and core library build toolchain still uses Ant and Eclipse as the IDE, although Gradle build files are also provided as an alternative. Some steps (such as updating dependencies, creating Maven artifacts) need to be performed manually. Updating this legacy build chain would help maintenance and incorporating new contributors.
 * Expected Outcomes: Updated and streamlined build toolchain
 * Skills Required: Gradle, Java, Android library development
 * Possible Mentors: Andres Colubri
 * Difficulty: Moderate
 
-### Android Debugger
+### + Android Debugger
 The integrated debugger is available only in the Java mode, but would be as useful in the Android mode as well. 
 * Expected Outcomes: Integrated debugger for Android mode
 * Skills Required: Advanced Android development
 * Possible Mentors:
 * Difficulty: High
 
+
 ## Processing Python
 
-### Native Python and Processing (Priority)
+### + Native Python and Processing (Priority)
 We have started work on a native (C Python) version of Processing. While it doesn't have the advantage of library support that we get from the current Jython-based implementation, it opens up other ways to extend Processing with Python's syntax, features (numpy, scipy), and considerable base of support. This work was started by Abhik Pal during Summer of Code 2017 as [p5py](https://p5py.github.io/) as we hope to make additional progress in this exciting work in 2017.
 * Expected Outcomes: Updated package and documentation
 * Skills Required: Python
 * Possible Mentors: Manindra Moharana
 * Difficulty: advanced
 
-### Python Mode with Processing.py
+### + Python Mode with Processing.py
 [Python Mode for Processing](http://py.processing.org/) allows you to write Processing sketches using the Python programming language.  We are looking for help with [the implementation of Python Mode](https://github.com/jdf/processing.py) and [its documentation](https://github.com/kazimuth/processing-py-site).
 
 # Ongoing Projects
