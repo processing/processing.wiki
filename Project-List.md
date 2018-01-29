@@ -150,7 +150,7 @@ Processing for Android tries to make the programming of Android apps easier to p
 * Expected Outcomes: better website and other online presence, events for users of different levels (workshops, meetups), curated list of projects 
 * Skills Required: Communication (online and face-to-face), familiarity with Processing and Android communities, event organization
 * Possible Mentors: 
-* Difficulty: Low in Tech, High in community organization
+* Difficulty: beginner technical, advanced community organization
 
 ### Augmented Reality (Priority)
 Google will be releasing the stable version of the [ARCore](https://developers.google.com/ar/) API in the coming months, and more generally there is a great interest in the creative applications of AR. Processing for Android currently does not have form of support for AR, and so it would very important to implement a simplified AR API in Processing allowing users to quickly create AR apps in combination with the rest of the Processing core and Android API.
