@@ -31,14 +31,14 @@ To get a sense of the kinds of project we work on via GSOC, take a look at these
 This project would involve extending the 3D API by implementing missing primitives in p5.js WebGL mode, including a subset of [point](https://github.com/processing/p5.js/issues/2184), [arc](https://github.com/processing/p5.js/issues/2181), [image](https://github.com/processing/p5.js/issues/2182), [text](https://github.com/processing/p5.js/issues/2183), [bezierVertex](https://github.com/processing/p5.js/issues/2185), [curveVertex](https://github.com/processing/p5.js/issues/2186), and [quadraticVertex](https://github.com/processing/p5.js/issues/2187). In addition to implementing the code functionality, a successful project would also address documentation, updated examples, and unit tests.
 You can learn more about the current WebGl architecture [here](https://github.com/processing/p5.js/wiki/WebGL-Module-Architecture) and see all open issues [here](https://github.com/processing/p5.js/issues?utf8=%E2%9C%93&q=is%3Aissue%20is%3Aopen%20webgl).
 * Expected Outcomes: Implementation of additional WebGL primitives, updated documentation and tests
-* Skills Required: Experience with WebGL or GL programming, familiarity with Github or version control
+* Skills Required: JavaScript, experience with WebGL or GL programming, familiarity with Github or version control
 * Possible Mentors: Kate Hollenbach, Stalgia Grigg
 * Difficulty: intermediate, advanced
 
 ### + Testing and updating mobile functionality
 We have a set of mobile functionality including use of touch interaction and accelerometer. These functions need to first be tested across mobile devices and platforms and issues opened for unsupported functionality. Then these issues can be addressed, along with some known ones, including: [accelerationXYZ problems on Android](https://github.com/processing/p5.js/issues/2218), [<Select> elements not responsive on some browsers](https://github.com/processing/p5.js/issues/1875), [mousePressed and touchStarted broken in chrome mobile](https://github.com/processing/p5.js/issues/1815), and [missing cross browser support for deviceMoved() and deviceTurned()](https://github.com/processing/p5.js/issues/1282). Reference documentation could be updated to reflect technical hardware and browsers limitations for this functionality as well. Finally, the examples in the [reference](https://p5js.org/reference/) and under "Mobile" on the [examples page](https://p5js.org/examples/) need testing and possible updating.
 * Expected Outcomes: Mobile functionality tested and improved, issues logged, documentation and examples updated
-* Skills Required: Familiarity with Github or version control, basic programming knowledge, experience working with mobile development
+* Skills Required: Familiarity with Github or version control, basic JavaScript knowledge, experience working with mobile development
 * Possible Mentors: Kate Hollenbach, Lauren McCarthy
 * Difficulty: beginner, intermediate, advanced
 
