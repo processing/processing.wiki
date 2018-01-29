@@ -170,8 +170,6 @@ We have started work on a native (C Python) version of Processing. While it does
 * Possible Mentors: Manindra Moharana
 * Difficulty: advanced
 
-### + Python Mode with Processing.py
-[Python Mode for Processing](http://py.processing.org/) allows you to write Processing sketches using the Python programming language.  We are looking for help with [the implementation of Python Mode](https://github.com/jdf/processing.py) and [its documentation](https://github.com/kazimuth/processing-py-site).
 
 # Ongoing Projects
 
@@ -201,4 +199,9 @@ There are a number of smaller projects that could be handled by someone who does
 * Improve SDK updater, so it properly shows download and installation progress, and also it's able to apply patches.
 * Incorporate support for the kotlin language, which is very popular among Android developers.
 * Video/Media library for Processing Android? This would probably wrap the [media engine](http://developer.android.com/reference/android/media/package-summary.html) and [player](http://developer.android.com/reference/android/media/MediaPlayer.html) already available in Android. A former GSoC student developed a [video library](https://github.com/omerjerk/processing-video-android) for the Android mode, supports video playback and camera capture through OpenGL textures for good performance. Perhaps it can be continued/expanded. 
+
+## Processing.py
+
+### + Python Mode with Processing.py
+[Python Mode for Processing](http://py.processing.org/) allows you to write Processing sketches using the Python programming language.  We are looking for help with [the implementation of Python Mode](https://github.com/jdf/processing.py) and [its documentation](https://github.com/kazimuth/processing-py-site).
 
