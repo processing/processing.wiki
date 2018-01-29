@@ -78,12 +78,11 @@ Decouple p5.sound from p5.js
 * Difficulty: intermediate
 
 ### + Library Development
-* Is there something you think p5.js should do, but it currently doesn't?  p5.js can be extended through [add-ons](https://p5js.org/libraries/) and we're always looking for contributions. Past GSoC library projects include [extending p5 to work with maps](https://github.com/cvalenzuela/Mappa) and [interacting with  other microprocessors from within the browser](https://github.com/sarahgp/p5bots).
-* Expected Outcomes:
-   * A github repository with library code, examples, and documentation. 
+Is there something you think p5.js should do, but it currently doesn't?  p5.js can be extended through [add-ons](https://p5js.org/libraries/) and we're always looking for contributions. Past GSoC library projects include [extending p5 to work with maps](https://github.com/cvalenzuela/Mappa) and [interacting with  other microprocessors from within the browser](https://github.com/sarahgp/p5bots). More information on how to create addon libraries [here](https://github.com/processing/p5.js/wiki/Libraries)
+* Expected Outcomes: A github repository with library code, examples, and documentation. 
 * Skills Required: JavaScript, HTML, CSS, Github
 * Possible Mentors: Daniel Shiffman
-* Difficulty: Intermediate
+* Difficulty: intermediate
 
 ## Processing
 
@@ -132,15 +131,13 @@ The initial experience of using Processing should be improved. We have 100s of e
 * Difficulty: beginner, intermediate
 
 ### + Library Development
-* Is there something you think Processing should do, but it currently doesn't?  Processing can be extended through [libraries](https://processing.org/reference/libraries/) and we're always looking for contributions.  Instructions for building libraries are here on the [GitHub wiki](https://github.com/processing/processing/wiki). Past GSoC library projects include an [Image Processing Library to Ease Differentiation of Colors for People with Colorblindness](https://medium.com/@ProcessingOrg/image-processing-library-to-ease-differentiation-of-colors-for-people-with-colorblindness-cc550f0670e0) and [Kinect v2 Processing library for Windows](http://codigogenerativo.com/kinectpv2/).
+Is there something you think Processing should do, but it currently doesn't?  Processing can be extended through [libraries](https://processing.org/reference/libraries/) and we're always looking for contributions.  Instructions for building libraries are here on the [GitHub wiki](https://github.com/processing/processing/wiki). Past GSoC library projects include an [Image Processing Library to Ease Differentiation of Colors for People with Colorblindness](https://medium.com/@ProcessingOrg/image-processing-library-to-ease-differentiation-of-colors-for-people-with-colorblindness-cc550f0670e0) and [Kinect v2 Processing library for Windows](http://codigogenerativo.com/kinectpv2/).
 * Expected Outcomes:
    * A github repository with library code, examples, and documentation.
    * Packaging and release of library via the Processing contributions manager 
 * Skills Required: Java Development
 * Possible Mentors: Daniel Shiffman
-* Difficulty: Intermediate
-
-* Is there something you think Processing should do, but it currently doesn't?  Processing can be extended through [Libraries](http://processing.org/reference/libraries/) and we're always looking for contributions.  
+* Difficulty: intermediate
 
 
 ## Processing for Android
