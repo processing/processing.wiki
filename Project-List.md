@@ -121,55 +121,49 @@ Studying and improving p5.js community management, with a focus on project and c
 
 The desktop version of Processing had ~250,000 unique users. Daily, there are 25-30,000 people who make use of the PDE. We want to improve the experience those people have with the software, and need far more people than just the tiny team of contributors.
 
-### Development Environment: User Experience Features
-* The initial experience of using Processing could be improved. We have 100s of examples, and a better way to get people started with the PDE would be to introduce more of them, along with the tutorials, as part of the initial experience with the PDE. This work might also include improving or expanding upon the tutorials as well.
+### Development Environment: Beginner/New User Experience Features
+* The initial experience of using Processing should be improved. We have 100s of examples, and a better way to get people started with the PDE would be to introduce more of them, along with the tutorials, as part of the initial experience with the PDE. This work might also include improving or expanding upon the tutorials as well.
 * Expected Outcomes:
 * Skills Required:
 * Possible Mentors:
 * Difficulty:
 
-### Development Environment: JavaScript Prototype
+### Development Environment: JavaScript Prototype (Priority)
 The Processing Development Environment (PDE) is currently built in Java, using custom components that make use of Java's “Swing” library, which is even more outdated now than when it was first released. An interesting project would be a prototype replacement for the PDE itself with a JavaScript-based solution that would 1) allow more people to contribute to its further development, 2) provide better support for building the UI, 3) have more visually consistent cross-platform results, and 4) potentially open up other ways to distribute the PDE. Behind the scenes the code would remain Java-based, but rebuilding the UI into something more flexible would be a worthwhile exercise. 
-* Expected Outcomes:
+* Expected Outcomes: Working prototype of a JavaScript IDE for Processing
 * Skills Required:
-* Possible Mentors:
-* Difficulty:
+* Possible Mentors: 
+* Difficulty: High
 
-### Analytical Visualization Tools
+### Analytical Visualization Tools (Priority)
 Implement a better way to understand how people use Processing. We collect stats on the number of people using Processing, what version they're on, what OS, etc. We also collect stats for what people have installed so that we know where to put our efforts for Libraries, Modes, and Tools. At the moment, these are looked at manually (SQL on the command line) when we're trying to make decisions. But it'd be great to have a better way to share these with the community in an ongoing basis (Scratch does a [nice job](https://scratch.mit.edu/statistics/) with this), and also for us to keep an eye on how things are going.
-* Expected Outcomes:
-* Skills Required:
-* Possible Mentors:
-* Difficulty:
+* Expected Outcomes: Series of scripts and web visualizations
+* Skills Required: JavaScript, HTML/CSS
+* Possible Mentors: Casey Reas
+* Difficulty: Low Tech / High Design
 
-### Sound
+### Sound (High Priority)
 We could really use more cross-platform help with the [Sound](https://github.com/processing/processing-sound) Library.
-* Expected Outcomes:
-* Skills Required:
-* Possible Mentors:
-* Difficulty: 
+* Expected Outcomes: Updated full release of the Sound library
+* Skills Required: Java, JNI
+* Possible Mentors: Wilm Thoben
+* Difficulty: Moderate
 
-### Video
+### Video (Priority)
 * The video library for Processing uses an engine built on top of [GStreamer](http://gstreamer.freedesktop.org/). During the previous years there have been different efforts to update GStreamer to more contemporary (1.x) versions, and we currently have a [2.0 beta version](https://github.com/processing/processing-video/releases/tag/r3-v2.0-beta1) of the video library that uses the most recent version of GStreamer 1.x (1.12.3) and the [gst1-java-core](https://github.com/gstreamer-java/gst1-java-core) Java-GStreamer bindings, based on this [fork](https://github.com/gohai/processing-video) from [Gottfried Haider](https://github.com/gohai). Even though this beta version of the library works on Linux, macOS, and Windows, it needs addressing [some issues](https://github.com/processing/processing-video/pull/84#issue-276600018) to become the default.
-* Expected Outcomes:
-* Skills Required:
-* Possible Mentors:
-* Difficulty:
+* Expected Outcomes: Updated full release of the Video library
+* Skills Required: Java, GStreamer
+* Possible Mentors: Gottfried Haider, Andres Colubri
+* Difficulty: Moderate
 
-### Processing for Android
-* Community outreach: right now the project is managed in a very centralized way, we could do much better in terms of reaching out the communities of Android developers, coders/artists, and in general anybody who may be interested in programming their mobile devices. This would involve improving the website and documentation to facilitate contributions, write more introductory tutorials in several formats (website, video, instructables), etc. Open to suggestions here! 
-* Clean-up the build toolchain, at this moment it still uses Ant, although Gradle build file are also included, and includes a number of manual steps (updating dependencies, etc).
-* Translation of the Android mode into different languages, which is also part of the previous item.
-* Implement line-by-line debugger, like in the Java mode.
-* Improve SDK updater, so it properly shows download and installation progress, and also it's able to apply patches.
-* Create maven artifact so the processing-core library can be imported into gradle/Android Studio projects from JCentral 
-* An Augmented Reality (AR) renderer based on [ARCore](https://developers.google.com/ar/).
-* We have incorporated support for [live wallpapers](http://android.processing.org/tutorials/wallpapers/index.html), [watch faces](http://android.processing.org/tutorials/watchfaces/index.html), and [VR (Cardboard/Daydream)](http://android.processing.org/tutorials/vr_intro/index.html) in the latest versions of the Android mode. It would be great to see original applications of these new app types on the Android platform. 
-* Improving stroke rendering in P2D, right now is ridiculously slow due the [highly unoptimized code](https://github.com/processing/processing-android/blob/master/core/src/processing/opengl/PGraphicsOpenGL.java#L11684) for stroke tessellation. User [hazmatsuitor](https://github.com/hazmatsuitor) has contributed [a new 2D renderer] that seems to be a good solution to this problem, and would work both for java and android modes. However, it is still [not complete enough](https://github.com/processing/processing/issues/5256#issuecomment-357732566) to be the new default P2D, so help to finish this new renderer would be welcome!
-* Video/Media library for Processing Android? This would probably wrap the [media engine](http://developer.android.com/reference/android/media/package-summary.html) and [player](http://developer.android.com/reference/android/media/MediaPlayer.html) already available in Android. A former GSoC student developed a [video library](https://github.com/omerjerk/processing-video-android) for the Android mode, supports video playback and camera capture through OpenGL textures for good performance. Perhaps it can be continued/expanded. 
+### New OpenGL Renderer (Priority)
+JOGL's development [has slowed down](https://github.com/sgothel/jogl/commits/master) considerably during the last few years, so it may be a good idea to work on a [LWJGL](https://www.lwjgl.org/)-based renderer, even as a contributed library at first. I have created a fork of [processing-core](https://github.com/codeanticode/processing) that uses LWJGL, runs but is is not yet completely functional, but could serve as a starting point.
+* Expected Outcomes: New library using LWJGL that can later be integrated into the core renderer
+* Skills Required: Java, OpenGL
+* Possible Mentors: Andres Colubri
+* Difficulty: High
 
-### OpenGL 
-* JOGL's development [has slowed down](https://github.com/sgothel/jogl/commits/master) considerably during the last few years, so it may be a good idea to work on a [LWJGL](https://www.lwjgl.org/)-based renderer, even as a contributed library at first. I have created a fork of [processing-core](https://github.com/codeanticode/processing) that uses LWJGL, runs but is is not yet completely functional, but could serve as a starting point.
+### OpenGL Ideas
 * Right now, editing of GLSL shaders is not supported by the PDE. An external tool allowing to code shaders side by side with the sketch code could be very useful and cool.
 * Central repository of shaders, probably connected somehow with the editor. Also, an advanced shader tutorial following the introductory one [here](http://processing.org/tutorials/pshader/) is also needed.
 * A library for advanced shaders (lighting, geometry, tessellation), that handles the low-level stuff. Right now it is possible to create geometry or tessellation shaders by using the [GL3/GL4 API](https://github.com/codeanticode/pshader-experiments/blob/master/TerrainTess/GL4Shader.pde), but would be nice if that could be handled automatically by this hypothetical library. Also integration with the repository suggested above would be neat.
@@ -186,6 +180,20 @@ We could really use more cross-platform help with the [Sound](https://github.com
     
 ### Smaller, Isolated Projects and Fixes
 There are a number of smaller projects that could be handled by someone who doesn't necessarily want to dive all the way in to the code. Often these are isolated things that we've just never had the time to get around to. We track many of these with the [help label](https://github.com/processing/processing/issues?q=is%3Aopen+is%3Aissue+label%3Ahelp). Please help!
+
+
+## Processing for Android
+
+* Community outreach: right now the project is managed in a very centralized way, we could do much better in terms of reaching out the communities of Android developers, coders/artists, and in general anybody who may be interested in programming their mobile devices. This would involve improving the website and documentation to facilitate contributions, write more introductory tutorials in several formats (website, video, instructables), etc. Open to suggestions here! 
+* Clean-up the build toolchain, at this moment it still uses Ant, although Gradle build file are also included, and includes a number of manual steps (updating dependencies, etc).
+* Translation of the Android mode into different languages, which is also part of the previous item.
+* Implement line-by-line debugger, like in the Java mode.
+* Improve SDK updater, so it properly shows download and installation progress, and also it's able to apply patches.
+* Create maven artifact so the processing-core library can be imported into gradle/Android Studio projects from JCentral 
+* An Augmented Reality (AR) renderer based on [ARCore](https://developers.google.com/ar/).
+* We have incorporated support for [live wallpapers](http://android.processing.org/tutorials/wallpapers/index.html), [watch faces](http://android.processing.org/tutorials/watchfaces/index.html), and [VR (Cardboard/Daydream)](http://android.processing.org/tutorials/vr_intro/index.html) in the latest versions of the Android mode. It would be great to see original applications of these new app types on the Android platform. 
+* Improving stroke rendering in P2D, right now is ridiculously slow due the [highly unoptimized code](https://github.com/processing/processing-android/blob/master/core/src/processing/opengl/PGraphicsOpenGL.java#L11684) for stroke tessellation. User [hazmatsuitor](https://github.com/hazmatsuitor) has contributed [a new 2D renderer] that seems to be a good solution to this problem, and would work both for java and android modes. However, it is still [not complete enough](https://github.com/processing/processing/issues/5256#issuecomment-357732566) to be the new default P2D, so help to finish this new renderer would be welcome!
+* Video/Media library for Processing Android? This would probably wrap the [media engine](http://developer.android.com/reference/android/media/package-summary.html) and [player](http://developer.android.com/reference/android/media/MediaPlayer.html) already available in Android. A former GSoC student developed a [video library](https://github.com/omerjerk/processing-video-android) for the Android mode, supports video playback and camera capture through OpenGL textures for good performance. Perhaps it can be continued/expanded. 
 
 ## Python
 
