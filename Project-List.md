@@ -10,7 +10,7 @@ In addition to this list, we are track specific bugs and enhancements via github
 
 In particular, you might take a look through all of the [issues tagged enhancement](https://github.com/processing/processing/issues?labels=enhancement&page=1&state=open) as well as those [tagged help](https://github.com/processing/processing/issues?q=is%3Aopen+is%3Aissue+label%3Ahelp) in any of our repos.
 
-## Summer 2018
+# Summer 2018
 The Processing Foundation works each summer with students who are interested in contributing to open source. From 2011 through 2015 we participated in Google Summer of Code.  In 2016, we ran an internship program through [ITP](http://itp.nyu.edu) at New York University.  Last year we participated in [GSoC](https://summerofcode.withgoogle.com/) as well as [Rails Girls Summer of Code](https://teams.railsgirlssummerofcode.org/). We are in the process of applying for GSoC 2018 and will post updates here if we are accepted.
 
 ### Apply!
@@ -23,11 +23,11 @@ To get a sense of the kinds of project we work on via GSOC, take a look at these
 * [GSOC 2014](http://shiffman.net/2014/11/01/gsoc-2014/)
 * [GSOC 2013](http://shiffman.net/2013/09/24/gsoc/)
 
-## p5.js
+# p5.js
 
 [p5.js](http://p5js.org) is a JavaScript library that starts with the original goal of Processing, to make coding accessible for artists, designers, educators, beginners, and reinterprets this for today's web. Using the original metaphor of a software sketchbook, p5.js has a full set of drawing functionality. However, you’re not limited to your drawing canvas, you can think of your whole browser page as your sketch! p5.js has addon libraries that make it easy to interact with other HTML5 objects, including text, input, video, webcam, and sound. p5.js is a new interpretation of Processing, not an emulation or port, and it is in active development.
 
-### Improving p5.js WebGL/3D functionality
+## Improving p5.js WebGL/3D functionality
 This project would involve extending the 3D API by implementing missing primitives in p5.js WebGL mode, including a subset of [point](https://github.com/processing/p5.js/issues/2184), [arc](https://github.com/processing/p5.js/issues/2181), [image](https://github.com/processing/p5.js/issues/2182), [text](https://github.com/processing/p5.js/issues/2183), [bezierVertex](https://github.com/processing/p5.js/issues/2185), [curveVertex](https://github.com/processing/p5.js/issues/2186), and [quadraticVertex](https://github.com/processing/p5.js/issues/2187). In addition to implementing the code functionality, a successful project would also address documentation, updated examples, and unit tests.
 You can learn more about the current WebGl architecture [here](https://github.com/processing/p5.js/wiki/WebGL-Module-Architecture) and see all open issues [here](https://github.com/processing/p5.js/issues?utf8=%E2%9C%93&q=is%3Aissue%20is%3Aopen%20webgl).
 * Expected Outcomes: Implementation of additional WebGL primitives, updated documentation and tests
@@ -35,28 +35,28 @@ You can learn more about the current WebGl architecture [here](https://github.co
 * Possible Mentors: Kate Hollenbach, Stalgia Grigg
 * Difficulty: intermediate, advanced
 
-### Testing and updating mobile functionality
+## Testing and updating mobile functionality
 We have a set of mobile functionality including use of touch interaction and accelerometer. These functions need to first be tested across mobile devices and platforms and issues opened for unsupported functionality. Then these issues can be addressed, along with some known ones, including: [accelerationXYZ problems on Android](https://github.com/processing/p5.js/issues/2218), [<Select> elements not responsive on some browsers](https://github.com/processing/p5.js/issues/1875), [mousePressed and touchStarted broken in chrome mobile](https://github.com/processing/p5.js/issues/1815), and [missing cross browser support for deviceMoved() and deviceTurned()](https://github.com/processing/p5.js/issues/1282). Reference documentation could be updated to reflect technical hardware and browsers limitations for this functionality as well. Finally, the examples in the [reference](https://p5js.org/reference/) and under "Mobile" on the [examples page](https://p5js.org/examples/) need testing and possible updating.
 * Expected Outcomes: Mobile functionality tested and improved, issues logged, documentation and examples updated
 * Skills Required: Familiarity with Github or version control, basic programming knowledge, experience working with mobile development
 * Possible Mentors: Kate Hollenbach, Lauren McCarthy
 * Difficulty: beginner, intermediate, advanced
 
-### Title
+## Title
 Improvements to file I/O methods, see [current issues](https://github.com/processing/p5.js/issues?q=is%3Aissue+is%3Aopen+label%3Aarea%3Aio)
 * Expected Outcomes:
 * Skills Required:
 * Possible Mentors:
 * Difficulty:
 
-### Creating an addon library
+## Creating an addon library
 Creating an [addon library](https://github.com/processing/p5.js/wiki/Libraries) for other functionality that could be integrated with p5.js. (Ex: OSC, local storage, database)
 * Expected Outcomes:
 * Skills Required:
 * Possible Mentors:
 * Difficulty:
 
-### Utilize the Audio Worklet in [p5.Sound](https://github.com/processing/p5.js-sound/) library
+## Utilize the Audio Worklet in [p5.Sound](https://github.com/processing/p5.js-sound/) library
 [Audio Worklet](https://googlechromelabs.github.io/web-audio-samples/audio-worklet/) (now available in Chrome Beta) opens up many exciting possibilities for the Web Audio API. It allows us to process audio efficiently on the audio thread, and it will replace the deprecated ScriptProcessorNode.
 * Expected Outcomes:
   - Phase out use of the ScriptProcessorNode in favor of the Audio Worklet, with a fallback for unsupported browsers
@@ -66,7 +66,7 @@ Creating an [addon library](https://github.com/processing/p5.js/wiki/Libraries) 
 * Possible Mentors: Jason Sigal
 * Difficulty: Medium
 
-### Algorithmic Composition with [p5.Sound](https://github.com/processing/p5.js-sound/)
+## Algorithmic Composition with [p5.Sound](https://github.com/processing/p5.js-sound/)
 Build off of last summer’s GSoC work (development of p5 Synth, Effects, and p5.SoundLoop—the audio equivalent to p5’s `draw` loop) to create examples that apply concepts from Nature of Code and Processing to sound & music composition.
 * Expected Outcomes:
   - A collection of examples that can be used by educators and people with an interest in music + code
@@ -76,7 +76,7 @@ Build off of last summer’s GSoC work (development of p5 Synth, Effects, and p5
 * Possible Mentors: Jason Sigal
 * Difficulty: Medium
 
-### Modularize [p5.Sound](https://github.com/processing/p5.js-sound/) library & improve infrastructure
+## Modularize [p5.Sound](https://github.com/processing/p5.js-sound/) library & improve infrastructure
 There are several issues that a GSoC student could address, with a focus on utilizing p5.sound in modern web projects and decoupling the components of the library.
 
 * Expected Outcomes:
@@ -93,21 +93,21 @@ Decouple p5.sound from p5.js
 * Difficulty: Medium
 
 
-### Title
+## Title
 Improving documentation for contributors, to make it more accessible for beginners.
 * Expected Outcomes:
 * Skills Required:
 * Possible Mentors:
 * Difficulty:
 
-### Title
+## Title
 Community outreach initiatives, especially those aimed at reaching and supporting more diverse audiences. You might read through [this guide](https://opensource.guide/building-community/) and see if there are strategies we could incorporate.
 * Expected Outcomes:
 * Skills Required:
 * Possible Mentors:
 * Difficulty:
 
-### Title
+## Title
 Studying and improving p5.js community management, with a focus on project and community growth and sustainability.
 * Expected Outcomes:
 * Skills Required:
@@ -115,7 +115,7 @@ Studying and improving p5.js community management, with a focus on project and c
 * Difficulty:
 
 
-## Processing
+# Processing
 
 The desktop version of Processing has ~250,000 unique users. Daily, there are 25-30,000 people who make use of the PDE. We want to improve the experience those people have with the software, and need far more people than just the tiny team of contributors.
 
