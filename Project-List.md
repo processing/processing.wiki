@@ -141,7 +141,7 @@ Implement a better way to understand how people use Processing. We collect stats
 * Difficulty: Basic Tech / High Design
 
 ### Sound (High Priority)
-We could really use more cross-platform help with the [Sound](https://github.com/processing/processing-sound) Library.
+The [Sound](https://github.com/processing/processing-sound) Library need to be updated to work with recent changes to OS X and Windows 10. We feel the library has the correct API, but it needs core infrastructure work to operate better.
 * Expected Outcomes: Updated full release of the Sound library
 * Skills Required: Java, JNI
 * Possible Mentors: Wilm Thoben
