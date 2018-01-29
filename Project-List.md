@@ -207,6 +207,13 @@ We have started work on a native (C Python) version of Processing. While it does
 
 # Ongoing Projects
 
+## p5.js Web Editor
+- mobile/responsive development
+- exploring/searching sketches feature
+- a few small existing tickets - i.e. public/private sketches, uploading assets from a URL, and so on
+- implementing design changes
+- make the code editor even more beginner friendly
+
 ## Processing
 
 ### OpenGL Ideas
