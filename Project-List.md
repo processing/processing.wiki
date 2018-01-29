@@ -180,46 +180,46 @@ JOGL's development [has slowed down](https://github.com/sgothel/jogl/commits/mas
 There are a number of smaller projects that could be handled by someone who doesn't necessarily want to dive all the way in to the code. Often these are isolated things that we've just never had the time to get around to. We track many of these with the [help label](https://github.com/processing/processing/issues?q=is%3Aopen+is%3Aissue+label%3Ahelp). Please help!
 
 
-# Processing for Android
+## Processing for Android
 
-## Community outreach
+### Community outreach (High Priority)
 Processing for Android tries to make the programming of Android apps easier to people who are not professional Android developers, and allow everyone, including seasoned developers, to experiment with new ideas in mobile graphics and audio, interaction, use of sensor data, etc. Because of those aim, it occupies a somewhat unusual place between learning to program for mobile, more technical applications, and creative experimentation, which may make it harder for the beginner Processing users to move beyond simple apps and eventually contribute to the project, and for advanced Android developers to become more interested and incorporate it into their toolkit, and contributing to the project as well. Reaching out both communities, and everyone in between, would require an effort in different directions: improving online presence, engaging more actively with different groups of users, and showcasing projects that demonstrate the possibilities that Processing can bring to Android development. 
 * Expected Outcomes: better website and other online presence, events for users of different levels (workshops, meetups), curated list of projects 
 * Skills Required: Communication (online and face-to-face), familiarity with Processing and Android communities, event organization
 * Possible Mentors: 
-* Difficulty: low in tech, high in community organization
+* Difficulty: Low in Tech, High in community organization
 
-## Augmented Reality
-An Augmented Reality (AR) renderer based on [ARCore](https://developers.google.com/ar/).
+### Augmented Reality (Priority)
+Google will be releasing the stable version of the [ARCore](https://developers.google.com/ar/) API in the coming months, and more generally there is a great interest in the creative applications of AR. Processing for Android currently does not have form of support for AR, and so it would very important to implement a simplified AR API in Processing allowing users to quickly create AR apps in combination with the rest of the Processing core and Android API.
 * Expected Outcomes: New AR renderer, examples, and documentation
 * Skills Required: Java, Android, ARcore
 * Possible Mentors: Sara Di Bartolomeo, Andres Colubri
-* Difficulty: intermediate
+* Difficulty: Moderate
 
-## Clean-up the build toolchain
-Clean-up the build toolchain, at this moment it still uses Ant, although Gradle build file are also included, and includes a number of manual steps (updating dependencies, etc).
-An Augmented Reality (AR) renderer based on [ARCore](https://developers.google.com/ar/).
-* Expected Outcomes: New AR renderer, examples, and documentation
-* Skills Required: Java, Android, ARcore
+### Android mode translations (Priority)
+Many users around the world will benefit from a translated Android mode into their native languages. The mode has a relatively small number of text messages that would need to be translated. But this can be solved in general by implementing a new mechanism by which translatins can be added to any mode
+* Expected Outcomes: System to add translations of a Processing mode
+* Skills Required: 
+* Possible Mentors:
+* Difficulty: Medium
+
+### New build toolchain
+The Android mode and core library build toolchain still uses Ant and Eclipse as the IDE, although Gradle build files are also provided as an alternative. Some steps (such as updating dependencies, creating Maven artifacts) need to be performed manually. Updating this legacy build chain would help maintenance and incorporating new contributors.
+* Expected Outcomes: Updated and streamlined build toolchain
+* Skills Required: Gradle, Java, Android library development
 * Possible Mentors: Andres Colubri
-* Difficulty: Intermediate
+* Difficulty: Moderate
 
-## Android mode translations
-Translation of the Android mode into different languages, which is also part of the previous item.
-* Expected Outcomes:
-* Skills Required:
+### Android Debugger
+The integrated debugger is available only in the Java mode, but would be as useful in the Android mode as well. 
+* Expected Outcomes: Integrated debugger for Android mode
+* Skills Required: Advanced Android development
 * Possible Mentors:
-* Difficulty:
+* Difficulty: High
 
-## Android Debugger
-Implement line-by-line debugger, like in the Java mode.
-* Expected Outcomes:
-* Skills Required:
-* Possible Mentors:
-* Difficulty:
-
-## Android Ideas
+### Android Ideas
 * Improve SDK updater, so it properly shows download and installation progress, and also it's able to apply patches.
+* Incorporate support for the kotlin language, which is very popular among Android developers.
 * Video/Media library for Processing Android? This would probably wrap the [media engine](http://developer.android.com/reference/android/media/package-summary.html) and [player](http://developer.android.com/reference/android/media/MediaPlayer.html) already available in Android. A former GSoC student developed a [video library](https://github.com/omerjerk/processing-video-android) for the Android mode, supports video playback and camera capture through OpenGL textures for good performance. Perhaps it can be continued/expanded. 
 
 # Processing Python
