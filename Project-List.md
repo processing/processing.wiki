@@ -119,7 +119,7 @@ Studying and improving p5.js community management, with a focus on project and c
 
 ## Processing
 
-Last month, the desktop version of Processing had 250,000 unique users. Daily, there are 25-30,000 people who make use of the PDE. We want to improve the experience those people have with the software, and need far more people than just the tiny team of contributors.
+The desktop version of Processing had ~250,000 unique users. Daily, there are 25-30,000 people who make use of the PDE. We want to improve the experience those people have with the software, and need far more people than just the tiny team of contributors.
 
 ### Development Environment: User Experience Features
 * The initial experience of using Processing could be improved. We have 100s of examples, and a better way to get people started with the PDE would be to introduce more of them, along with the tutorials, as part of the initial experience with the PDE. This work might also include improving or expanding upon the tutorials as well.
@@ -137,20 +137,6 @@ The Processing Development Environment (PDE) is currently built in Java, using c
 
 ### Analytical Visualization Tools
 Implement a better way to understand how people use Processing. We collect stats on the number of people using Processing, what version they're on, what OS, etc. We also collect stats for what people have installed so that we know where to put our efforts for Libraries, Modes, and Tools. At the moment, these are looked at manually (SQL on the command line) when we're trying to make decisions. But it'd be great to have a better way to share these with the community in an ongoing basis (Scratch does a [nice job](https://scratch.mit.edu/statistics/) with this), and also for us to keep an eye on how things are going.
-* Expected Outcomes:
-* Skills Required:
-* Possible Mentors:
-* Difficulty:
-
-### Python Mode with Processing.py
-[Python Mode for Processing](http://py.processing.org/) allows you to write Processing sketches using the Python programming language.  We are looking for help with [the implementation of Python Mode](https://github.com/jdf/processing.py) and [its documentation](https://github.com/kazimuth/processing-py-site).
-* Expected Outcomes:
-* Skills Required:
-* Possible Mentors:
-* Difficulty:
-
-### Native Python and Processing
-We'd love for someone to take on a native (C Python) version of Processing. While it wouldn't have the advantage of library support that we get from the current Jython-based implementation, it'd open up other ways to extend Processing with Python's syntax, features (numpy, scipy), and considerable base of support.
 * Expected Outcomes:
 * Skills Required:
 * Possible Mentors:
@@ -200,3 +186,19 @@ We could really use more cross-platform help with the [Sound](https://github.com
     
 ### Smaller, Isolated Projects and Fixes
 There are a number of smaller projects that could be handled by someone who doesn't necessarily want to dive all the way in to the code. Often these are isolated things that we've just never had the time to get around to. We track many of these with the [help label](https://github.com/processing/processing/issues?q=is%3Aopen+is%3Aissue+label%3Ahelp). Please help!
+
+## Python
+
+### Python Mode with Processing.py
+[Python Mode for Processing](http://py.processing.org/) allows you to write Processing sketches using the Python programming language.  We are looking for help with [the implementation of Python Mode](https://github.com/jdf/processing.py) and [its documentation](https://github.com/kazimuth/processing-py-site).
+* Expected Outcomes:
+* Skills Required:
+* Possible Mentors:
+* Difficulty:
+
+### Native Python and Processing
+We'd love for someone to take on a native (C Python) version of Processing. While it wouldn't have the advantage of library support that we get from the current Jython-based implementation, it'd open up other ways to extend Processing with Python's syntax, features (numpy, scipy), and considerable base of support.
+* Expected Outcomes:
+* Skills Required:
+* Possible Mentors:
+* Difficulty:
