@@ -183,11 +183,11 @@ There are a number of smaller projects that could be handled by someone who does
 ## Processing for Android
 
 ### Community outreach
-Right now the project is managed in a very centralized way, we could do much better in terms of reaching out the communities of Android developers, coders/artists, and in general anybody who may be interested in programming their mobile devices. This would involve improving the website and documentation to facilitate contributions, write more introductory tutorials in several formats (website, video, instructables), etc. Open to suggestions here! 
-* Expected Outcomes:
-* Skills Required:
-* Possible Mentors:
-* Difficulty:
+Processing for Android tries to make the programming of Android apps easier to people who are not professional Android developers, and allow everyone, including seasoned developers, to experiment with new ideas in mobile graphics and audio, interaction, use of sensor data, etc. Because of those aim, it occupies a somewhat unusual place between learning to program for mobile, more technical applications, and creative experimentation, which may make it harder for the beginner Processing users to move beyond simple apps and eventually contribute to the project, and for advanced Android developers to become more interested and incorporate it into their toolkit, and contributing to the project as well. Reaching out both communities, and everyone in between, would require an effort in different directions: improving online presence, engaging more actively with different groups of users, and showcasing projects that demonstrate the possibilities that Processing can bring to Android development. 
+* Expected Outcomes: better website and other online presence, events for users of different levels (workshops, meetups), curated list of projects 
+* Skills Required: Communication (online and face-to-face), familiarity with Processing and Android communities, event organization
+* Possible Mentors: 
+* Difficulty: Low in Tech, High in Community organization and outreach
 
 ### Augmented Reality
 An Augmented Reality (AR) renderer based on [ARCore](https://developers.google.com/ar/).
