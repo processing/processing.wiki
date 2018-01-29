@@ -64,7 +64,7 @@ Creating an [addon library](https://github.com/processing/p5.js/wiki/Libraries) 
   - Library is more efficient and reliable
 * Skills Required: Audio / Digital Signal Processing, JavaScript
 * Possible Mentors: Jason Sigal
-* Difficulty: Medium
+* Difficulty: intermediate
 
 ## Algorithmic Composition with [p5.Sound](https://github.com/processing/p5.js-sound/)
 Build off of last summer’s GSoC work (development of p5 Synth, Effects, and p5.SoundLoop—the audio equivalent to p5’s `draw` loop) to create examples that apply concepts from Nature of Code and Processing to sound & music composition.
@@ -74,7 +74,7 @@ Build off of last summer’s GSoC work (development of p5 Synth, Effects, and p5
   - Refinements to the p5.sound library that make such examples possible
 * Skills Required: Interest in music + algorithms, JavaScript
 * Possible Mentors: Jason Sigal
-* Difficulty: Medium
+* Difficulty: intermediate
 
 ## Modularize [p5.Sound](https://github.com/processing/p5.js-sound/) library & improve infrastructure
 There are several issues that a GSoC student could address, with a focus on utilizing p5.sound in modern web projects and decoupling the components of the library.
@@ -90,7 +90,7 @@ Decouple p5.sound from p5.js
   - Resolve `.value` deprecation notice (#[233](https://github.com/processing/p5.js-sound/issues/233))
 * Skills Required: JavaScript
 * Possible Mentors: Jason Sigal
-* Difficulty: Medium
+* Difficulty: intermediate
 
 
 ## Title
@@ -133,103 +133,103 @@ The Processing Development Environment (PDE) is currently built in Java, using c
 * Possible Mentors: Manindra Moharana, Casey Reas
 * Difficulty: Intermediate, High
 
-### Analytical Visualization Tools (Priority)
+## Analytical Visualization Tools (Priority)
 Implement a better way to understand how people use Processing. We collect stats on the number of people using Processing, what version they're on, what OS, etc. We also collect stats for what people have installed so that we know where to put our efforts for Libraries, Modes, and Tools. At the moment, these are looked at manually (SQL on the command line) when we're trying to make decisions. But it'd be great to have a better way to share these with the community in an ongoing basis (Scratch does a [nice job](https://scratch.mit.edu/statistics/) with this), and also for us to keep an eye on how things are going.
 * Expected Outcomes: Series of scripts and web visualizations
 * Skills Required: JavaScript, HTML/CSS
 * Possible Mentors: Casey Reas
 * Difficulty: Basic Tech / High Design
 
-### Sound (High Priority)
+## Sound (High Priority)
 The [Sound](https://github.com/processing/processing-sound) Library need to be updated to work with recent changes to OS X and Windows 10. We feel the library has the correct API, but it needs core infrastructure work to operate better.
 * Expected Outcomes: Updated full release of the Sound library
 * Skills Required: Java, JNI
 * Possible Mentors: Wilm Thoben
-* Difficulty: Moderate
+* Difficulty: Intermediate
 
-### Video (Priority)
+## Video (Priority)
 The video library for Processing uses an engine built on top of [GStreamer](http://gstreamer.freedesktop.org/). During the previous years there have been different efforts to update GStreamer to more contemporary (1.x) versions, and we currently have a [2.0 beta version](https://github.com/processing/processing-video/releases/tag/r3-v2.0-beta1) of the video library that uses the most recent version of GStreamer 1.x (1.12.3) and the [gst1-java-core](https://github.com/gstreamer-java/gst1-java-core) Java-GStreamer bindings, based on this [fork](https://github.com/gohai/processing-video) from [Gottfried Haider](https://github.com/gohai). Even though this beta version of the library works on Linux, macOS, and Windows, it needs addressing [some issues](https://github.com/processing/processing-video/pull/84#issue-276600018) to become the default.
 * Expected Outcomes: Updated stable 2.0 release of the Video library
 * Skills Required: Java, GStreamer, JNA
 * Possible Mentors: Gottfried Haider, Andres Colubri
-* Difficulty: Moderate, High
+* Difficulty: intermediate, advanced
 
-### New OpenGL Renderer (Priority)
+## New OpenGL Renderer (Priority)
 JOGL's development [has slowed down](https://github.com/sgothel/jogl/commits/master) considerably during the last few years, so it may be a good idea to work on a [LWJGL](https://www.lwjgl.org/)-based renderer, even as a contributed library at first. We have created a fork of [processing-core](https://github.com/codeanticode/processing) that uses LWJGL, it runs but is is not yet completely functional, but could serve as a starting point.
 * Expected Outcomes: New library using LWJGL that can later be integrated into the core renderer
 * Skills Required: Java, OpenGL
 * Possible Mentors: Andres Colubri
-* Difficulty: High
+* Difficulty: advanced
 
-### OpenGL Ideas
+## OpenGL Ideas
 * Right now, editing of GLSL shaders is not supported by the PDE. An external tool allowing to code shaders side by side with the sketch code could be very useful and cool.
 * Central repository of shaders, ideally linked with the editor. We could also incorporate support for a shader interoperability spec, such as the [Interactive Shader Format](https://www.interactiveshaderformat.com/), which would allow Processing users to share shaders with other applications for creation of interactive graphics. 
 * An advanced shader tutorial following the introductory one [here](http://processing.org/tutorials/pshader/) is needed.
 * A library for advanced shaders (lighting, geometry, tessellation), that handles the low-level stuff. Right now it is possible to create geometry or tessellation shaders by using the [GL3/GL4 API](https://github.com/codeanticode/pshader-experiments/blob/master/TerrainTess/GL4Shader.pde), but would be nice if that could be handled automatically by this hypothetical library. Also integration with the repository suggested above would be neat.
 * A library to do calculations on the GPU using the OpenCL API. This library could work in coordination with the OpenGL renderers to allow handling large particles systems, very complex dynamic meshes, etc. A prototype OpenCL library for an early Processing 2.0 alpha release, which implemented traer.physics solvers with OpenCL kernels, is available [here](https://code.google.com/p/clphysics/).
 
-### Libraries
+## Libraries
 * Is there something you think Processing should do, but it currently doesn't?  Processing can be extended through [Libraries](http://processing.org/reference/libraries/) and we're always looking for contributions.  Instructions for building libraries are here on the [GitHub wiki](https://github.com/processing/processing/wiki).
 * The libraries that allow Processing to communicate with the MS Kinect could use work and updating. See: includes [openkinect](https://github.com/shiffman/OpenKinect-for-Processing).
 * The [Toxiclibs](https://github.com/shiffman/toxiclibs) has been updated for Processing 3, but there is work that could be done to fix bugs, improve documentation and examples, and keep aligned with [toxiclibs.js](http://haptic-data.com/toxiclibsjs/).
 
-### Tools for the Processing Development Environment (PDE)
+## Tools for the Processing Development Environment (PDE)
 * There's an [extensive list of potential tools](https://github.com/processing/processing/wiki/Tool-Ideas) on the Processing Wiki that are waiting to be programmed. Instructions for building tools are here on the [GitHub wiki](https://github.com/processing/processing/wiki/Tool-Overview).
     
-### Smaller, Isolated Projects and Fixes
+## Smaller, Isolated Projects and Fixes
 There are a number of smaller projects that could be handled by someone who doesn't necessarily want to dive all the way in to the code. Often these are isolated things that we've just never had the time to get around to. We track many of these with the [help label](https://github.com/processing/processing/issues?q=is%3Aopen+is%3Aissue+label%3Ahelp). Please help!
 
 
-## Processing for Android
+# Processing for Android
 
-### Community outreach
+## Community outreach
 Processing for Android tries to make the programming of Android apps easier to people who are not professional Android developers, and allow everyone, including seasoned developers, to experiment with new ideas in mobile graphics and audio, interaction, use of sensor data, etc. Because of those aim, it occupies a somewhat unusual place between learning to program for mobile, more technical applications, and creative experimentation, which may make it harder for the beginner Processing users to move beyond simple apps and eventually contribute to the project, and for advanced Android developers to become more interested and incorporate it into their toolkit, and contributing to the project as well. Reaching out both communities, and everyone in between, would require an effort in different directions: improving online presence, engaging more actively with different groups of users, and showcasing projects that demonstrate the possibilities that Processing can bring to Android development. 
 * Expected Outcomes: better website and other online presence, events for users of different levels (workshops, meetups), curated list of projects 
 * Skills Required: Communication (online and face-to-face), familiarity with Processing and Android communities, event organization
 * Possible Mentors: 
-* Difficulty: Low in Tech, High in community organization
+* Difficulty: low in tech, high in community organization
 
-### Augmented Reality
+## Augmented Reality
 An Augmented Reality (AR) renderer based on [ARCore](https://developers.google.com/ar/).
 * Expected Outcomes: New AR renderer, examples, and documentation
 * Skills Required: Java, Android, ARcore
 * Possible Mentors: Sara Di Bartolomeo, Andres Colubri
-* Difficulty: Moderate
+* Difficulty: intermediate
 
-### Clean-up the build toolchain
+## Clean-up the build toolchain
 Clean-up the build toolchain, at this moment it still uses Ant, although Gradle build file are also included, and includes a number of manual steps (updating dependencies, etc).
 An Augmented Reality (AR) renderer based on [ARCore](https://developers.google.com/ar/).
 * Expected Outcomes: New AR renderer, examples, and documentation
 * Skills Required: Java, Android, ARcore
 * Possible Mentors: Andres Colubri
-* Difficulty: Moderate
+* Difficulty: Intermediate
 
-### Android mode translations
+## Android mode translations
 * Translation of the Android mode into different languages, which is also part of the previous item.
 * Expected Outcomes:
 * Skills Required:
 * Possible Mentors:
 * Difficulty:
 
-### Android Debugger
+## Android Debugger
 * Implement line-by-line debugger, like in the Java mode.
 * Expected Outcomes:
 * Skills Required:
 * Possible Mentors:
 * Difficulty:
 
-### Android Ideas
+## Android Ideas
 * Improve SDK updater, so it properly shows download and installation progress, and also it's able to apply patches.
 * Video/Media library for Processing Android? This would probably wrap the [media engine](http://developer.android.com/reference/android/media/package-summary.html) and [player](http://developer.android.com/reference/android/media/MediaPlayer.html) already available in Android. A former GSoC student developed a [video library](https://github.com/omerjerk/processing-video-android) for the Android mode, supports video playback and camera capture through OpenGL textures for good performance. Perhaps it can be continued/expanded. 
 
-## Python
+# Processing Python
 
-### Native Python and Processing (Priority)
+## Native Python and Processing (Priority)
 We have started work on a native (C Python) version of Processing. While it doesn't have the advantage of library support that we get from the current Jython-based implementation, it opens up other ways to extend Processing with Python's syntax, features (numpy, scipy), and considerable base of support. This work was started by Abhik Pal during Summer of Code 2017 as [p5py](https://p5py.github.io/) as we hope to make additional progress in this exciting work in 2017.
 * Expected Outcomes: Updated package and documentation
 * Skills Required: Python
 * Possible Mentors: Manindra Moharana
-* Difficulty: High
+* Difficulty: advanced
 
-### Python Mode with Processing.py
+## Python Mode with Processing.py
 [Python Mode for Processing](http://py.processing.org/) allows you to write Processing sketches using the Python programming language.  We are looking for help with [the implementation of Python Mode](https://github.com/jdf/processing.py) and [its documentation](https://github.com/kazimuth/processing-py-site).
