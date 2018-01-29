@@ -199,7 +199,7 @@ The integrated debugger is available only in the Java mode, but would be as usef
 
 ### + Native Python and Processing (Priority)
 We have started work on a native (C Python) version of Processing. While it doesn't have the advantage of library support that we get from the current Jython-based implementation, it opens up other ways to extend Processing with Python's syntax, features (numpy, scipy), and considerable base of support. This work was started by Abhik Pal during Summer of Code 2017 as [p5py](https://p5py.github.io/). We hope to make additional progress in this exciting work in 2018.
-* Expected Outcomes: Better parity with Processing api, Performance improvements and optimizations especially on Mac/Linux, code examples and documentation
+* Expected Outcomes: Add missing features to bring it on par with Processing(Java) api, performance improvements and optimizations especially on Mac/Linux, code examples and documentation
 * Skills Required: Python
 * Possible Mentors: Manindra Moharana
 * Difficulty: advanced
