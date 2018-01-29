@@ -120,7 +120,7 @@ Studying and improving p5.js community management, with a focus on project and c
 The desktop version of Processing has ~250,000 unique users. Daily, there are 25-30,000 people who make use of the PDE. We want to improve the experience those people have with the software, and need far more people than just the tiny team of contributors.
 
 ### Development Environment: Beginner/New User Experience Features
-* The initial experience of using Processing should be improved. We have 100s of examples, and a better way to get people started with the PDE would be to introduce more of them, along with the tutorials, as part of the initial experience with the PDE. This work might also include improving or expanding upon the tutorials as well.
+The initial experience of using Processing should be improved. We have 100s of examples, and a better way to get people started with the PDE would be to introduce more of them, along with the tutorials, as part of the initial experience with the PDE. This work might also include improving or expanding upon the tutorials as well.
 * Expected Outcomes: Variable; maybe a set of loading screens, documentation built-in to the editor, a set of new Tools to guide beginners
 * Skills Required: Java
 * Possible Mentors: Scott Murray
@@ -205,14 +205,14 @@ An Augmented Reality (AR) renderer based on [ARCore](https://developers.google.c
 * Difficulty: Intermediate
 
 ## Android mode translations
-* Translation of the Android mode into different languages, which is also part of the previous item.
+Translation of the Android mode into different languages, which is also part of the previous item.
 * Expected Outcomes:
 * Skills Required:
 * Possible Mentors:
 * Difficulty:
 
 ## Android Debugger
-* Implement line-by-line debugger, like in the Java mode.
+Implement line-by-line debugger, like in the Java mode.
 * Expected Outcomes:
 * Skills Required:
 * Possible Mentors:
