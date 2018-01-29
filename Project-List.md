@@ -195,16 +195,12 @@ There are a number of smaller projects that could be handled by someone who does
 
 ## Python
 
+### Native Python and Processing (Priority)
+We have started work on a native (C Python) version of Processing. While it doesn't have the advantage of library support that we get from the current Jython-based implementation, it opens up other ways to extend Processing with Python's syntax, features (numpy, scipy), and considerable base of support. This work was started by Abhik Pal during Summer of Code 2017 as [p5py](https://p5py.github.io/) as we hope to make additional progress in this exciting work in 2017.
+* Expected Outcomes: Updated package and documentation
+* Skills Required: Python
+* Possible Mentors: Manindra Moharana
+* Difficulty: High
+
 ### Python Mode with Processing.py
 [Python Mode for Processing](http://py.processing.org/) allows you to write Processing sketches using the Python programming language.  We are looking for help with [the implementation of Python Mode](https://github.com/jdf/processing.py) and [its documentation](https://github.com/kazimuth/processing-py-site).
-* Expected Outcomes:
-* Skills Required:
-* Possible Mentors:
-* Difficulty:
-
-### Native Python and Processing
-We'd love for someone to take on a native (C Python) version of Processing. While it wouldn't have the advantage of library support that we get from the current Jython-based implementation, it'd open up other ways to extend Processing with Python's syntax, features (numpy, scipy), and considerable base of support.
-* Expected Outcomes:
-* Skills Required:
-* Possible Mentors:
-* Difficulty:
