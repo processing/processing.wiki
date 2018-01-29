@@ -124,28 +124,28 @@ The desktop version of Processing has ~250,000 unique users. Daily, there are 25
 * Expected Outcomes: Variable; maybe a set of loading screens, documentation built-in to the editor, a set of new Tools to guide beginners
 * Skills Required: Java
 * Possible Mentors: Scott Murray
-* Difficulty: Basic, Intermediate
+* Difficulty: beginner, intermediate
 
 ### Development Environment: JavaScript Prototype (Priority)
 The Processing Development Environment (PDE) is currently built in Java, using custom components that make use of Java's “Swing” library, which is even more outdated now than when it was first released. An interesting project would be a prototype replacement for the PDE itself with a JavaScript-based solution that would 1) allow more people to contribute to its further development, 2) provide better support for building the UI, 3) have more visually consistent cross-platform results, and 4) potentially open up other ways to distribute the PDE. Behind the scenes the code would remain Java-based, but rebuilding the UI into something more flexible would be a worthwhile exercise. 
 * Expected Outcomes: Working prototype of a JavaScript IDE for Processing
 * Skills Required: JavaScript, Java
 * Possible Mentors: Manindra Moharana, Casey Reas
-* Difficulty: Intermediate, High
+* Difficulty: intermediate, advanced
 
 ## Analytical Visualization Tools (Priority)
 Implement a better way to understand how people use Processing. We collect stats on the number of people using Processing, what version they're on, what OS, etc. We also collect stats for what people have installed so that we know where to put our efforts for Libraries, Modes, and Tools. At the moment, these are looked at manually (SQL on the command line) when we're trying to make decisions. But it'd be great to have a better way to share these with the community in an ongoing basis (Scratch does a [nice job](https://scratch.mit.edu/statistics/) with this), and also for us to keep an eye on how things are going.
 * Expected Outcomes: Series of scripts and web visualizations
 * Skills Required: JavaScript, HTML/CSS
 * Possible Mentors: Casey Reas
-* Difficulty: Basic Tech / High Design
+* Difficulty: beginner tech / advanced design
 
 ## Sound (High Priority)
 The [Sound](https://github.com/processing/processing-sound) Library need to be updated to work with recent changes to OS X and Windows 10. We feel the library has the correct API, but it needs core infrastructure work to operate better.
 * Expected Outcomes: Updated full release of the Sound library
 * Skills Required: Java, JNI
 * Possible Mentors: Wilm Thoben
-* Difficulty: Intermediate
+* Difficulty: intermediate
 
 ## Video (Priority)
 The video library for Processing uses an engine built on top of [GStreamer](http://gstreamer.freedesktop.org/). During the previous years there have been different efforts to update GStreamer to more contemporary (1.x) versions, and we currently have a [2.0 beta version](https://github.com/processing/processing-video/releases/tag/r3-v2.0-beta1) of the video library that uses the most recent version of GStreamer 1.x (1.12.3) and the [gst1-java-core](https://github.com/gstreamer-java/gst1-java-core) Java-GStreamer bindings, based on this [fork](https://github.com/gohai/processing-video) from [Gottfried Haider](https://github.com/gohai). Even though this beta version of the library works on Linux, macOS, and Windows, it needs addressing [some issues](https://github.com/processing/processing-video/pull/84#issue-276600018) to become the default.
