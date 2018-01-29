@@ -1,3 +1,5 @@
+In progress project ideas to be moved over to project list when fleshed out.
+
 # p5.js
 
 ## Title
