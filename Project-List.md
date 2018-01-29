@@ -182,15 +182,44 @@ There are a number of smaller projects that could be handled by someone who does
 
 ## Processing for Android
 
-* Community outreach: right now the project is managed in a very centralized way, we could do much better in terms of reaching out the communities of Android developers, coders/artists, and in general anybody who may be interested in programming their mobile devices. This would involve improving the website and documentation to facilitate contributions, write more introductory tutorials in several formats (website, video, instructables), etc. Open to suggestions here! 
-* Clean-up the build toolchain, at this moment it still uses Ant, although Gradle build file are also included, and includes a number of manual steps (updating dependencies, etc).
+### Community outreach
+Right now the project is managed in a very centralized way, we could do much better in terms of reaching out the communities of Android developers, coders/artists, and in general anybody who may be interested in programming their mobile devices. This would involve improving the website and documentation to facilitate contributions, write more introductory tutorials in several formats (website, video, instructables), etc. Open to suggestions here! 
+* Expected Outcomes:
+* Skills Required:
+* Possible Mentors:
+* Difficulty:
+
+### Augmented Reality
+An Augmented Reality (AR) renderer based on [ARCore](https://developers.google.com/ar/).
+* Expected Outcomes: New AR renderer, examples, and documentation
+* Skills Required: Java, Android, ARcore
+* Possible Mentors: Sara Di Bartolomeo, Andres Colubri
+* Difficulty: Moderate
+
+### Clean-up the build toolchain
+Clean-up the build toolchain, at this moment it still uses Ant, although Gradle build file are also included, and includes a number of manual steps (updating dependencies, etc).
+An Augmented Reality (AR) renderer based on [ARCore](https://developers.google.com/ar/).
+* Expected Outcomes: New AR renderer, examples, and documentation
+* Skills Required: Java, Android, ARcore
+* Possible Mentors: Andres Colubri
+* Difficulty: Moderate
+
+### Android mode translations
 * Translation of the Android mode into different languages, which is also part of the previous item.
+* Expected Outcomes:
+* Skills Required:
+* Possible Mentors:
+* Difficulty:
+
+### Android Debugger
 * Implement line-by-line debugger, like in the Java mode.
+* Expected Outcomes:
+* Skills Required:
+* Possible Mentors:
+* Difficulty:
+
+### Android Ideas
 * Improve SDK updater, so it properly shows download and installation progress, and also it's able to apply patches.
-* Create maven artifact so the processing-core library can be imported into gradle/Android Studio projects from JCentral 
-* An Augmented Reality (AR) renderer based on [ARCore](https://developers.google.com/ar/).
-* We have incorporated support for [live wallpapers](http://android.processing.org/tutorials/wallpapers/index.html), [watch faces](http://android.processing.org/tutorials/watchfaces/index.html), and [VR (Cardboard/Daydream)](http://android.processing.org/tutorials/vr_intro/index.html) in the latest versions of the Android mode. It would be great to see original applications of these new app types on the Android platform. 
-* Improving stroke rendering in P2D, right now is ridiculously slow due the [highly unoptimized code](https://github.com/processing/processing-android/blob/master/core/src/processing/opengl/PGraphicsOpenGL.java#L11684) for stroke tessellation. User [hazmatsuitor](https://github.com/hazmatsuitor) has contributed [a new 2D renderer] that seems to be a good solution to this problem, and would work both for java and android modes. However, it is still [not complete enough](https://github.com/processing/processing/issues/5256#issuecomment-357732566) to be the new default P2D, so help to finish this new renderer would be welcome!
 * Video/Media library for Processing Android? This would probably wrap the [media engine](http://developer.android.com/reference/android/media/package-summary.html) and [player](http://developer.android.com/reference/android/media/MediaPlayer.html) already available in Android. A former GSoC student developed a [video library](https://github.com/omerjerk/processing-video-android) for the Android mode, supports video playback and camera capture through OpenGL textures for good performance. Perhaps it can be continued/expanded. 
 
 ## Python
