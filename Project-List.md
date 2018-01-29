@@ -130,7 +130,7 @@ The desktop version of Processing had ~250,000 unique users. Daily, there are 25
 The Processing Development Environment (PDE) is currently built in Java, using custom components that make use of Java's “Swing” library, which is even more outdated now than when it was first released. An interesting project would be a prototype replacement for the PDE itself with a JavaScript-based solution that would 1) allow more people to contribute to its further development, 2) provide better support for building the UI, 3) have more visually consistent cross-platform results, and 4) potentially open up other ways to distribute the PDE. Behind the scenes the code would remain Java-based, but rebuilding the UI into something more flexible would be a worthwhile exercise. 
 * Expected Outcomes: Working prototype of a JavaScript IDE for Processing
 * Skills Required: JavaScript, Java
-* Possible Mentors: Casey Reas
+* Possible Mentors: Manindra Moharana, Casey Reas
 * Difficulty: Intermediate, High
 
 ### Analytical Visualization Tools (Priority)
