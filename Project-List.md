@@ -121,20 +121,54 @@ Studying and improving p5.js community management, with a focus on project and c
 
 Last month, the desktop version of Processing had 250,000 unique users. Daily, there are 25-30,000 people who make use of the PDE. We want to improve the experience those people have with the software, and need far more people than just the tiny team of contributors.
 
-### Help us with the PDE
+### Development Environment: User Experience Features
 * The initial experience of using Processing could be improved. We have 100s of examples, and a better way to get people started with the PDE would be to introduce more of them, along with the tutorials, as part of the initial experience with the PDE. This work might also include improving or expanding upon the tutorials as well.
-* The Processing Development Environment (PDE) is currently built in Java, using custom components that make use of Java's “Swing” library, which is even more outdated now than when it was first released. An interesting project would be a prototype replacement for the PDE itself with a JavaScript-based solution that would 1) allow more people to contribute to its further development, 2) provide better support for building the UI, 3) have more visually consistent cross-platform results, and 4) potentially open up other ways to distribute the PDE. Behind the scenes the code would remain Java-based, but rebuilding the UI into something more flexible would be a worthwhile exercise. 
-* Implement a better way to understand how people use Processing. We collect stats on the number of people using Processing, what version they're on, what OS, etc. We also collect stats for what people have installed so that we know where to put our efforts for Libraries, Modes, and Tools. At the moment, these are looked at manually (SQL on the command line) when we're trying to make decisions. But it'd be great to have a better way to share these with the community in an ongoing basis (Scratch does a [nice job](https://scratch.mit.edu/statistics/) with this), and also for us to keep an eye on how things are going.
+* Expected Outcomes:
+* Skills Required:
+* Possible Mentors:
+* Difficulty:
 
-### Python & Python Mode
-* [Python Mode for Processing](http://py.processing.org/) allows you to write Processing sketches using the Python programming language.  We are looking for help with [the implementation of Python Mode](https://github.com/jdf/processing.py) and [its documentation](https://github.com/kazimuth/processing-py-site).
-* We'd love for someone to take on a native (C Python) version of Processing. While it wouldn't have the advantage of library support that we get from the current Jython-based implementation, it'd open up other ways to extend Processing with Python's syntax, features (numpy, scipy), and considerable base of support.
+### Development Environment: JavaScript Prototype
+The Processing Development Environment (PDE) is currently built in Java, using custom components that make use of Java's “Swing” library, which is even more outdated now than when it was first released. An interesting project would be a prototype replacement for the PDE itself with a JavaScript-based solution that would 1) allow more people to contribute to its further development, 2) provide better support for building the UI, 3) have more visually consistent cross-platform results, and 4) potentially open up other ways to distribute the PDE. Behind the scenes the code would remain Java-based, but rebuilding the UI into something more flexible would be a worthwhile exercise. 
+* Expected Outcomes:
+* Skills Required:
+* Possible Mentors:
+* Difficulty:
+
+### Analytical Visualization Tools
+Implement a better way to understand how people use Processing. We collect stats on the number of people using Processing, what version they're on, what OS, etc. We also collect stats for what people have installed so that we know where to put our efforts for Libraries, Modes, and Tools. At the moment, these are looked at manually (SQL on the command line) when we're trying to make decisions. But it'd be great to have a better way to share these with the community in an ongoing basis (Scratch does a [nice job](https://scratch.mit.edu/statistics/) with this), and also for us to keep an eye on how things are going.
+* Expected Outcomes:
+* Skills Required:
+* Possible Mentors:
+* Difficulty:
+
+### Python Mode with Processing.py
+[Python Mode for Processing](http://py.processing.org/) allows you to write Processing sketches using the Python programming language.  We are looking for help with [the implementation of Python Mode](https://github.com/jdf/processing.py) and [its documentation](https://github.com/kazimuth/processing-py-site).
+* Expected Outcomes:
+* Skills Required:
+* Possible Mentors:
+* Difficulty:
+
+### Native Python and Processing
+We'd love for someone to take on a native (C Python) version of Processing. While it wouldn't have the advantage of library support that we get from the current Jython-based implementation, it'd open up other ways to extend Processing with Python's syntax, features (numpy, scipy), and considerable base of support.
+* Expected Outcomes:
+* Skills Required:
+* Possible Mentors:
+* Difficulty:
 
 ### Sound
-* We could really use more cross-platform help with the [Sound](https://github.com/processing/processing-sound) Library. 
+We could really use more cross-platform help with the [Sound](https://github.com/processing/processing-sound) Library.
+* Expected Outcomes:
+* Skills Required:
+* Possible Mentors:
+* Difficulty: 
 
 ### Video
 * The video library for Processing uses an engine built on top of [GStreamer](http://gstreamer.freedesktop.org/). During the previous years there have been different efforts to update GStreamer to more contemporary (1.x) versions, and we currently have a [2.0 beta version](https://github.com/processing/processing-video/releases/tag/r3-v2.0-beta1) of the video library that uses the most recent version of GStreamer 1.x (1.12.3) and the [gst1-java-core](https://github.com/gstreamer-java/gst1-java-core) Java-GStreamer bindings, based on this [fork](https://github.com/gohai/processing-video) from [Gottfried Haider](https://github.com/gohai). Even though this beta version of the library works on Linux, macOS, and Windows, it needs addressing [some issues](https://github.com/processing/processing-video/pull/84#issue-276600018) to become the default.
+* Expected Outcomes:
+* Skills Required:
+* Possible Mentors:
+* Difficulty:
 
 ### Processing for Android
 * Community outreach: right now the project is managed in a very centralized way, we could do much better in terms of reaching out the communities of Android developers, coders/artists, and in general anybody who may be interested in programming their mobile devices. This would involve improving the website and documentation to facilitate contributions, write more introductory tutorials in several formats (website, video, instructables), etc. Open to suggestions here! 
