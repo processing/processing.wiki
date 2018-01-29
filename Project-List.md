@@ -148,14 +148,14 @@ We could really use more cross-platform help with the [Sound](https://github.com
 * Difficulty: Moderate
 
 ### Video (Priority)
-* The video library for Processing uses an engine built on top of [GStreamer](http://gstreamer.freedesktop.org/). During the previous years there have been different efforts to update GStreamer to more contemporary (1.x) versions, and we currently have a [2.0 beta version](https://github.com/processing/processing-video/releases/tag/r3-v2.0-beta1) of the video library that uses the most recent version of GStreamer 1.x (1.12.3) and the [gst1-java-core](https://github.com/gstreamer-java/gst1-java-core) Java-GStreamer bindings, based on this [fork](https://github.com/gohai/processing-video) from [Gottfried Haider](https://github.com/gohai). Even though this beta version of the library works on Linux, macOS, and Windows, it needs addressing [some issues](https://github.com/processing/processing-video/pull/84#issue-276600018) to become the default.
-* Expected Outcomes: Updated full release of the Video library
-* Skills Required: Java, GStreamer
+The video library for Processing uses an engine built on top of [GStreamer](http://gstreamer.freedesktop.org/). During the previous years there have been different efforts to update GStreamer to more contemporary (1.x) versions, and we currently have a [2.0 beta version](https://github.com/processing/processing-video/releases/tag/r3-v2.0-beta1) of the video library that uses the most recent version of GStreamer 1.x (1.12.3) and the [gst1-java-core](https://github.com/gstreamer-java/gst1-java-core) Java-GStreamer bindings, based on this [fork](https://github.com/gohai/processing-video) from [Gottfried Haider](https://github.com/gohai). Even though this beta version of the library works on Linux, macOS, and Windows, it needs addressing [some issues](https://github.com/processing/processing-video/pull/84#issue-276600018) to become the default.
+* Expected Outcomes: Updated stable 2.0 release of the Video library
+* Skills Required: Java, GStreamer, JNA
 * Possible Mentors: Gottfried Haider, Andres Colubri
-* Difficulty: Moderate
+* Difficulty: Moderate, High
 
 ### New OpenGL Renderer (Priority)
-JOGL's development [has slowed down](https://github.com/sgothel/jogl/commits/master) considerably during the last few years, so it may be a good idea to work on a [LWJGL](https://www.lwjgl.org/)-based renderer, even as a contributed library at first. I have created a fork of [processing-core](https://github.com/codeanticode/processing) that uses LWJGL, runs but is is not yet completely functional, but could serve as a starting point.
+JOGL's development [has slowed down](https://github.com/sgothel/jogl/commits/master) considerably during the last few years, so it may be a good idea to work on a [LWJGL](https://www.lwjgl.org/)-based renderer, even as a contributed library at first. We have created a fork of [processing-core](https://github.com/codeanticode/processing) that uses LWJGL, it runs but is is not yet completely functional, but could serve as a starting point.
 * Expected Outcomes: New library using LWJGL that can later be integrated into the core renderer
 * Skills Required: Java, OpenGL
 * Possible Mentors: Andres Colubri
