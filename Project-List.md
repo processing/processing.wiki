@@ -42,6 +42,30 @@ We have a set of mobile functionality including use of touch interaction and acc
 * Possible Mentors: Kate Hollenbach, Lauren McCarthy
 * Difficulty: beginner, intermediate, advanced
 
+### + p5.js Web Editor console in [p5.js web editor](https://github.com/processing/p5.js-web-editor/)
+The [p5.js web editor](https://alpha.editor.p5js.org/) includes a console to display output of `console.log()` as well as error messages. The console is meant to be simple and friendly, however some features found in more sophisticated browser developer tools would be useful here. For example:
+    * Interactive console
+    * Folding / unfolding of console logged objects
+    * Repeated console logs are not duplicated (but displayed with a number displaying times logged).
+* Expected Outcomes: Create simple test version of new proposed console outside of p5.js web editor. Integrate new console into web editor.
+* Skills Required: Familiarity with Github and version control, JavaScript knowledge, experience with React a plus.
+* Possible Mentors: Cassie Tarakajian, Daniel Shiffman
+* Difficulty: intermediate, advanced
+
+### + Web Editor classroom system in [p5.js web editor](https://github.com/processing/p5.js-web-editor/)
+An initial [prototype of a classroom management system was created by Zach Rispoli for last year's Google Summer of Code](https://medium.com/@zrispo/a-free-to-use-classrooms-system-for-p5-js-5d7b455ded08). We would like to have this project refined and integrated into the web editor this summer. 
+* Expected Outcomes: A page for each class that includes the following:
+    * Classroom name
+    * Usernames of all instructors
+    * Usernames of all students
+    * Classroom description
+    * Classroom image/thumbnail
+    * List of assignments
+    * List of sketches submitted to each assignment
+* Skills Required: Familiarity with Github and version control, web development with React.
+* Possible Mentors: Cassie Tarakajian, Daniel Shiffman
+* Difficulty: advanced
+
 ### + Utilize the Audio Worklet in [p5.Sound](https://github.com/processing/p5.js-sound/) library
 [Audio Worklet](https://googlechromelabs.github.io/web-audio-samples/audio-worklet/) (now available in Chrome Beta) opens up many exciting possibilities for the Web Audio API. It allows us to process audio efficiently on the audio thread, and it will replace the deprecated ScriptProcessorNode.
 * Expected Outcomes:
