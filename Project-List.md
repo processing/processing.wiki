@@ -108,7 +108,7 @@ Decouple p5.sound from p5.js
 * Possible Mentors: Jason Sigal
 * Difficulty: intermediate
 
-### + Library Development
+### + Addon Library Development
 Is there something you think p5.js should do, but it currently doesn't?  p5.js can be extended through [add-ons](https://p5js.org/libraries/) and we're always looking for contributions. Past GSoC library projects include [extending p5 to work with maps](https://github.com/cvalenzuela/Mappa) and [interacting with  other microprocessors from within the browser](https://github.com/sarahgp/p5bots). More information on how to create addon libraries [here](https://github.com/processing/p5.js/wiki/Libraries)
 * Expected Outcomes: A github repository with library code, examples, and documentation. 
 * Skills Required: JavaScript, HTML, CSS, Github
