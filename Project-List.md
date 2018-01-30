@@ -42,6 +42,13 @@ We have a set of mobile functionality including use of touch interaction and acc
 * Possible Mentors: Kate Hollenbach, Lauren McCarthy
 * Difficulty: beginner, intermediate, advanced
 
++ Improving file I/O methods
+This project involves testing existing file input and output methods and creating issues for functionality that is not working correctly. There are already four known issues, including: [loadXML failing in instance mode](https://github.com/processing/p5.js/issues/2388), [loadTable on a very large data set causes a empty p5.Table to return and no errors](https://github.com/processing/p5.js/issues/2216), [Chinese fonts failing with various errors ](https://github.com/processing/p5.js/issues/1901), and [pre-existing createFileInput not enabled](https://github.com/processing/p5.js/issues/1829). Once all existing issues are identified, they can then be fixed or the documentation can be updated to better align with functionality and limitations. Additionally, examples and tests might need to be added to ensure the functions remain usable and clear.
+* Expected Outcomes: File I/O issues logged, addressed, documentation improved.
+* Skills Required: JavaScript, HTML, Github or version control
+* Possible Mentors: Lauren McCarthy, Stalgia Grigg, Alice M. Chung
+* Difficulty: intermediate
+
 ### + New JavaScript console in [p5.js web editor](https://github.com/processing/p5.js-web-editor/)
 The [p5.js web editor](https://alpha.editor.p5js.org/) includes a console to display output of `console.log()` as well as error messages. The console is meant to be simple and friendly, however some features found in more sophisticated browser developer tools would be useful here.
 * Expected Outcomes: Create simple test version of new proposed console outside of p5.js web editor. Integrate new console into web editor. Desired features include:
