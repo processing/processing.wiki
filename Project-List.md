@@ -171,29 +171,28 @@ Google will be releasing the stable version of the [ARCore](https://developers.g
 * Expected Outcomes: New AR renderer, examples, and documentation
 * Skills Required: Java, Android, ARcore
 * Possible Mentors: Sara Di Bartolomeo, Andres Colubri
-* Difficulty: Moderate
+* Difficulty: intermediate
 
 ### + Android mode translations (Priority)
 Many users around the world will benefit from a translated Android mode into their native languages. The mode has a relatively small number of text messages that would need to be translated. But this can be solved in general by implementing a new mechanism by which translations can be added to any mode
 * Expected Outcomes: System to add translations of a Processing mode
 * Skills Required: 
 * Possible Mentors:
-* Difficulty: Medium
+* Difficulty: intermediate
 
 ### + New build toolchain
 The Android mode and core library build toolchain still uses Ant and Eclipse as the IDE, although Gradle build files are also provided as an alternative. Some steps (such as updating dependencies, creating Maven artifacts) need to be performed manually. Updating this legacy build chain would help maintenance and incorporating new contributors.
 * Expected Outcomes: Updated and streamlined build toolchain
 * Skills Required: Gradle, Java, Android library development
 * Possible Mentors: Andres Colubri
-* Difficulty: Moderate
+* Difficulty: intermediate
 
 ### + Android Debugger
 The integrated debugger is available only in the Java mode, but would be as useful in the Android mode as well. 
 * Expected Outcomes: Integrated debugger for Android mode
 * Skills Required: Advanced Android development
 * Possible Mentors:
-* Difficulty: High
-
+* Difficulty: advanced
 
 ## Processing Python
 
