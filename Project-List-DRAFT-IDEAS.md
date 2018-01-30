@@ -3,14 +3,6 @@ In progress project ideas to be moved over to project list when fleshed out.
 # p5.js
 
 
-## Creating an addon library
-Creating an [addon library](https://github.com/processing/p5.js/wiki/Libraries) for other functionality that could be integrated with p5.js. (Ex: OSC, local storage, database)
-* Expected Outcomes:
-* Skills Required:
-* Possible Mentors:
-* Difficulty:
-
-
 ## Title
 Improving documentation for contributors, to make it more accessible for beginners.
 * Expected Outcomes:
