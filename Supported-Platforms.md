@@ -132,7 +132,7 @@ To add an Ubuntu launcher icon:
 - Right click and select 'Dock to Launcher'
 - Close the application
 - Open a terminal
-- Run 'vim .local/share/applications/processing.desktop' (or use 'nano' in the place of 'vim')
+- Run 'vim ~/.local/share/applications/processing.desktop' (or use 'nano' in the place of 'vim')
 - Use the following lines to replace the existing ones, with your login name in the place of 'mylogin'
 ```
     Icon=/home/mylogin/processing-3.2.1/lib/icons/pde-48.png
