@@ -49,6 +49,14 @@ This project involves testing existing file input and output methods and creatin
 * Possible Mentors: Lauren McCarthy, Stalgia Grigg, Alice M. Chung
 * Difficulty: intermediate
 
+### + Updated hello.p5js.org site
+[hello.p5js.org](http://hello.p5js.org) was created several years ago and is a bit outdated now. We would like to update the site's content and code. The [code](
+https://github.com/scottgarner/p5.js-video) has a number of dependencies that are outdated and need to be updated or replaced with more recent technologies. We'd also like to add two features: captions and the ability to support translated captions. Finally, it'd be nice to record some new video segments to represent more people in the p5.js community. 
+* Expected Outcomes: Revamped hello.p5js.org site.
+* Skills Required: JavaScript, HTML, Github or version control, outreach
+* Possible Mentors: Lauren McCarthy, Dan Shiffman
+* Difficulty: intermediate
+
 ### + New JavaScript console in [p5.js web editor](https://github.com/processing/p5.js-web-editor/)
 The [p5.js web editor](https://alpha.editor.p5js.org/) includes a console to display output of `console.log()` as well as error messages. The console is meant to be simple and friendly, however some features found in more sophisticated browser developer tools would be useful here.
 * Expected Outcomes: Create simple test version of new proposed console outside of p5.js web editor. Integrate new console into web editor. Desired features include:
