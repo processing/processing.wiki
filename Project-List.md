@@ -1,4 +1,4 @@
-Welcome! This page contains a list of ideas and how you can help contribute to the [Processing Foundation's](https://processingfoundation.org/) work on [Processing](https://processing.org), [p5.js](http://p5js.org), [Processing for Android](http://android.processing.org/), and [processing.py](http://py.processing.org).
+Welcome! This page contains a list of ideas and how you can help contribute to the [Processing Foundation's](https://processingfoundation.org/) work on [Processing](https://processing.org), [p5.js](http://p5js.org), [Processing for Android](http://android.processing.org/), [processing.py](http://py.processing.org), and [Processing for ARM](https://github.com/processing/processing/wiki/Raspberry-Pi).
 
 For all of our projects, it's incredibly important that things are kept as simple and user-friendly as possible. Our work is not for developers, it's for people who are less familiar with code, and/or just want to get things done. We're far less interested in features to make the environments more powerful for advanced users than we are in features that make it easier to handle tasks that are common for a wide range of our audience.
 
@@ -220,6 +220,35 @@ We have started work on a native (C Python) version of Processing. While it does
 * Possible Mentors: Manindra Moharana
 * Difficulty: advanced
 
+## Processing for ARM devices (such as Raspberry Pi)
+
+### + Add learning resources
+Processing on the Raspberry Pi is still rather under-documented, and the project would benefit from accessible documentation that focuses specifically on the initial steps necessary to get going, and to lead the interested user to further resources and avenues to be explored.
+* Expected Outcomes: Design and build learning resources that make it more easy to get going with Processing on Raspberry Pi
+* Skills Required: Didactic, empathic, design, possibly video
+* Possible Mentors: Gottfried Haider, Dan Shiffman (tbc)
+* Difficulty: intermediate
+
+### + Performance Improvements
+ARM devices have become significantly more performant in recent years, but they are still much more likely to suffer from poor performance or memory exhaustion compared to their desktop and laptop siblings. We should look holistically at Processing runtime performance (e.g. startup time, JAR decompression time, memory usage, P3D fill-rate) to see where we can do better, and implement those changes in Processing proper.
+* Expected Outcomes: Identify performance issues, implement improvements, and get them merged into the Processing tree
+* Skills Required: UNIX instrumentation, Java, C
+* Possible Mentors: Gottfried Haider
+* Difficulty: advanced
+
+### + Implement UI for Pocket C.H.I.P.
+The [Pocket C.H.I.P.](https://getchip.com/pages/pocketchip) is an interesting low-cost hardware, with popular programming applications such as PICO-8. The 480x272 pixels display currently makes it very challenging to use the Processing PDE, so an interesting project could be to design and implement a purposely-built (text-based?) environment that lets the users write and execute Processing sketches. This editor need not be written in Java itself.
+* Expected Outcomes: Create an editing environment for Pocket C.H.I.P.
+* Skills Required: Knowledge of UI toolkits, programming
+* Possible Mentors: Gottfried Haider
+* Difficulty: intermediate
+
+### + Add libraries relevant for embedded & mobile usage
+Processing on ARM invites new types of experimentation, which could benefit from the development of supporting libraries. Examples could be e.g. interfacing with inexpensive Makey-Makey-like input devices (e.g. [CAP1188](https://learn.adafruit.com/adafruit-cap1188-breakout/overview)), doing speech recognition (e.g. [Sphinx-4](https://github.com/cmusphinx/sphinx4)), enabling the creation of natural language software agents (e.g. [AIML](https://en.wikipedia.org/wiki/AIML)), talking to other devices in the home through MQTT, etc.
+* Expected Outcomes: Find existing FLOSS software to build upon, design and create a Java library, related examples and documentation and publish it
+* Skills Required: Java, (often times) JNA or JNI
+* Possible Mentors: Gottfried Haider
+* Difficulty: intermediate
 
 # Ongoing Projects
 
