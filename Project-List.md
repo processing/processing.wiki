@@ -222,14 +222,14 @@ We have started work on a native (C Python) version of Processing. While it does
 
 ## Processing for ARM devices (such as Raspberry Pi)
 
-### + Add learning resources
+### + Add learning resources (Priority)
 Processing on the Raspberry Pi is still rather under-documented, and the project would benefit from accessible documentation that focuses specifically on the initial steps necessary to get going, and to lead the interested user to further resources and avenues to be explored.
 * Expected Outcomes: Design and build learning resources that make it more easy to get going with Processing on Raspberry Pi
 * Skills Required: Didactic, empathic, design, possibly video
 * Possible Mentors: Gottfried Haider, Dan Shiffman (tbc)
 * Difficulty: intermediate
 
-### + Performance Improvements
+### + Performance Improvements (Priority)
 ARM devices have become significantly more performant in recent years, but they are still much more likely to suffer from poor performance or memory exhaustion compared to their desktop and laptop siblings. We should look holistically at Processing runtime performance (e.g. startup time, JAR decompression time, memory usage, P3D fill-rate) to see where we can do better, and implement those changes in Processing proper.
 * Expected Outcomes: Identify performance issues, implement improvements, and get them merged into the Processing tree
 * Skills Required: UNIX instrumentation, Java, C
