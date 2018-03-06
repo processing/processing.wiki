@@ -137,7 +137,7 @@ The Processing Development Environment (PDE) is currently built in Java, using c
 * Difficulty: intermediate, advanced
 
 ### + Analytical Visualization Tools (Priority)
-Implement a better way to understand how people use Processing. We collect stats on the number of people using Processing, what version they're on, what OS, etc. We also collect stats for what people have installed so that we know where to put our efforts for Libraries, Modes, and Tools. At the moment, these are looked at manually (SQL on the command line) when we're trying to make decisions. But it'd be great to have a better way to share these with the community in an ongoing basis (Scratch does a [nice job](https://scratch.mit.edu/statistics/) with this), and also for us to keep an eye on how things are going.
+Implement a better way to understand how people use Processing. We collect stats on the number of people using Processing, what version they're on, what OS, etc. We also collect stats for what people have installed so that we know where to put our efforts for Libraries, Modes, and Tools. At the moment, these are looked at manually when we're trying to make decisions ([documentation of how to access the data](https://github.com/processing/processing/wiki/Usage-Statistics)).  But it'd be great to have a better way to share these with the community in an ongoing basis (Scratch does a [nice job](https://scratch.mit.edu/statistics/) with this), and also for us to keep an eye on how things are going.
 * Expected Outcomes: Series of scripts and web visualizations
 * Skills Required: JavaScript, HTML/CSS
 * Possible Mentors: Casey Reas
