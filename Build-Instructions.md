@@ -6,7 +6,7 @@ Let's try the easy route first:
 
 * Install Java 8
     * On Windows and Linux, install the latest [JRE 8](http://www.oracle.com/technetwork/java/javase/downloads) from Oracle. 
-    * On Mac OS X, download and install [JDK 8](http://www.oracle.com/technetwork/java/javase/downloads). 
+    * On macOS, download and install [JDK 8](http://www.oracle.com/technetwork/java/javase/downloads). 
     * Previous versions of Java are [not supported](https://github.com/processing/processing/wiki/Supported-Platforms#java-versions).
     * OpenJDK is also [not supported](https://github.com/processing/processing/wiki/Supported-Platforms#linux)
 
@@ -20,10 +20,6 @@ Let's try the easy route first:
     ````
     * You can probably use [Git for Windows](http://windows.github.com/) or [Git for Mac](http://mac.github.com/) instead of the command line, however these aren't tested/supported and we only use the command line for development.
 
-* When building for the first time on Windows and Linux, you'll need to have an internet connection, because additional files need to be downloaded. 
-
-* In Processing 3, examples are not included in the build by default. You'll have to clone [processing-docs](https://github.com/processing/processing-docs) alongside the processing folder if you want to use the examples.
-
 * Open a terminal/console/command prompt, change to the directory where you cloned Processing, and type:
     ````
     cd build
@@ -36,6 +32,8 @@ To get the latest updates, just run `git pull` from the command line (or GUI cli
 ## That didn't work
 
 Oh well, here are more details for what may have gone wrong: 
+
+* *No internet connection?* – When building for the first time on Windows and Linux, you'll need to have an internet connection, because additional files need to be downloaded. 
 
 * *Remove the work folder* - If it was working in the past, try removing the `work` folder. On OS X, that's build/macosx/work, on Windows, it's build/windows/work, and so on. When larger changes occur, sometimes an old work directory can cause problems. 
 
@@ -55,6 +53,8 @@ Oh well, here are more details for what may have gone wrong:
 
 * The build process on Windows and Linux will download its own JRE from Oracle so that it's using the correct/tested version. We only support one version of Java for each release. This helps minimize the already ridiculous number of variables we already have to test against. 
 
+* In Processing 3, examples are not included in the build by default. You'll have to clone [processing-docs](https://github.com/processing/processing-docs) alongside the processing folder if you want to use the examples.
+
 ## A faster download
 
 If you're using Git 1.9 or above, you can optionally “shallow clone” repositories using git's `--depth` option. The download size is reduced to ~50 MB (instead of the full 1.5 GB for the main repo). See [this link](http://stackoverflow.com/questions/6941889/is-git-clone-depth-1-shallow-clone-more-useful-than-it-makes-out) for more.
@@ -66,7 +66,7 @@ The above command will fetch the history of just the latest commit instead of al
 
 ## Platform Specific Notes
 
-Happily, each of the platforms we support is different. That means we do extra work to make things work everywhere.
+Happily, each of the platforms we support is different. That means we do extra work to make things work everywhere. Who doesn't love a puzzle?
 
 ### Mac OS X Notes
 
