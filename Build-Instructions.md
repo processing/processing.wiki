@@ -10,7 +10,10 @@ Let's try the easy route first:
     * Previous versions of Java are [not supported](https://github.com/processing/processing/wiki/Supported-Platforms#java-versions).
     * OpenJDK is also [not supported](https://github.com/processing/processing/wiki/Supported-Platforms#linux)
 
-* Install [Apache Ant](http://ant.apache.org/), using the [installation instructions](http://ant.apache.org/manual/) in the manual, or, on a Mac, it’s much easier to [install via Homebrew or MacPorts](https://stackoverflow.com/questions/3222804/how-can-i-install-apache-ant-on-mac-os-x#3222993).
+* Install [Apache Ant](http://ant.apache.org/)
+    * On Windows and Linux, use the [installation instructions](http://ant.apache.org/manual/)
+    * Or on Ubuntu 16.04, it's just a matter of `sudo apt-get install ant`
+    * On macOS, it’s much easier to [install via Homebrew or MacPorts](https://stackoverflow.com/questions/3222804/how-can-i-install-apache-ant-on-mac-os-x#3222993).
     * Ant 1.8 or later is required.
 
 * Clone the [source repository](http://github.com/processing/processing) from Github. 
