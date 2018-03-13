@@ -48,7 +48,7 @@ Everything related to the Android mode.
 [https://github.com/processing/**processing-library-template**](https://github.com/processing/processing-library-template)  
 The template for building and generating your own Processing library.
 
-[https://github.com/processing/**processing-forum**](https://github.com/processing/processing-library-forum)  
+[https://github.com/processing/**processing-forum**](https://github.com/processing/processing-forum)  
 All the code behind the lovely, lively, and useful [forum](http://forum.processing.org/two/).
 
 **p5.js** is maintained separately, and has [its own repositories](https://github.com/processing/p5.js/wiki/Development#repositories).
