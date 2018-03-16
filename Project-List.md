@@ -129,13 +129,6 @@ Is there something you think p5.js should do, but it currently doesn't?  p5.js c
 
 The desktop version of Processing has ~250,000 unique users. Daily, there are 25-30,000 people who make use of the PDE. We want to improve the experience those people have with the software, and need far more people than just the tiny team of contributors.
 
-### + Development Environment: JavaScript Prototype (Priority)
-The Processing Development Environment (PDE) is currently built in Java, using custom components that make use of Java's “Swing” library, which is even more outdated now than when it was first released. An interesting project would be a prototype replacement for the PDE itself with a JavaScript-based solution that would 1) allow more people to contribute to its further development, 2) provide better support for building the UI, 3) have more visually consistent cross-platform results, and 4) potentially open up other ways to distribute the PDE. Behind the scenes the code would remain Java-based, but rebuilding the UI into something more flexible would be a worthwhile exercise. 
-* Expected Outcomes: Working prototype of a JavaScript IDE for Processing
-* Skills Required: JavaScript, Java
-* Possible Mentors: Manindra Moharana, Casey Reas
-* Difficulty: intermediate, advanced
-
 ### + Analytical Visualization Tools (Priority)
 Implement a better way to understand how people use Processing. We collect stats on the number of people using Processing, what version they're on, what OS, etc. We also collect stats for what people have installed so that we know where to put our efforts for Libraries, Modes, and Tools. At the moment, these are looked at manually when we're trying to make decisions ([documentation of how to access the data](https://github.com/processing/processing/wiki/Usage-Statistics)).  But it'd be great to have a better way to share these with the community in an ongoing basis (Scratch does a [nice job](https://scratch.mit.edu/statistics/) with this), and also for us to keep an eye on how things are going.
 * Expected Outcomes: Series of scripts and web visualizations
@@ -170,6 +163,13 @@ The initial experience of using Processing should be improved. We have 100s of e
 * Skills Required: Java
 * Possible Mentors: Scott Murray, Daniel Shiffman
 * Difficulty: beginner, intermediate
+
+### + Development Environment: ~JavaScript Prototype~ Processing Language Server 
+The Processing Development Environment (PDE) is currently built in Java, using custom components that make use of Java's “Swing” library, which is even more outdated now than when it was first released. Long-term we are considering moving to a JavaScript-based solution that would 1) allow more people to contribute to its further development, 2) provide better support for building the UI, 3) have more visually consistent cross-platform results, and 4) potentially open up other ways to distribute the PDE. In order for this to happen, we would like to first create a Processing "[Language Server](https://langserver.org/)" In addition to a new PDE itself, this would allow for more sophisticated integration with existing code editors like Visual Studio Code, Atom, and more.
+* Expected Outcomes: Working Processing/Java Language Server ~Working prototype of a JavaScript IDE for Processing~
+* Skills Required: Java Development
+* Possible Mentors: Manindra Moharana, Casey Reas
+* Difficulty: advanced
 
 ### + Library Development
 Is there something you think Processing should do, but it currently doesn't?  Processing can be extended through [libraries](https://processing.org/reference/libraries/) and we're always looking for contributions.  Instructions for building libraries are here on the [GitHub wiki](https://github.com/processing/processing/wiki). Past GSoC library projects include an [Image Processing Library to Ease Differentiation of Colors for People with Colorblindness](https://medium.com/@ProcessingOrg/image-processing-library-to-ease-differentiation-of-colors-for-people-with-colorblindness-cc550f0670e0) and [Kinect v2 Processing library for Windows](http://codigogenerativo.com/kinectpv2/).
