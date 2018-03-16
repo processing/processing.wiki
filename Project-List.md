@@ -164,7 +164,7 @@ The initial experience of using Processing should be improved. We have 100s of e
 * Possible Mentors: Scott Murray, Daniel Shiffman
 * Difficulty: beginner, intermediate
 
-### + Development Environment: ~JavaScript Prototype~ Processing Language Server 
+### + Development Environment: Processing Language Server
 The Processing Development Environment (PDE) is currently built in Java, using custom components that make use of Java's “Swing” library, which is even more outdated now than when it was first released. Long-term we are considering moving to a JavaScript-based solution that would 1) allow more people to contribute to its further development, 2) provide better support for building the UI, 3) have more visually consistent cross-platform results, and 4) potentially open up other ways to distribute the PDE. In order for this to happen, we would like to first create a Processing "[Language Server](https://langserver.org/)" In addition to a new PDE itself, this would allow for more sophisticated integration with existing code editors like Visual Studio Code, Atom, and more.
 * Expected Outcomes: Working Processing/Java Language Server ~Working prototype of a JavaScript IDE for Processing~
 * Skills Required: Java Development
