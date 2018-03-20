@@ -17,6 +17,7 @@ The Processing Foundation works each summer with students who are interested in 
 
 ### Apply!
 * [Information on how to apply to GSoC 2018](https://summerofcode.withgoogle.com/organizations/4915113891463168/)
+* [Processing GSOC proposal template](https://docs.google.com/document/d/1UFcWh2IWqhICh4YIFNwtKUaWWXifaBB67rjPxbYzjbE/edit)
 
 ### Previous year GSOC reports
 To get a sense of the kinds of project we work on via GSOC, take a look at these reports.
