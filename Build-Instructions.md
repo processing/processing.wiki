@@ -21,7 +21,7 @@ Let's try the easy route first:
     ````
     git clone https://github.com/processing/processing.git
     ````
-    * You can probably use [Git for Windows](http://windows.github.com/) or [Git for Mac](http://mac.github.com/) instead of the command line, however these aren't tested/supported and we only use the command line for development.
+    * You can probably use [Github for Windows](http://windows.github.com/) or [Github for Mac](http://mac.github.com/) instead of the command line, however these aren't tested/supported and we only use the command line for development. Use [this link](https://git-scm.com/downloads) to download the command line version.
 
 * Open a terminal/console/command prompt, change to the directory where you cloned Processing, and type:
     ````
