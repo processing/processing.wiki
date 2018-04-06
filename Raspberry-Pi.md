@@ -1,6 +1,6 @@
 ### Introduction
 
-The (original) **Raspberry Pi** contained an ARMv6 CPU, and 256 or 512 MB RAM. The **Raspberry Pi 2** contains a quad-core ARMv7 CPU, 1 GB of RAM. The **Raspberry Pi 3** and **3+** contain a quad-core ARMv8 (64-bit) CPU, which can also be operated in an ARMv7 compatible mode. It contains the same 1 GB of RAM. The **Raspberry Pi Zero** and **Raspberry Pi Zero W** feature the same ARMv6 CPU as the original Raspberry Pi, and 512 MB RAM. They all contain the same Broadcom VideoCore IV graphics processor.
+The (original) **Raspberry Pi** contained an ARMv6 CPU, and 256 or 512 MB RAM. The **Raspberry Pi 2** contains a quad-core ARMv7 CPU, and 1 GB of RAM. The **Raspberry Pi 3** and **3+** contain a quad-core ARMv8 (64-bit) CPU, which can also be operated in an ARMv7 compatible mode. It contains the same 1 GB of RAM. The **Raspberry Pi Zero** and **Raspberry Pi Zero W** feature the same ARMv6 CPU as the original Raspberry Pi, and 512 MB RAM. They all contain the same Broadcom VideoCore IV graphics processor.
 
 All models primarily run a modified version of the Debian Linux distribution named [Raspbian](http://www.raspbian.org/) that was made to run on the ARMv6 CPU (and higher).
 
