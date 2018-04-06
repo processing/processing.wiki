@@ -18,15 +18,21 @@ See the *Writing an image to the SD card* section on [this page](https://www.ras
 
     curl https://processing.org/download/install-arm.sh | sudo sh
 
-### Graphics
+### Legacy Graphics
 
 The Pi's graphics core exposes OpenGL ES 2.0, which is supported by Processing P2D and P3D renderer, thanks to specific enablement in the underlying library, JOGL. The graphics driver are built around a closed-source driver (found in `/opt/vc`), which limits our ability to troubleshoot bugs for the moment.
 
-Due to a limitation of this driver, P3D is currently limited to using 2 lights.
+Due to a limitation of this driver, P3D is currently limited to using two lights.
 
 Certain sketches might run out of video memory and throw an exception mentioning `GL_OUT_OF_MEMORY`. You might be able to work around this by changing the *memory split* - the amount of memory allocated for the GPU from all system memory. To do so, open the **Raspberry Pi Configuration** (under *Menu*, *Preferences*), navigate to the *Performance* tab, change the amount of "GPU memory" and then restart your Pi.
 
-Since a couple of releases Raspbian also includes an experimental, open source [OpenGL driver](https://dri.freedesktop.org/wiki/VC4/) for the Pi 2 & 3. This driver is still in development, but might be worth trying out when experiencing issues with the default one. To enable or disable the driver, run `sudo raspi-config` and select the *GL Driver* option under *Advanced Options*. Note that the new driver currently lacks some features of the existing one, such as the ability to drive screens attached to the DSI interface, support for camera modules or hardware-enabled video decoding.
+### Experimental Graphics
+
+Alternatively, Raspbian also includes a free and open source Mesa driver, named `vc4`, which can be enabled by running `sudo raspi-config` in a terminal, and selecting either `GL (Full KMS)` or `GL (Fake KMS)`. (The current default is `Legacy`, which is described in the section above.)
+
+This driver might run notably faster than the legacy graphics, supports up to four lights, and does not show some glitches that plague the other driver.
+
+As of now the experimental driver does not yet support hardware-enabled video decoding, the camera module, as well as some screens that can be attached to the DSI interface, which should be forthcoming in future versions of Raspbian.
 
 ### Hardware I/O
 
@@ -90,9 +96,7 @@ To enable the serial port device to be used with Processing, start the text-base
 
 With the arrow-keys and Enter, navigate to *Interfacing Options*, *Serial*. In the dialog that appears, answer *No* to the question whether or not to use the port for a login shell. Answer *Yes* to the question whether the serial port hardware should be enabled. Reboot the Raspberry Pi for the changes to have effect.
 
-On all Raspberry Pis that don't have Bluetooth: The serial port will be available to Processing's [Serial](https://processing.org/reference/libraries/serial/index.html) library under the name `/dev/ttyAMA0`.
-
-On all Raspberry Pi devices that do have Bluetooth, such as the Pi 3 and the Pi Zero W: The serial port will be available to Processing's [Serial](https://processing.org/reference/libraries/serial/index.html) library under the name `/dev/ttyS0`. (On those boards, the high-speed `/dev/ttyAMA0` device is used internally for the Bluetooth functionality.)
+The serial port will be available to Processing's [Serial](https://processing.org/reference/libraries/serial/index.html) library under the name `/dev/serial0`. (This will be an alias to `/dev/ttyS0` on models that have Bluetooth functionality, and an alias to `/dev/ttyAMA0` on models that lack Bluetooth.)
 
 ### Touchscreen
 
