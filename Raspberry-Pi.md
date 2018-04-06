@@ -18,7 +18,7 @@ See the *Writing an image to the SD card* section on [this page](https://www.ras
 
     curl https://processing.org/download/install-arm.sh | sudo sh
 
-### Legacy Graphics
+### Legacy Graphics (default)
 
 The Pi's graphics core exposes OpenGL ES 2.0, which is supported by Processing P2D and P3D renderer, thanks to specific enablement in the underlying library, JOGL. The graphics driver are built around a closed-source driver (found in `/opt/vc`), which limits our ability to troubleshoot bugs for the moment.
 
@@ -26,7 +26,7 @@ Due to a limitation of this driver, P3D is currently limited to using two lights
 
 Certain sketches might run out of video memory and throw an exception mentioning `GL_OUT_OF_MEMORY`. You might be able to work around this by changing the *memory split* - the amount of memory allocated for the GPU from all system memory. To do so, open the **Raspberry Pi Configuration** (under *Menu*, *Preferences*), navigate to the *Performance* tab, change the amount of "GPU memory" and then restart your Pi.
 
-### Experimental Graphics
+#### Experimental Graphics
 
 Alternatively, Raspbian also includes a free and open source Mesa driver, named `vc4`, which can be enabled by running `sudo raspi-config` in a terminal, and selecting either `GL (Full KMS)` or `GL (Fake KMS)`. (The current default is `Legacy`, which is described in the section above.)
 
