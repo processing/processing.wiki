@@ -4,12 +4,12 @@ The Processing Development Environment (PDE) is currently tested on:
 
 1.  macOS 10.13
 2.  Windows 10 (64-bit)
-3.  Ubuntu Linux 16.04 (64-bit)
+3.  Ubuntu Linux 18.04 (64-bit)
 
 This list is ordered by what gets the most testing, with primary development happening on macOS. These get a little testing as well:
 
 1.  Windows 7 (32-bit and 64-bit)
-2.  Ubuntu Linux 14.04 (32-bit)
+2.  Ubuntu Linux 16.04 (32-bit)
 
 …meaning that if something is broken on one of those platforms, we'll try to fix it. Most of the cross-platform work is done from a certain developer's laptop that has seven or eight VMware images to deal with all this mess. 
 Things that can't be tested from a VM are run from machines at the Processing Release Testing And Quality Assurance Center (the PRTAQAC, which is currently a number of machines laying about [Fathom's studio](http://fathom.info)).
@@ -222,12 +222,12 @@ People often reinstall Java when they have problems with Processing. Even though
 
 ### Java 8
 
-Processing 3 uses Java 8. We only support the version of Java 8 that's included with the download (as of this writing, 8u162).
+Processing 3 uses Java 8. We only support the version of Java 8 that's included with the download. Because Oracle sometimes removes older updates, Processing will usually ship with the most recent update of Java 8 that was available at release time.
 
-### Java 9 
+### Java 9, 10, and 11
 
-Java 9 includes major changes to how the VM interacts with the OS, particularly on macOS. It will require rewriting and testing some fundamental code (how files are opened, how some menus work), which may take some time. There is no estimated date for when this work will be done. If you find a problem with Java 9, file an issue for it, though it'll be considered an "enhancement" for the time being. 
+Java 9 includes major changes to how the VM interacts with the OS, particularly on macOS. It will require rewriting and testing some fundamental code (how files are opened, how some menus work), which will take some time. There is no estimated date for when this work will be done. If you find a problem with Java 9 or 10, file an issue, but it'll be considered an "enhancement" for the time being. 
 
-At the moment, it's likely not even possible to use Processing with Java 9, due to several internal changes that break Processing libraries or the PDE itself.
+At the moment, it's likely not even possible to use Processing with Java 9 or later, due to several internal changes that break Processing libraries or the PDE itself.
 
-Unfortunately, Oracle's [Java Road Map](http://www.oracle.com/technetwork/java/eol-135779.html) looks like a complete mess for upcoming versions. Java 9 will already be unsupported as of March 2018, at which point they'll switch to a `year.month` numbering scheme (`18.3`, `18.9`) and won't have a long-term support release until September 2018.
+Unfortunately, Oracle's [Java Road Map](http://www.oracle.com/technetwork/java/eol-135779.html) is a complete mess for a project like ours. Java 9 will already be unsupported as of March 2018, and Java 10 will be unsupported just six months later in September 2018. As a result, there are no plans to support Java 9 or 10. The first version we might use is Java 11, a "long term support" release, scheduled for September 2018. However, without anyone contributing their time to rework the code for Java 9/10/11, we'll be using Java 8 for the foreseeable future. 
