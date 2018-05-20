@@ -122,7 +122,7 @@ If you want to use the Raspberry Pi camera with the [GL Video](https://github.co
 
     bcm2835_v4l2
 
-After the reboot your camera should show up as `/dev/video0`.
+(Note this is a lowercase `L` not a number one.) After the reboot your camera should show up as `/dev/video0`.
 
 ### Other libraries (OpenCV, OpenKinect, PureData, Sound, etc)
 
