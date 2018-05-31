@@ -147,9 +147,10 @@ ARM Linux
 
 For new devices, please start a new page:
 
-* [Raspberry Pi, Pi 2, Pi 3, Pi Zero](Raspberry-Pi)
-* [C.H.I.P.](C.H.I.P.) *in progress*
-* [DragonBoard410c](DragonBoard410c) *in progress*
+* [Raspberry Pi](Raspberry-Pi)
+* [C.H.I.P.](C.H.I.P.) *unofficial*
+* [DragonBoard410c](DragonBoard410c) *unofficial*
+* [ODROID-XU4](ODROID-XU4) *unofficial*
 
 #### FX2D
 
