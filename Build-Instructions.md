@@ -7,7 +7,7 @@ Let's try the easy route first:
 * Install Java 8
     * On Windows and Linux, install the latest [JRE 8](http://www.oracle.com/technetwork/java/javase/downloads) from Oracle. 
     * On macOS, download and install [JDK 8](http://www.oracle.com/technetwork/java/javase/downloads). 
-    * Previous versions of Java are [not supported](https://github.com/processing/processing/wiki/Supported-Platforms#java-versions). Later versions of Java (9, 10, whatever) are [don't work either](https://github.com/processing/processing/wiki/Supported-Platforms#java-9-10-and-11).
+    * Previous versions of Java are [not supported](https://github.com/processing/processing/wiki/Supported-Platforms#java-versions). Later versions of Java (9, 10, whatever) [don't work either](https://github.com/processing/processing/wiki/Supported-Platforms#java-9-10-and-11).
     * OpenJDK is also [not supported](https://github.com/processing/processing/wiki/Supported-Platforms#linux)
 
 * Install [Apache Ant](http://ant.apache.org/)
