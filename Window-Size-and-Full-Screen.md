@@ -22,7 +22,7 @@ void setup() {
 
 This is not enabled by default because most sketches won't behave well when resized. 
 
-You can also change the size of the window using the method `surface.setSize(w, h)`. Note that you must first set the frame to be resizable. The size change is not instantaneous, however—it cannot resize the display while in the middle of drawing to it. If you call `setSize()` inside `setup()`, the first point at which you'll have the correct size is when `draw()` runs. 
+You can also change the size of the window using the method `surface.setSize(w, h)`. The size change is not instantaneous — it cannot resize the display while in the middle of drawing to it. If you call `setSize()` inside `setup()`, the first point at which you'll have the correct size is when `draw()` runs. 
 
 Running at Full Screen
 ----------------------
