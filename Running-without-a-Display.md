@@ -1,6 +1,7 @@
 Let's say you want to run a Processing sketch on a server. Like maybe you want to generate [several million PDF and JPEG images](http://fathom.info/yearinnikefuel) using a handful of [Amazon EC2](http://aws.amazon.com/ec2) instances. This is called “headless” mode, and to do so, it's necessary to install what's known as a virtual frame buffer. 
 
-(Note, this is unlikely to work on a Raspberry Pi, though [these instructions](https://nocduro.ca/2016/01/06/running-an-exported-processing-3-sketch-on-a-headless-raspberry-pi/) may help.)
+(Note, this is unlikely to work on a Raspberry Pi, though (Deprecated) [these instructions](https://nocduro.ca/2016/01/06/running-an-exported-processing-3-sketch-on-a-headless-raspberry-pi/) may help.
+[These instructions](http://research.michaelday.org.uk/2015/05/20/autostart-a-processing-sketch-on-the-raspberry-pi/) use matchbox-window-manager and have been tested on Raspbian Stretch)
 
 ### Install Required Libraries  
 
