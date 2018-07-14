@@ -147,7 +147,7 @@ ARM Linux
 
 For new devices, please start a new page:
 
-* [Raspberry Pi](Raspberry-Pi)
+* [Raspberry Pi](https://pi.processing.org/)
 * [C.H.I.P.](C.H.I.P.) *unofficial*
 * [DragonBoard410c](DragonBoard410c) *unofficial*
 * [ODROID-XU4](ODROID-XU4) *unofficial*
