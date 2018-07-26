@@ -1,5 +1,7 @@
 Programmers sometimes prefer to code on a dark background with light text when working late at night or in low-light conditions in order to avoid eye strain.
 
+As of Processing 3.4, it's possible to override the Processing theme colors in a way that doesn't require messing with the `theme.txt` file from the download. Simply copy `theme.txt` that came with Processing to your sketchbook folder, and edit that version directly. *You should never edit `theme.txt` inside the Processing folder, as it may cause the software to break in strange ways.*
+
 ## Invert all colors on your computer
 
 Many operating systems have a system-wide setting that will invert colors on all applications, turning white editors dark and dark text light. For example:
@@ -13,7 +15,7 @@ Many operating systems have a system-wide setting that will invert colors on all
 There are two Processing files that you should edit:
 
 1. preferences.txt
-2. lib/theme.txt
+2. theme.txt 
 
 Many colors can be adjusted, but here is a simple example.
 
