@@ -15,7 +15,9 @@ Many operating systems have a system-wide setting that will invert colors on all
 There are two Processing files that you should edit:
 
 1. preferences.txt
+- This file is found on macOS in ```/Users/USERNAME/Library/Processing/```
 2. theme.txt 
+- This file is found on macOS in ```/Applications/Processing.app/Contents/Java/lib/```
 
 Many colors can be adjusted, but here is a simple example.
 
