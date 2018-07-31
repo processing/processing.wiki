@@ -1,6 +1,6 @@
 Programmers sometimes prefer to code on a dark background with light text when working late at night or in low-light conditions in order to avoid eye strain.
 
-As of Processing 3.4, it's possible to override the Processing theme colors in a way that doesn't require messing with the `theme.txt` file from the download. Simply copy `theme.txt` that came with Processing to your sketchbook folder, and edit that version directly. *You should never edit `theme.txt` inside the Processing folder, as it may cause the software to break in strange ways.*
+As of Processing 3.4, it's possible to override the Processing theme colors in a way that doesn't require messing with the `theme.txt` file from the download. Simply copy `theme.txt` that came with Processing to your sketchbook folder, and edit that version directly. *You should never edit `theme.txt` inside the Processing folder. It will cause the software to break in strange ways.*
 
 ## Invert all colors on your computer
 
@@ -15,9 +15,10 @@ Many operating systems have a system-wide setting that will invert colors on all
 There are two Processing files that you should edit:
 
 1. preferences.txt
-- This file is found on macOS in ```/Users/USERNAME/Library/Processing/```
-2. theme.txt 
-- This file is found on macOS in ```/Applications/Processing.app/Contents/Java/lib/```
+    - Open the Preferences dialog from inside Processing, and there's a link at the bottom of the window that will show you where the `preferences.txt` file is located.
+2. theme.txt *do not edit the original*, copy the original to your sketchbook
+    - On macOS, copy it from `/Applications/Processing.app/Contents/Java/lib/`
+    - On Windows and Linux, copy it from `lib/theme.txt`
 
 Many colors can be adjusted, but here is a simple example.
 
