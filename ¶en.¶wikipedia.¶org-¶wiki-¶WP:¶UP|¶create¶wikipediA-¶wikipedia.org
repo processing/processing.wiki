@@ -1,0 +1,12 @@
+Create new page
+
+Title
+ 
+   
+Edit mode:
+
+
+Edit message
+
+Write a small message here explaining this change. (Optional)
+https://github.com/processing/processing/wiki/_new
