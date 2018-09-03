@@ -1,1 +1,0 @@
-{{{+}}}¶Creating new page side bar|https://github.com/processing/processing/wiki/_new?wiki%5Bname%5D=_Sidebar|{{{+}}}¶|{{{*%godfarther48!%*|}}}:-)://p()|"windesktop"| windows#method-|create|%windr%\|_sidebar windows north side&slide up&down slides+side to side| Gallery
