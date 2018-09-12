@@ -1,4 +1,4 @@
-To develop a library for Processing, the [Eclipse Library Template](https://github.com/processing/processing-templates/wiki/Eclipse-Library-Template) project provides an Eclipse template.
+To develop a library for Processing, the [Eclipse Library Template](https://github.com/processing/processing-library-template) project provides an Eclipse template.
 
 Please inform us about the existence of your library by posting your contribution in the Processing Forum under [Create & Announce Libraries](http://forum.processing.org/two/categories/create-announce-libraries). Be sure to let us know where we can find the library's web page online.
 
