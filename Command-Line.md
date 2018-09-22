@@ -8,6 +8,16 @@ Command line support is now available for Java mode.
 For information about how to use command line mode, type
 "processing-java --help" into the console.
 
+### Example
+
+` processing-java --sketch=/full/path/to/your/sketch/dir --output=/tmp/p --force --run`
+
+### Common issues
+
+`sketchname does not exist`
+
+Cause: the full path to the sketch was not specified using --sketch
+
 ### Notes
 
 -   On Mac OS X, you may need to reinstall the command line tool after
