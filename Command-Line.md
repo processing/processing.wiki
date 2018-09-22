@@ -10,7 +10,7 @@ For information about how to use command line mode, type
 
 ### Example
 
-` processing-java --sketch=/full/path/to/your/sketch/dir --output=/tmp/p --force --run`
+` processing-java --sketch=/full/path/to/your/sketch/dir --force --run`
 
 ### Common issues
 
