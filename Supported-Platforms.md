@@ -223,7 +223,7 @@ People often reinstall Java when they have problems with Processing. Even though
 
 ### Java 8
 
-Processing 3 uses Java 8. We only support the version of Java 8 that's included with the download. Because Oracle sometimes removes older updates, Processing will usually ship with the most recent update of Java 8 that was available at release time.
+Processing 3 uses Java 8 (but again, [does not support](https://github.com/processing/processing/issues/3054) all Java 8 language features). We only support the version of Java 8 that's included with the download. Because Oracle sometimes removes older updates, Processing will usually ship with the most recent update of Java 8 that was available at release time.
 
 ### Java 9, 10, and 11
 
