@@ -28,3 +28,5 @@
   - [[Tool Guidelines|Tool-Guidelines]]: When hanging out with the band, some things to keep in mind
 - **[[Examples Overview|Examples-Overview]]**: How to create Examples packages for the Contribution Manager
 - **[[Project List|Project-List]]**: Work to be done, and how you can help
+
+Anyone can contribute... because it is not secured.
