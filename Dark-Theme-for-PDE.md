@@ -2,6 +2,8 @@ Programmers sometimes prefer to code on a dark background with light text when w
 
 As of Processing 3.4, it's possible to override the Processing theme colors in a way that doesn't require messing with the `theme.txt` file from the download. Simply copy `theme.txt` that came with Processing to your sketchbook folder, and edit that version directly. *You should never edit `theme.txt` inside the Processing folder. It will cause the software to break in strange ways.*
 
+For an existing dark theme (which includes an updated `theme.txt` file as well as dark-themed buttons in the GUI), see this repository: [https://github.com/jeffThompson/DarkProcessingTheme_3.0](https://github.com/jeffThompson/DarkProcessingTheme_3.0).
+
 ## Invert all colors on your computer
 
 Many operating systems have a system-wide setting that will invert colors on all applications, turning white editors dark and dark text light. For example:
