@@ -24,6 +24,10 @@ sudo apt-get install default-jre
 
 Make sure you do not specify a "headless" Java (for example `openjdk-7-jre-headless`), as it won't work with the suggestions below.
 
+On Arch, these are the things you need to install first:
+```
+pacman -S xorg-server-xvfb libxrender libxtst libxi jre-openjdk
+```
 
 ### Option 1: Easiest
 
