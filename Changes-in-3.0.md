@@ -87,6 +87,7 @@ For the curious or insomniac, [this document](https://github.com/processing/proc
 - When using `cursor()` in P2D and P3D, the [cursor images](https://github.com/processing/processing/issues/3791) do not match what you expect from the OS. 
 - When using `selectInput()`, `selectOutput()`, and `selectFolder()` with OpenGL on Windows, the [sketch window will close](https://github.com/processing/processing/issues/3831) until the file is selected. We're waiting for an upstream fix from the JOGL project. 
 - It's not really a 3.0 change, but Apple changed how key repeat works in macOS Sierra, which will break some projects. See [here](https://github.com/processing/processing/wiki/Troubleshooting#key-repeat-on-macos-sierra) for details and how to fix it.
+- If you have a lot of fonts installed, sketch startup time and initial `text()` rendering time can be extremely slow. This is due to an unfortunate [Java bug](https://bugs.openjdk.java.net/browse/JDK-8179209) and out of our control.
 
 ***
 
