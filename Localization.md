@@ -47,3 +47,31 @@ If you call it with a language code as an argument:
 It will compare the keys for that language against the keys in the default language .properties file. Again, the behavior with regards to indented lines is similar: those lines appear in the corresponding language file but were removed from the default one.
 
 You can get false positives occasionally from this tool, depending on how the actual code is split into lines. Be sure to check for usages in the source code before removing or renaming any obsolete key.
+
+## Shortcuts and Key Bindings
+
+Starting with Processing 3.5, a few key bindings that have been causing trouble on some keyboards have been moved to the language file. The syntax for each of these comes from the [KeyStroke documentation](https://docs.oracle.com/javase/8/docs/api/javax/swing/KeyStroke.html#getKeyStroke-java.lang.String-) for Java 8. The defaults are below:
+
+Comment/Uncomment, Increase Indent, Decrease Indent (`Editor.java`)
+
+```
+menu.edit.comment_uncomment.keystroke = meta pressed SLASH
+menu.edit.increase_indent.keystroke = meta pressed CLOSE_BRACKET
+menu.edit.decrease_indent.keystroke = meta pressed OPEN_BRACKET
+```
+
+Previous Tab, Next Tab (`EditorHeader.java`)
+These are ignored on Linux, which is always Page Up and Page Down
+
+```
+editor.header.previous_tab.keystroke = meta alt pressed LEFT
+editor.header.next_tab.keystroke = meta alt pressed RIGHT
+```
+
+Step, Step Into, and Step Out (`JavaEditor.java`)
+
+```
+menu.debug.step.keystroke = meta pressed J
+menu.debug.step_into.keystroke = shift meta pressed J
+menu.debug.step_out.keystroke = meta alt pressed J
+```
