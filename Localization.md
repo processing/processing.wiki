@@ -50,28 +50,52 @@ You can get false positives occasionally from this tool, depending on how the ac
 
 ## Shortcuts and Key Bindings
 
-Starting with Processing 3.5, a few key bindings that have been causing trouble on some keyboards have been moved to the language file. The syntax for each of these comes from the [KeyStroke documentation](https://docs.oracle.com/javase/8/docs/api/javax/swing/KeyStroke.html#getKeyStroke-java.lang.String-) for Java 8. The defaults are below:
+Starting with Processing 3.5, a few key bindings that have been causing trouble on some keyboards have been moved to the language file. The syntax for each of these comes from the [KeyStroke documentation](https://docs.oracle.com/javase/8/docs/api/javax/swing/KeyStroke.html#getKeyStroke-java.lang.String-) for Java 8. 
 
-Comment/Uncomment, Increase Indent, Decrease Indent (`Editor.java`)
+Redo, Comment/Uncomment, Increase Indent, Decrease Indent (`Editor.java`). Redo is included because it has cross-platform differences between Mac, Windows, and Linux.
 
 ```
-menu.edit.comment_uncomment.keystroke = meta pressed SLASH
-menu.edit.increase_indent.keystroke = meta pressed CLOSE_BRACKET
-menu.edit.decrease_indent.keystroke = meta pressed OPEN_BRACKET
+menu.edit.redo.keystroke.macosx = shift meta pressed Z
+menu.edit.redo.keystroke.windows = meta pressed Y
+menu.edit.redo.keystroke.linux = shift ctrl pressed Z
+menu.edit.comment_uncomment.keystroke.macosx = meta pressed SLASH
+menu.edit.comment_uncomment.keystroke.windows = ctrl pressed SLASH
+menu.edit.comment_uncomment.keystroke.linux = ctrl pressed SLASH
+menu.edit.increase_indent.keystroke.macosx = meta pressed CLOSE_BRACKET
+menu.edit.increase_indent.keystroke.windows = ctrl pressed CLOSE_BRACKET
+menu.edit.increase_indent.keystroke.linux = ctrl pressed CLOSE_BRACKET
+menu.edit.decrease_indent.keystroke.macosx = meta pressed OPEN_BRACKET
+menu.edit.decrease_indent.keystroke.windows = ctrl pressed OPEN_BRACKET
+menu.edit.decrease_indent.keystroke.linux = ctrl pressed OPEN_BRACKET
 ```
 
 Previous Tab, Next Tab (`EditorHeader.java`)
-These are ignored on Linux, which is always Page Up and Page Down
 
 ```
-editor.header.previous_tab.keystroke = meta alt pressed LEFT
-editor.header.next_tab.keystroke = meta alt pressed RIGHT
+editor.header.previous_tab.keystroke.macosx = meta alt pressed LEFT
+editor.header.previous_tab.keystroke.windows = ctrl alt pressed LEFT
+editor.header.previous_tab.keystroke.linux = ctrl pressed PAGE_UP
+editor.header.next_tab.keystroke.macosx = meta alt pressed RIGHT
+editor.header.next_tab.keystroke.windows = ctrl alt pressed RIGHT
+editor.header.next_tab.keystroke.linux = ctrl pressed PAGE_DOWN
 ```
 
 Step, Step Into, and Step Out (`JavaEditor.java`)
 
 ```
-menu.debug.step.keystroke = meta pressed J
-menu.debug.step_into.keystroke = shift meta pressed J
-menu.debug.step_out.keystroke = meta alt pressed J
+menu.debug.step.keystroke.macosx = meta pressed J
+menu.debug.step.keystroke.windows = ctrl pressed J
+menu.debug.step.keystroke.linux = ctrl pressed J
+menu.debug.step_into.keystroke.macosx = shift meta pressed J
+menu.debug.step_into.keystroke.windows = shift ctrl pressed J
+menu.debug.step_into.keystroke.linux = shift ctrl pressed J
+menu.debug.step_out.keystroke.macosx = meta alt pressed J
+menu.debug.step_out.keystroke.windows = ctrl alt pressed J
+menu.debug.step_out.keystroke.linux = ctrl alt pressed J
+```
+
+It's also possible, starting with Processing 3.5.2 to override these settings in `preferences.txt`. Leave the platform part of each key name off the end, for instance, add this line to use ctrl-Y for Redo:
+
+```
+menu.edit.redo.keystroke = ctrl pressed Y
 ```
