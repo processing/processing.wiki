@@ -37,8 +37,9 @@ Some of these are covered in more detail on the [Project List](https://github.co
 * Moving to a [Language Server](https://langserver.org/) implementation for the preprocessor, compiler, etc.
     * This would allow Processing to work with other editors, reducing the stress on the PDE needing to support every last detail that advanced users seek.
     * This requires a full refactor of [Java Mode](https://github.com/processing/processing/tree/master/java), to separate the UI and code handling functions. 
+    * More discussion can be seen [here](https://github.com/processing/processing/issues/5423).
 * Rebuild the preprocessor
-    * It's fragile and doesn't support newer Java language features.
+    * [It's fragile](https://github.com/processing/processing/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+label%3Apreprocessor+) and newer Java language features are [not supported](https://github.com/processing/processing/issues/3054).
 * Use a new Editor text area component
     * Or perhaps more likely, switch to HTML/CSS/JS (see below) for the PDE.
 * Remove requirement for the strict sketch folder layout
