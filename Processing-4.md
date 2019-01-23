@@ -1,4 +1,4 @@
-**There are currently no plans to create a Processing 4.x.** However, if we *were* to somehow magically have the time for such a beast (or we received enough help from the community), this is a brain dump of the priorities (mostly from the technical side) that we might consider. But we'd need [a lot more help](https://github.com/processing/processing/graphs/contributors) than we currently have.
+**There are currently no plans to create a Processing 4.x.** However, if we *were* to somehow magically have the time for such a beast (or we received enough help from the community), this is a brain dump of the priorities (mostly from the technical side) that we might consider. But we'd need a lot [more](https://github.com/processing/processing/graphs/contributors) [help](https://github.com/processing/processing-docs/graphs/contributors) than we currently have.
 
 Some of these are covered in more detail on the [Project List](https://github.com/processing/processing/wiki/Project-List) page.
 
