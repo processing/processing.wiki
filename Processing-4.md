@@ -1,4 +1,4 @@
-There are currently no plans to create a Processing 4.x. However, if we *were* to somehow magically have the time for such a beast (or we received enough help from the community), these would be some of the priorities from the technical side.
+**There are currently no plans to create a Processing 4.x.** However, if we *were* to somehow magically have the time for such a beast (or we received enough help from the community), this is a brain dump of the priorities (mostly from the technical side) that we might consider.
 
 ## Changes under the hood
 
