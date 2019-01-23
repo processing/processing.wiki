@@ -2,7 +2,7 @@ This tutorial will show you how to successfully contribute a bug-fix to Processi
 
 You'll be typing git commands in the Terminal. Mac and Linux users may have git pre-installed. You can download git from [here](http://git-scm.com/downloads). Windows users must use the included git bash application. (seriously, don't use command prompt).
 
-The tutorial assumes you have some basic understanding of git concepts - repositories, branches, commits, etc. Explaining it all from scratch is beyond the scope of this tutorial. Some good links to learn git basics are: [Link 1](http://git-scm.com/book/en/Getting-Started-Git-Basics), [Link 2](https://www.atlassian.com/git/tutorial/git-basics)
+The tutorial assumes you have some basic understanding of git concepts - repositories, branches, commits, etc. Explaining it all from scratch is beyond the scope of this tutorial. The [git book](http://git-scm.com/book/en/Getting-Started-Git-Basics) is a good source to learn the basics.
 
 Keep in mind that Processing has multiple repositories that deal with various parts of the Processing project. There are separate repos for documentation, android, video-library, etc. You can know more about them in the [Repositories](https://github.com/processing/processing/wiki/Repositories) page. You need to work with the repo to which you want to submit a bug fix.
 
