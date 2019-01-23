@@ -73,6 +73,7 @@ Some of these are covered in more detail on the [Project List](https://github.co
     * When started, we were looking for a lightweight (a few Kb) way to do SVG. Nowadays, size footprint isn't much of an issue, so it might be better to get improved support by using something like [Batik](https://xmlgraphics.apache.org/batik/) underneath.
 * Create paid app store versions of Processing to support the Foundation
     * Build a nice version of the software that's available from the Mac App Store or Windows Store. Using these releases would be optional, but provide a subscription-based way for people to support the project.
+    * [Multiple](https://codea.io/) [projects](http://omz-software.com/pythonista/) have already released paid, closed-source software that use our API and approach, usually without attribution. It'd be nice to at least have a venue for paid support of the project outside of asking for donations.
     * This would automate update handling. 
     * We could also add additional features (i.e. the sketchbook sync features mentioned earlier) to this version to encourage folks to use it.
 * Move away from Java entirely?
