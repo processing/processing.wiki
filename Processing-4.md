@@ -37,9 +37,13 @@ Some of these are covered in more detail on the [Project List](https://github.co
 * Moving to a [Language Server](https://langserver.org/) implementation for the preprocessor, compiler, etc.
     * This would allow Processing to work with other editors, reducing the stress on the PDE needing to support every last detail that advanced users seek.
     * This requires a full refactor of [Java Mode](https://github.com/processing/processing/tree/master/java), to separate the UI and code handling functions. 
+* Rebuild the preprocessor
+    * It's fragile and doesn't support newer Java language features.
+* Use a new Editor text area component
+    * Or perhaps more likely, switch to HTML/CSS/JS (see below) for the PDE.
 * Remove requirement for the strict sketch folder layout
     * Make the `sketch.properties` file ever-present, and don't require the main `.pde` file to share the sketch name.
-    * This would make things 
+    * This comes from a shift in priorities since we first started. When we began, we didn't even have multiple tabs, and it was common to have single `.pde` files for entire sketches. We didn't want to make things needlessly complex by adding another file that just pointed to the first file. Nowadays, many/most sketches have multiple tabs, and folks don't mind project files all that much.
 
 ## More fun, but even more work
 
