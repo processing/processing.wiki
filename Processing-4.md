@@ -78,7 +78,7 @@ Some of these are covered in more detail on the [Project List](https://github.co
     * This would automate update handling. 
     * We could also add additional features (i.e. the sketchbook sync features mentioned earlier) to this version to encourage folks to use it.
 * Move away from Java entirely?
-    * It's been frustrating watching Oracle make a mess of Java. Unfortunately, there's no obvious language to move to: JavaScript gives us the web, but isn't nearly as performant (working with a lot of data) or mature (working with threads, etc) as Java in many places. Python is nice, but there aren't a lot of readily available pieces in place for doing interactive graphics.
+    * Sun has never been supportive of our project, and more recently, it's been frustrating watching Oracle make a mess of Java. Unfortunately, there's no obvious language to move to: JavaScript gives us the web, but isn't nearly as performant (working with a lot of data) or mature (working with threads, etc) as Java in many places. Python is nice, but there aren't a lot of readily available pieces in place for doing interactive graphics (i.e. a well-supported, complete OpenGL implementation).
     * A full port of Processing to JavaScript/Node/etc (p5.js is not a port! Nor should it be.)
     * Porting the entire library to Python (not Jython) so that NumPy and all those other things that make Python wonderful are available.
     * Implement things on Apple's Swift. Nice performance, works on iOS too, but Apple's rules are in many ways antithetical to our core values.
