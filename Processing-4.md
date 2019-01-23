@@ -1,0 +1,76 @@
+There are currently no plans to create a Processing 4.x. However, if we *were* to somehow magically have the time for such a beast (or we received enough help from the community), these would be some of the priorities from the technical side.
+
+## Changes under the hood
+
+* Move to Java 11
+    * Some of this work is [in progress](https://github.com/processing/processing/pull/5753)
+    * If we move to Java 11, we will drop support for Java 8. We have no resources to do backwards compatibility, and need to make things less complicated.
+* Drop 32-bit support
+    * People who need 32-bit support can use Processing 3.
+    * This is a bummer for the ARM side of things, where most devices are still 32-bit. 
+* Change base platforms that are supported/tested
+    * Windows 10 and later – support for Windows 7 ends in 2018
+    * macOS 10.13 or 10.14 and later – Apple is upgrading once a year, we're forced to chase them
+    * Ubuntu 18.04 and later
+
+## Renderers
+
+* Switch OpenGL from JOGL to LWJGL
+    * This work has been started in a branch, but needs to be completed.
+* Move JavaFX out of core and into a Library
+    * Oracle has removed it from the JDK, so it's now a heavyweight addition.
+    * This would simply mean using Import Library > JavaFX in sketches.
+
+## New API
+
+* Fixed aspect ratio option/“designed” width/height
+    * Something like `aspect(1920, 1080)`, which would maintain that aspect ratio, no matter how the window might be resized. Mouse coordinates will be scaled to the original code, while aspect ratio is maintained even as the sketch window size is changed. I use this on a regular basis in my own work, but don't have a good idea for how to name it properly, otherwise we'd include it now.
+* Touch Events
+    * High-level events for swipes, taps, etc
+* Better handling of `surface`
+    * The `surface` variable was introduced in 3.x, however we had no idea quite how many people were using those features in their sketches. We need a better API if it's this common.
+
+## Rebuilding the PDE
+
+* Moving to a [Language Server](https://langserver.org/) implementation for the preprocessor, compiler, etc.
+    * This would allow Processing to work with other editors, reducing the stress on the PDE needing to support every last detail that advanced users seek.
+    * This requires a full refactor of [Java Mode](https://github.com/processing/processing/tree/master/java), to separate the UI and code handling functions. 
+* Remove requirement for the strict sketch folder layout
+    * Make the `sketch.properties` file ever-present, and don't require the main `.pde` file to share the sketch name.
+    * This would make things 
+
+## More fun, but even more work
+
+* HTML/CSS/JavaScript version of the PDE
+    * Having refactored to a Language Server setup, it would be nice to get rid of the Swing-based PDE and rewrite it as a web UI (i.e. an Electron app) that speaks the language server protocol. It's been incredibly difficult to find people to contribute to fixing the Editor, and this would open it up to more contributors.
+* Automatic version control of sketches
+    * Some sort of semi-automated way of running Git behind the scenes for sketches, but without requiring people to learn Git. This would harken back to the “History” feature we started with in 2001, but never finally implemented.
+* Sketchbook sync to Dropbox or S3
+* Improving the startup and examples experience for the PDE
+    * Have an easier way of getting started—a useful welcome page that also covers recent updates
+* Implement a better way to browse examples
+    * We have hundreds of examples and they're central to how people learn. They need to be easier to introduce, navigate, and encourage modification.
+* Focus on large-scale, full screen work
+    * Since most smaller projects are moving to p5.js, the desktop version should be about more advanced use.
+    * This might also involve redoing the examples to use a larger area, or at least making them more adjustable.
+* Redo JSON implementation
+    * Working with JSON in Java is a huge headache. We can do better.
+* New vector class
+    * `PVector` is optimized in ways that people don’t really use, making it more confusing than necessary
+* Better handling of pixel vs. non-pixel surfaces
+    * We started at a time when Processing was about high-performance ways to work with pixel data from surfaces. Nowadays, those features make Processing slower than necessary.
+    * We have a hodgepodge of workarounds like `loadPixels()` and hidden API calls in OpenGL for sending video to textures, but these need to be ironed out better.
+* Mutable/immutable versions of the “data” classes
+    * `Table` was built to be mostly immutable, but that's not the way a lot of people use it. Splitting into separate versions would help performance and make behavior clearer.
+* Improve or replace `PShape`
+    * `PShape` has grown very complex and should probably be handled differently.
+    * When started, we were looking for a lightweight (a few Kb) way to do SVG. Nowadays, size footprint isn't much of an issue, so it might be better to get improved support by using something like [Batik](https://xmlgraphics.apache.org/batik/) underneath.
+* Create paid app store versions of Processing to support the Foundation
+    * Build a nice version of the software that's available from the Mac App Store or Windows Store. Using these releases would be optional, but provide a subscription-based way for people to support the project.
+    * This would automate update handling. 
+    * We could also add additional features (i.e. the sketchbook sync features mentioned earlier) to this version to encourage folks to use it.
+* Move away from Java entirely?
+    * It's been frustrating watching Oracle make a mess of Java. Unfortunately, there's no obvious language to move to: JavaScript gives us the web, but isn't nearly as performant (working with a lot of data) or mature (working with threads, etc) as Java in many places. Python is nice, but there aren't a lot of readily available pieces in place for doing interactive graphics.
+    * A full port of Processing to JavaScript (p5.js is not a port! Nor should it be.)
+    * Porting the entire library to Python (not Jython) so that NumPy and all those other things that make Python wonderful are available.
+    * Implement things on Apple's Swift. Nice performance, works on iOS too, but Apple's rules are in many ways antithetical to our core values.
