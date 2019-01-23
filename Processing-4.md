@@ -12,7 +12,7 @@ Some of these are covered in more detail on the [Project List](https://github.co
     * This is a bummer for the ARM side of things, where most devices are still 32-bit. 
 * Change base platforms that are supported/tested
     * Windows 10 and later – support for Windows 7 ends in 2018
-    * macOS 10.13 or 10.14 and later – Apple is upgrading once a year, we're forced to chase them
+    * macOS 10.13 or 10.14 and later – Apple is upgrading once a year, we're forced to chase them. Major OS releases are supported just 3 years, we shouldn't be extending beyond that. (Because we cannot.)
     * Ubuntu 18.04 and later
 
 ## Renderers
