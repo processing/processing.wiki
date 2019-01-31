@@ -4,27 +4,25 @@ For all of our projects, it's incredibly important that things are kept as simpl
 
 In addition to this list, we track specific bugs and enhancements via github issues:
 * [Processing](https://github.com/processing/processing/issues) / [Processing documentation](https://github.com/processing/processing-docs/issues)
-* [p5.js](https://github.com/processing/p5.js/issues) / [p5.js documentation](https://github.com/processing/p5.js-website/issues)
+* [p5.js](https://github.com/processing/p5.js/issues) / [p5.js documentation](https://github.com/processing/p5.js-website/issues), [p5.js web editor](https://github.com/processing/p5.js-web-editor)
 * [Processing for Android](https://github.com/processing/processing-android/issues)
 * [processing.py](https://github.com/jdf/processing.py/issues) / [processing.py documentation](https://github.com/kazimuth/processing-py-site/issues)
 
 In particular, you might take a look through all of the [issues tagged enhancement](https://github.com/processing/processing/issues?labels=enhancement&page=1&state=open) as well as those [tagged help](https://github.com/processing/processing/issues?q=is%3Aopen+is%3Aissue+label%3Ahelp) in any of our repos.
 
-# Summer 2018 (GSoC)
-We are pleased to announce we've been accepted for [GSoC 2018 -- find out more here](https://summerofcode.withgoogle.com/organizations/4915113891463168/).
+## Summer 2019
 
-The Processing Foundation works each summer with students who are interested in contributing to open source. From 2011 through 2015 we participated in Google Summer of Code.  In 2016, we ran an internship program through [ITP](http://itp.nyu.edu) at New York University.  Last year we participated in [GSoC](https://summerofcode.withgoogle.com/) as well as [Rails Girls Summer of Code](https://teams.railsgirlssummerofcode.org/). 
-
-### Apply!
-* [Information on how to apply to GSoC 2018](https://summerofcode.withgoogle.com/organizations/4915113891463168/)
-* [Processing GSOC proposal template](https://docs.google.com/document/d/1UFcWh2IWqhICh4YIFNwtKUaWWXifaBB67rjPxbYzjbE/edit)
+The Processing Foundation works each summer with students who are interested in contributing to open source. We are in the process of applying for [Google Summer of Code 2019](https://summerofcode.withgoogle.com/). If our application is accepted this page will be updated with information on how to apply.
 
 ### Previous year GSOC reports
-To get a sense of the kinds of project we work on via GSOC, take a look at these reports.
+The Processing Foundation participated in GSoC from 2011-2015 and 2017-2018. To get a sense of the kinds of project we work on via GSOC, take a look at these reports.
+
+* [All Processing Foundation articles about GSoC](https://medium.com/processing-foundation/pfgsoc/home)
+* [GSOC 2018 wrap-up post](https://medium.com/processing-foundation/2018-google-summer-of-code-grand-wrap-up-post-c13a5ea449e8)
 * [GSOC 2017 wrap-up post](https://medium.com/@ProcessingOrg/2017-google-summer-of-code-grand-wrap-up-post-16680b1438db)
 * [Processing Foundation GSOC Page](https://processingfoundation.org/advocacy/google-summer-of-code)
-* [GSOC 2014](http://shiffman.net/2014/11/01/gsoc-2014/)
-* [GSOC 2013](http://shiffman.net/2013/09/24/gsoc/)
+* [Archived GSOC 2014](http://shiffman.net/2014/11/01/gsoc-2014/)
+* [Archived GSOC 2013](http://shiffman.net/2013/09/24/gsoc/)
 
 ## p5.js
 
