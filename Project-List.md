@@ -303,9 +303,3 @@ Processing for Android tries to make the programming of Android apps easier to p
 * Expected Outcomes: better website and other online presence, events for users of different levels (workshops, meetups), curated list of projects 
 * Skills Required: Communication (online and face-to-face), familiarity with Processing and Android communities, event organization
 * Difficulty: beginner technical, advanced community organization
-
-## Processing.py
-
-### + Python Mode with Processing.py
-[Python Mode for Processing](http://py.processing.org/) allows you to write Processing sketches using the Python programming language.  We are looking for help with [the implementation of Python Mode](https://github.com/jdf/processing.py) and [its documentation](https://github.com/kazimuth/processing-py-site).
-
