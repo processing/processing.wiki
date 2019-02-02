@@ -36,37 +36,17 @@ You can learn more about the current WebGl architecture [here](https://github.co
 * Possible Mentors: Kate Hollenbach, Stalgia Grigg
 * Difficulty: intermediate, advanced
 
-### + Testing and updating mobile functionality
-We have a set of mobile functionality including use of touch interaction and accelerometer. These functions need to first be tested across mobile devices and platforms and issues opened for unsupported functionality. Then these issues can be addressed, along with some known ones, including: [accelerationXYZ problems on Android](https://github.com/processing/p5.js/issues/2218), [<Select> elements not responsive on some browsers](https://github.com/processing/p5.js/issues/1875), [mousePressed and touchStarted broken in chrome mobile](https://github.com/processing/p5.js/issues/1815), and [missing cross browser support for deviceMoved() and deviceTurned()](https://github.com/processing/p5.js/issues/1282). Reference documentation could be updated to reflect technical hardware and browsers limitations for this functionality as well. Finally, the examples in the [reference](https://p5js.org/reference/) and under "Mobile" on the [examples page](https://p5js.org/examples/) need testing and possible updating.
-* Expected Outcomes: Mobile functionality tested and improved, issues logged, documentation and examples updated
-* Skills Required: Familiarity with Github or version control, basic JavaScript knowledge, experience working with mobile development
-* Possible Mentors: Kate Hollenbach, Lauren McCarthy
-* Difficulty: beginner, intermediate, advanced
-
-### + Improving file I/O methods
-This project involves testing existing file input and output methods and creating issues for functionality that is not working correctly. There are already four known issues, including: [loadXML failing in instance mode](https://github.com/processing/p5.js/issues/2388), [loadTable on a very large data set causes a empty p5.Table to return and no errors](https://github.com/processing/p5.js/issues/2216), [Chinese fonts failing with various errors ](https://github.com/processing/p5.js/issues/1901), and [pre-existing createFileInput not enabled](https://github.com/processing/p5.js/issues/1829). Once all existing issues are identified, they can then be fixed or the documentation can be updated to better align with functionality and limitations. Additionally, examples and tests might need to be added to ensure the functions remain usable and clear.
-* Expected Outcomes: File I/O issues logged, addressed, documentation improved.
-* Skills Required: JavaScript, HTML, Github or version control
-* Possible Mentors: Lauren McCarthy, Stalgia Grigg, Alice M. Chung
-* Difficulty: intermediate
-
-### + Updated hello.p5js.org site
-[hello.p5js.org](http://hello.p5js.org) was created several years ago and is a bit outdated now. We would like to update the site's content and code. The [code](
-https://github.com/scottgarner/p5.js-video) has a number of dependencies that are outdated and need to be updated or replaced with more recent technologies. We'd also like to add two features: captions and the ability to support translated captions. Finally, it'd be nice to record some new video segments to represent more people in the p5.js community. 
-* Expected Outcomes: Revamped hello.p5js.org site.
-* Skills Required: JavaScript, HTML, Github or version control, outreach
-* Possible Mentors: Lauren McCarthy, Dan Shiffman
-* Difficulty: intermediate
-
-### + New JavaScript console in [p5.js web editor](https://github.com/processing/p5.js-web-editor/)
-The [p5.js web editor](https://alpha.editor.p5js.org/) includes a console to display output of `console.log()` as well as error messages. The console is meant to be simple and friendly, however some features found in more sophisticated browser developer tools would be useful here.
-* Expected Outcomes: Create simple test version of new proposed console outside of p5.js web editor. Integrate new console into web editor. Desired features include:
-    * Interactive console
-    * Folding / unfolding of console logged objects
-    * Repeated console logs are not duplicated (but displayed with a number displaying times logged).
-* Skills Required: Familiarity with Github and version control, JavaScript knowledge, experience with React a plus.
-* Possible Mentors: Cassie Tarakajian, Daniel Shiffman
+### + Adding GIF support
+Currently, animated .gif files loaded via `loadImage()` and displayed via `image()` will display as static images. A current workaround is to use the `createImg()` function, but this adds complexity and it would be nice for gifs to work with the core `image()` function. 
+* Expected Outcomes: Implementation of GIF support in `loadImage()` and `image()` functions.
+* Skills Required: JavaScript, familiarity with Github or version control
 * Difficulty: intermediate, advanced
+
+### + Internationalization improvements
+Currently the p5.js website supports translations for Spanish and Simplified Chinese. Both of these could use updated translations for sections of the text. [This page gives an overview of the translation process.](https://github.com/processing/p5.js-website/blob/master/contributor_docs/i18n_contribution.md) Alternatively, a student might propose adding another language that is not currently supported.
+* Expected Outcomes: Update of p5js.org translations, or addition of a new language
+* Skills Required: Fluency in a second language besides English, JavaScript, familiarity with Github or version control
+* Difficulty: beginner, intermediate, or advanced
 
 ### + Classroom management system in [p5.js web editor](https://github.com/processing/p5.js-web-editor/)
 An initial [prototype of a classroom management system was created by Zach Rispoli for last year's Google Summer of Code](https://medium.com/@zrispo/a-free-to-use-classrooms-system-for-p5-js-5d7b455ded08). We would like to have this project refined and integrated into the web editor this summer. 
