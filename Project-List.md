@@ -162,33 +162,12 @@ Is there something you think Processing should do, but it currently doesn't?  Pr
 
 ## Processing for Android
 
-### + Augmented Reality (Priority)
-Google will be releasing the stable version of the [ARCore](https://developers.google.com/ar/) API in the coming months, and more generally there is a great interest in the creative applications of AR. Processing for Android currently does not have form of support for AR, and so it would very important to implement a simplified AR API in Processing allowing users to quickly create AR apps in combination with the rest of the Processing core and Android API.
-* Expected Outcomes: New AR renderer, examples, and documentation
-* Skills Required: Java, Android, ARcore
-* Possible Mentors: Sara Di Bartolomeo, Andres Colubri
-* Difficulty: intermediate
-
 ### + Android mode translations (Priority)
 Many users around the world will benefit from a translated Android mode into their native languages. The mode has a relatively small number of text messages that would need to be translated. But this can be solved in general by implementing a new mechanism by which translations can be added to any mode
 * Expected Outcomes: System to add translations of a Processing mode
 * Skills Required: 
 * Possible Mentors:
 * Difficulty: intermediate
-
-### + New build toolchain
-The Android mode and core library build toolchain still uses Ant and Eclipse as the IDE, although Gradle build files are also provided as an alternative. Some steps (such as updating dependencies, creating Maven artifacts) need to be performed manually. Updating this legacy build chain would help maintenance and incorporating new contributors.
-* Expected Outcomes: Updated and streamlined build toolchain
-* Skills Required: Gradle, Java, Android library development
-* Possible Mentors: Andres Colubri
-* Difficulty: intermediate
-
-### + Android Debugger
-The integrated debugger is available only in the Java mode, but would be as useful in the Android mode as well. 
-* Expected Outcomes: Integrated debugger for Android mode
-* Skills Required: Advanced Android development
-* Possible Mentors:
-* Difficulty: advanced
 
 ## Processing Python
 
