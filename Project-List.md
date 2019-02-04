@@ -162,12 +162,19 @@ Is there something you think Processing should do, but it currently doesn't?  Pr
 
 ## Processing for Android
 
-### + Android mode translations (Priority)
-Many users around the world will benefit from a translated Android mode into their native languages. The mode has a relatively small number of text messages that would need to be translated. But this can be solved in general by implementing a new mechanism by which translations can be added to any mode
-* Expected Outcomes: System to add translations of a Processing mode
-* Skills Required: 
-* Possible Mentors:
+### + Revisit Android SDK and emulator installer system
+The Android mode downloads and installs the SDK and emulator files automatically, however, due to Google's continues updates to Android, we may be falling behind in the mode. We need to make sure that our installer works as intended across platforms and uses the most recent SDK and emulator files. Some things are not working at this point already, such as download and installation progress, and the ability to apply patches, and have anecdotal evidence that Intel's HAMX installer is failing so that the emulator acceleration is disabled.
+* Expected Outcomes: Up-to-date SDK and emulator installer
+* Skills Required: Github, Android development
+* Possible Mentors: Andres Colubri
 * Difficulty: intermediate
+
+### + Update OpenGL renderer to use OpenGL ES 3.0 and GLSL 3.0
+Currently the OpenGL renderer in the Android mode uses OpenGL ES 2.0 and GLSL 2.0. With OpenGL ES 3.0 support at [over 70%](https://developer.android.com/about/dashboards/#OpenGL) across devices, this is a good time to update.
+* Expected Outcomes: Updated core OpenGL library in Android mode
+* Skills Required: Android development, OpenGL ES, GLSL
+* Possible Mentors: Andres Colubri
+* Difficulty: advanced
 
 ## Processing Python
 
@@ -253,8 +260,8 @@ There are a number of smaller projects that could be handled by someone who does
 ## Processing for Android
 
 ### Android Ideas
-* Improve SDK updater, so it properly shows download and installation progress, and also it's able to apply patches.
-* Incorporate support for the kotlin language, which is very popular among Android developers.
+* Incorporate support for the Kotlin language, which is very popular among Android developers, either as part of the Android mode, or as a new mode.
+* Translations: we should start translating both the mode and the documentation in the website (tutorials, reference, etc.) to other languages. This requires some minor code changes in the mode, but mostly the contributions from native speakers of other languages who also speak English and so can help with the translations.
 * Video/Media library for Processing Android? This would probably wrap the [media engine](http://developer.android.com/reference/android/media/package-summary.html) and [player](http://developer.android.com/reference/android/media/MediaPlayer.html) already available in Android. A former GSoC student developed a [video library](https://github.com/omerjerk/processing-video-android) for the Android mode, supports video playback and camera capture through OpenGL textures for good performance. Perhaps it can be continued/expanded. 
 
 ### + Processing Android Community Outreach
