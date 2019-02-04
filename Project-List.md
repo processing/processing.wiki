@@ -130,7 +130,7 @@ The video library for Processing uses an engine built on top of [GStreamer](http
 * Difficulty: intermediate, advanced
 
 ### + New OpenGL Renderer (Priority)
-JOGL's development [has slowed down](https://github.com/sgothel/jogl/commits/master) considerably during the last few years, so it may be a good idea to work on a [LWJGL](https://www.lwjgl.org/)-based renderer, even as a contributed library at first. We have created a fork of [processing-core](https://github.com/codeanticode/processing) that uses LWJGL, it runs but is is not yet completely functional, but could serve as a starting point.
+JOGL's development [has slowed down](https://github.com/sgothel/jogl/commits/master) considerably during the last few years, so it may be a good idea to work on a [LWJGL](https://www.lwjgl.org/)-based renderer, even as a contributed library at first. We have created a LWJGL-based [rendering library](https://github.com/codeanticode/processing-lwjgl/), it runs but is is not yet completely functional, but could serve as a starting point.
 * Expected Outcomes: New library using LWJGL that can later be integrated into the core renderer
 * Skills Required: Java, OpenGL
 * Possible Mentors: Andres Colubri
