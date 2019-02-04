@@ -115,13 +115,6 @@ Implement a better way to understand how people use Processing. We collect stats
 * Possible Mentors: Casey Reas
 * Difficulty: beginner tech / advanced design
 
-### + Sound (High Priority)
-The [Sound](https://github.com/processing/processing-sound) Library need to be updated to work with recent changes to OS X and Windows 10. We feel the library has the correct API, but it needs core infrastructure work to operate better.
-* Expected Outcomes: Updated full release of the Sound library
-* Skills Required: Java, JNI
-* Possible Mentors: Wilm Thoben
-* Difficulty: intermediate
-
 ### + Video (Priority)
 The video library for Processing uses an engine built on top of [GStreamer](http://gstreamer.freedesktop.org/). During the previous years there have been different efforts to update GStreamer to more contemporary (1.x) versions, and we currently have a [2.0 beta version](https://github.com/processing/processing-video/releases/tag/r3-v2.0-beta1) of the video library that uses the most recent version of GStreamer 1.x (1.12.3) and the [gst1-java-core](https://github.com/gstreamer-java/gst1-java-core) Java-GStreamer bindings, based on this [fork](https://github.com/gohai/processing-video) from [Gottfried Haider](https://github.com/gohai). Even though this beta version of the library works on Linux, macOS, and Windows, it needs addressing [some issues](https://github.com/processing/processing-video/pull/84#issue-276600018) to become the default.
 * Expected Outcomes: Updated stable 2.0 release of the Video library
