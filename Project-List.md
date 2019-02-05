@@ -72,27 +72,18 @@ An initial [prototype of a classroom management system was created by Zach Rispo
 * Possible Mentors: Jason Sigal
 * Difficulty: intermediate
 
-### + Algorithmic Composition with [p5.Sound](https://github.com/processing/p5.js-sound/)
-Build off of last summer’s GSoC work (development of p5 Synth, Effects, and p5.SoundLoop—the audio equivalent to p5’s `draw` loop) to create examples that apply concepts from Nature of Code and Processing to sound & music composition.
+### + Modularize [p5.Sound](https://github.com/processing/p5.js-sound/) library, update & improve infrastructure
+There are several issues that a GSoC student could address, with a focus on utilizing p5.sound in modern web projects, utilizing tools that can improve the developer experience, and decoupling the components of the library.
 * Expected Outcomes:
-  - A collection of examples that can be used by educators and people with an interest in music + code
-  - Improved documentation for the features utilized by these examples
-  - Refinements to the p5.sound library that make such examples possible
-* Skills Required: Interest in music + algorithms, JavaScript
-* Possible Mentors: Jason Sigal
-* Difficulty: intermediate
-
-### + Modularize [p5.Sound](https://github.com/processing/p5.js-sound/) library & improve infrastructure
-There are several issues that a GSoC student could address, with a focus on utilizing p5.sound in modern web projects and decoupling the components of the library.
-* Expected Outcomes:
+  - Improved experience for p5 sound developers who can use the latest JavaScript beyond ES5
+  - Developers have sourcemaps for easier debugging
   - Our GitHub becomes focused on issues, rather than questions, because we have examples covering common usage scenarios
-  - Create examples that show how to upload sound files to a server (#[211](https://github.com/processing/p5.js-sound/issues/211))
-  - Create examples of importing p5.sound in Webpack module bundler; use with frameworks like [Angular](https://github.com/processing/p5.js-sound/issues/229) and React 
-Decouple p5.sound from p5.js
-  - Examples of using p5.sound with other sound libraries, especially Tone.js (for interactive music) and Meyda (#[228](https://github.com/processing/p5.js-sound/issues/228)) (for audio visualization)
+    - Create examples that show how to upload sound files to a server (#[211](https://github.com/processing/p5.js-sound/issues/211))
+    - Create examples of importing p5.sound in Webpack module bundler; use with frameworks like [Angular](https://github.com/processing/p5.js-sound/issues/229) and React 
+    - Examples of using p5.sound with other sound libraries, especially Tone.js (for interactive music) and Meyda (#[228](https://github.com/processing/p5.js-sound/issues/228)) (for audio visualization)
   - Increase unit testing coverage
+    - Continuous Integration with Travis CI on every pull request
   - p5.sound can be used with or without p5.js, and in combination with other Web Audio libraries like Tone.JS and Meyda
-  - Resolve `.value` deprecation notice (#[233](https://github.com/processing/p5.js-sound/issues/233))
 * Skills Required: JavaScript
 * Possible Mentors: Jason Sigal
 * Difficulty: intermediate
