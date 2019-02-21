@@ -164,10 +164,10 @@ Currently the OpenGL renderer in the Android mode uses OpenGL ES 2.0 and GLSL 2.
 
 ### + Native Python and Processing (Priority)
 We have started work on a native (C Python) version of Processing. While it doesn't have the advantage of library support that we get from the current Jython-based implementation, it opens up other ways to extend Processing with Python's syntax, features (numpy, scipy), and considerable base of support. This has been developed by Abhik Pal during Summer of Code 2017 and 2018 as [p5py](https://p5py.github.io/). We hope to make additional progress in this exciting work in 2019.
-* Expected Outcomes: Add missing features to bring it on par with Processing(Java) api, performance improvements and optimizations especially on Mac/Linux, code examples and documentation. 
+* Expected Outcomes: Add missing features to bring it on par with Processing (Java) API, performance improvements and optimizations especially on Mac/Linux, code examples and documentation. 
     * Improve OpenGL Rendering to support high res displays [#19](https://github.com/p5py/p5/issues/19) - Explore moving tessellation of shapes to OpenGL (similar to Processing Java)
-    * Improve Shape class to support beginContour(), endContour(), SVG support, etc to bring it up to par with Processing Java
-    * Add support for smooth(), stroke_cap(), stroke_join(), etc. Will require knowledge of OpenGL shaders.
+    * Improve Shape class to support `beginContour()`, `endContour()`, SVG support, etc to bring it up to par with Processing Java
+    * Add support for `smooth()`, `stroke_cap()`, `stroke_join()`, etc. Will require knowledge of OpenGL shaders.
     * Improve font support and build on the prototype from last year. Large parts will have to be rewritten as last year's prototype was not very efficient.
     * Add video and sound support.
     * Investigate porting popular Processing libraries to p5py
