@@ -92,7 +92,21 @@ Currently the framework exists for adding tests, using [Enzyme](https://airbnb.i
 * Possible Mentors: Cassie Tarakajian
 * Difficulty: intermediate
 
-- mobile/responsive development
+### + Internationalization
+Currently the p5.js website supports translations for Spanish and Simplified Chinese; however, the web editor includes no translations. This project would add the framework for adding internationalization, and add the mostly finished translations for Spanish.
+* Expected Outcomes: Integration of a React internationalization library, and addition of one translation
+* Skills Required: JavaScript, HTML, React, Github
+* Possible Mentors: Cassie Tarakajian
+* Difficulty: intermediate
+
+### + Mobile/Responsive Design Implementation
+Currently, there exists [designs](https://scene.zeplin.io/project/55f746c54a02e1e50e0632c3) for mobile/responsive views that have not yet been implemented. This project would consist of implementing a subset of these views.
+* Expected Outcomes: Improved functionality of web editor on tablets and phones
+* Skills Required: JavaScript, HTML, React, CSS, Github
+* Possible Mentors: Cassie Tarakajian
+* Difficulty: intermediate
+
+### + Other 
 - exploring/searching sketches feature
 - a few small existing tickets - i.e. public/private sketches, uploading assets from a URL, and so on
 - implementing design changes
