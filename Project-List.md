@@ -117,12 +117,24 @@ The web editor supports the usage of images, videos, and other assets. There are
 * Possible Mentors: Cassie Tarakajian
 * Difficulty: intermediate
 
+### Search in Sketch List
+Captured as [p5.js-web-editor#231](https://github.com/processing/p5.js-web-editor/issues/231), the ability to search though a list of sketches via a text input.
+* Expected Outcomes: An implemented sketch search feature.
+* Skills Required: JavaScript, HTML, React, CSS, Github
+* Possible Mentors: Cassie Tarakajian
+* Difficulty: easy
+
+### Library Management
+One of the oldest tickets, [p5.js-web-editor#4](https://github.com/processing/p5.js-web-editor/issues/4) allows users to upload and manage different libraries as part of their sketches.
+* Expected Outcomes: A UI for managing library dependencies
+* Skills Required: JavaScript, HTML, React, CSS, Github
+* Possible Mentors: Cassie Tarakajian
+* Difficulty: advanced
+
 ### + Other Ideas
 - code refactoring and clean up
-- exploring/searching sketches feature
-- a few small existing tickets - i.e. public/private sketches, and so on
+- public/private sketches
 - implementing design changes
-- make the code editor even more beginner friendly
 
 ## Processing
 
