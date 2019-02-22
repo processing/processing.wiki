@@ -48,20 +48,6 @@ Currently the p5.js website supports translations for Spanish and Simplified Chi
 * Skills Required: Fluency in a second language besides English, JavaScript, familiarity with Github or version control
 * Difficulty: beginner, intermediate, or advanced
 
-### + Classroom management system in [p5.js web editor](https://github.com/processing/p5.js-web-editor/)
-An initial [prototype of a classroom management system was created by Zach Rispoli for last year's Google Summer of Code](https://medium.com/@zrispo/a-free-to-use-classrooms-system-for-p5-js-5d7b455ded08). We would like to have this project refined and integrated into the web editor this summer. 
-* Expected Outcomes: A page for each class that includes the following:
-    * Classroom name
-    * Usernames of all instructors
-    * Usernames of all students
-    * Classroom description
-    * Classroom image/thumbnail
-    * List of assignments
-    * List of sketches submitted to each assignment
-* Skills Required: Familiarity with Github and version control, web development with React.
-* Possible Mentors: Cassie Tarakajian, Daniel Shiffman
-* Difficulty: advanced
-
 ### + Utilize the Audio Worklet in [p5.Sound](https://github.com/processing/p5.js-sound/) library
 [Audio Worklet](https://googlechromelabs.github.io/web-audio-samples/audio-worklet/) (now available in Chrome Beta) opens up many exciting possibilities for the Web Audio API. It allows us to process audio efficiently on the audio thread, and it will replace the deprecated ScriptProcessorNode.
 * Expected Outcomes:
@@ -94,6 +80,14 @@ Is there something you think p5.js should do, but it currently doesn't?  p5.js c
 * Skills Required: JavaScript, HTML, CSS, Github
 * Possible Mentors: Daniel Shiffman
 * Difficulty: intermediate
+
+## p5.js Web Editor
+- adding test coverage
+- mobile/responsive development
+- exploring/searching sketches feature
+- a few small existing tickets - i.e. public/private sketches, uploading assets from a URL, and so on
+- implementing design changes
+- make the code editor even more beginner friendly
 
 ## Processing
 
@@ -184,13 +178,6 @@ We have started work on a native (C Python) version of Processing. While it does
 * Difficulty: advanced
 
 # Ongoing Projects
-
-## p5.js Web Editor
-- mobile/responsive development
-- exploring/searching sketches feature
-- a few small existing tickets - i.e. public/private sketches, uploading assets from a URL, and so on
-- implementing design changes
-- make the code editor even more beginner friendly
 
 ## Processing
 
