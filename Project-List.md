@@ -111,7 +111,7 @@ The web editor supports the usage of images, videos, and other assets. There are
 * [p5.js-web-editor#375](https://github.com/processing/p5.js-web-editor/issues/375) - upload files by dragging them anywhere in the editor
 * [p5.js-web-editor#673](https://github.com/processing/p5.js-web-editor/issues/673) - upload a folder of assets
 * [p5.js-web-editor#387](https://github.com/processing/p5.js-web-editor/issues/387) - upload files by entering a url
-* bugfixes, including [p5.js-web-editor#377](https://github.com/processing/p5.js-web-editor/issues/377), [p5.js-web-editor#403](https://github.com/processing/p5.js-web-editor/issues/403)
+* bugfixes, including [p5.js-web-editor#377](https://github.com/processing/p5.js-web-editor/issues/377), [p5.js-web-editor#403](https://github.com/processing/p5.js-web-editor/issues/403), [p5.js-web-editor#496](https://github.com/processing/p5.js-web-editor/issues/496), [p5.js-web-editor#645](https://github.com/processing/p5.js-web-editor/issues/645)
 * Expected Outcomes: Improved asset uploading workflow
 * Skills Required: JavaScript, HTML, React, CSS, Github
 * Possible Mentors: Cassie Tarakajian
@@ -120,7 +120,7 @@ The web editor supports the usage of images, videos, and other assets. There are
 ### + Other Ideas
 - code refactoring and clean up
 - exploring/searching sketches feature
-- a few small existing tickets - i.e. public/private sketches, uploading assets from a URL, and so on
+- a few small existing tickets - i.e. public/private sketches, and so on
 - implementing design changes
 - make the code editor even more beginner friendly
 
