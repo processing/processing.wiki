@@ -106,7 +106,19 @@ Currently, there exists [designs](https://scene.zeplin.io/project/55f746c54a02e1
 * Possible Mentors: Cassie Tarakajian
 * Difficulty: intermediate
 
-### + Other 
+### + Asset Uploading Improvements
+The web editor supports the usage of images, videos, and other assets. There are a few open tickets to improve this workflow:
+* [p5.js-web-editor#375](https://github.com/processing/p5.js-web-editor/issues/375) - upload files by dragging them anywhere in the editor
+* [p5.js-web-editor#673](https://github.com/processing/p5.js-web-editor/issues/673) - upload a folder of assets
+* [p5.js-web-editor#387](https://github.com/processing/p5.js-web-editor/issues/387) - upload files by entering a url
+* bugfixes, including [p5.js-web-editor#377](https://github.com/processing/p5.js-web-editor/issues/377), [p5.js-web-editor#403](https://github.com/processing/p5.js-web-editor/issues/403)
+* Expected Outcomes: Improved asset uploading workflow
+* Skills Required: JavaScript, HTML, React, CSS, Github
+* Possible Mentors: Cassie Tarakajian
+* Difficulty: intermediate
+
+### + Other Ideas
+- code refactoring and clean up
 - exploring/searching sketches feature
 - a few small existing tickets - i.e. public/private sketches, uploading assets from a URL, and so on
 - implementing design changes
