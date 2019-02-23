@@ -66,7 +66,7 @@ There are several issues that a GSoC student could address, with a focus on util
   - Our GitHub becomes focused on issues, rather than questions, because we have examples covering common usage scenarios
     - Create examples that show how to upload sound files to a server (#[211](https://github.com/processing/p5.js-sound/issues/211))
     - Create examples of importing p5.sound in Webpack module bundler; use with frameworks like [Angular](https://github.com/processing/p5.js-sound/issues/229) and React 
-    - Examples of using p5.sound with other sound libraries, especially Tone.js (for interactive music) and Meyda (#[228](https://github.com/processing/p5.js-sound/issues/228)) (for audio visualization)
+    - Examples of using p5.sound with other sound libraries, especially Meyda (#[228](https://github.com/processing/p5.js-sound/issues/228)) (for audio visualization)
   - Increase unit testing coverage
     - Continuous Integration with Travis CI on every pull request
   - p5.sound can be used with or without p5.js, and in combination with other Web Audio libraries like Tone.JS and Meyda
