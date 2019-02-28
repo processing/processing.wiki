@@ -38,6 +38,7 @@ Currently the p5.js website supports translations for Spanish and Simplified Chi
 We are aiming for a 1.0 release in early 2020, see this [roadmap](https://github.com/processing/p5.js/blob/master/developer_docs/roadmap.md) for plans. As part of this release, we would like to also release a new curated set of examples on the p5.js website. This project would involve identifying and curating an artist list, reaching out to them for existing examples or inviting them to make new ones, gathering and standardizing the files, and adding them to the p5.js website.
 * Expected Outcomes: Updated set of p5.js examples for p5.js website for 1.0 release
 * Skills Required: JavaScript, HTML, CSS, communication skills
+* Possible Mentors: Lauren McCarthy, Stalgia Grigg
 * Difficulty: beginner, intermediate, or advanced
 
 ### + Update p5.js library to ES6
