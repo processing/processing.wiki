@@ -28,6 +28,25 @@ The Processing Foundation participated in GSoC from 2011-2015 and 2017-2018. To 
 
 [p5.js](http://p5js.org) is a JavaScript library that starts with the original goal of Processing, to make coding accessible for artists, designers, educators, beginners, and reinterprets this for today's web. Using the original metaphor of a software sketchbook, p5.js has a full set of drawing functionality. However, you’re not limited to your drawing canvas, you can think of your whole browser page as your sketch! p5.js has addon libraries that make it easy to interact with other HTML5 objects, including text, input, video, webcam, and sound. p5.js is a new interpretation of Processing, not an emulation or port, and it is in active development.
 
+### + Internationalization improvements
+Currently the p5.js website supports translations for Spanish and Simplified Chinese. Both of these could use updated translations for sections of the text. [This page gives an overview of the translation process.](https://github.com/processing/p5.js-website/blob/master/contributor_docs/i18n_contribution.md) Alternatively, a student might propose adding another language that is not currently supported.
+* Expected Outcomes: Update of p5js.org translations, or addition of a new language
+* Skills Required: Fluency in a second language besides English, JavaScript, familiarity with Github or version control
+* Difficulty: beginner, intermediate, or advanced
+
+### + Curate set of p5.js examples for 1.0 release
+We are aiming for a 1.0 release in early 2020, see this [roadmap](https://github.com/processing/p5.js/blob/master/developer_docs/roadmap.md) for plans. As part of this release, we would like to also release a new curated set of examples on the p5.js website. This project would involve identifying and curating an artist list, reaching out to them for existing examples or inviting them to make new ones, gathering and standardizing the files, and adding them to the p5.js website.
+* Expected Outcomes: Updated set of p5.js examples for p5.js website for 1.0 release
+* Skills Required: JavaScript, HTML, CSS, communication skills
+* Difficulty: beginner, intermediate, or advanced
+
+### + Update p5.js library to ES6
+Currently the p5.js library is written in ES5. We are in the process of updating the examples and reference materials, but the codebase itself still needs updating to ES6. This project would involve making this update across the library and updating documentation as needed. Also see issues [#2215](https://github.com/processing/p5.js/issues/2215) and [#3424](https://github.com/processing/p5.js/issues/3424) and [#3418](https://github.com/processing/p5.js/issues/3418).
+* Expected Outcomes: p5.js codebase updated to ES6
+* Skills Required: JavaScript, familiarity with Github or version control
+* Possible Mentors: Lauren McCarthy, TBD
+* Difficulty: intermediate, advanced
+
 ### + Improving p5.js WebGL/3D functionality
 This project would involve extending the 3D API by implementing missing primitives in p5.js WebGL mode, including a subset of [point](https://github.com/processing/p5.js/issues/2184), [arc](https://github.com/processing/p5.js/issues/2181), [image](https://github.com/processing/p5.js/issues/2182), [text](https://github.com/processing/p5.js/issues/2183), [bezierVertex](https://github.com/processing/p5.js/issues/2185), [curveVertex](https://github.com/processing/p5.js/issues/2186), and [quadraticVertex](https://github.com/processing/p5.js/issues/2187). In addition to implementing the code functionality, a successful project would also address documentation, updated examples, and unit tests.
 You can learn more about the current WebGl architecture [here](https://github.com/processing/p5.js/wiki/WebGL-Module-Architecture) and see all open issues [here](https://github.com/processing/p5.js/issues?utf8=%E2%9C%93&q=is%3Aissue%20is%3Aopen%20webgl).
@@ -36,17 +55,23 @@ You can learn more about the current WebGl architecture [here](https://github.co
 * Possible Mentors: Kate Hollenbach, Stalgia Grigg
 * Difficulty: intermediate, advanced
 
+### + Improve p5.js unit tests
+Currently, p5.js has a number of [unit tests](https://github.com/processing/p5.js/tree/master/developer_docs#unit-tests) that are run when the library is built. This project would start with a survey to understand which areas are in need of unit tests and which are sufficiently covered. Then the student would implement the needed tests. They may post issues for some sections of missing tests to invite the contributor community to help in completing the unit test coverage. This project would also ideally include a tutorial covering the basics of unit testing for p5.js and how to write and add them, so new contributors can learn how.
+* Expected Outcomes: More complete unit test coverage, p5.js unit testing tutorial
+* Skills Required: JavaScript, familiarity with Github or version control
+* Difficulty: intermediate, advanced
+
+### + Improve Friendly Error System (FES) and documentation
+The Friendly Error System (FES) is a system designed to help new programmers with common user errors as they get started learning. It catches common beginning errors and provides clear language and links to help a user resolve the error. This project would involve improving the FES code and documentation. This might mean things like updating the [FES developer doc](https://github.com/processing/p5.js/blob/master/developer_docs/friendly_error_system.md), adding comments inline to [the code](https://github.com/processing/p5.js/blob/master/src/core/error_helpers.js), and proposing and implementing new features. Another big goal we have is to [add internationalization/localization to the FES](https://github.com/processing/p5.js/issues/3390) so error messages may be given in different languages.
+* Expected Outcomes: Improvement of p5.js FES and documentation
+* Skills Required: JavaScript, familiarity with Github or version control
+* Difficulty: intermediate, advanced
+
 ### + Adding GIF support
 Currently, animated .gif files loaded via `loadImage()` and displayed via `image()` will display as static images. A current workaround is to use the `createImg()` function, but this adds complexity and it would be nice for gifs to work with the core `image()` function. 
 * Expected Outcomes: Implementation of GIF support in `loadImage()` and `image()` functions.
 * Skills Required: JavaScript, familiarity with Github or version control
 * Difficulty: intermediate, advanced
-
-### + Internationalization improvements
-Currently the p5.js website supports translations for Spanish and Simplified Chinese. Both of these could use updated translations for sections of the text. [This page gives an overview of the translation process.](https://github.com/processing/p5.js-website/blob/master/contributor_docs/i18n_contribution.md) Alternatively, a student might propose adding another language that is not currently supported.
-* Expected Outcomes: Update of p5js.org translations, or addition of a new language
-* Skills Required: Fluency in a second language besides English, JavaScript, familiarity with Github or version control
-* Difficulty: beginner, intermediate, or advanced
 
 ### + Utilize the Audio Worklet in [p5.Sound](https://github.com/processing/p5.js-sound/) library
 [Audio Worklet](https://googlechromelabs.github.io/web-audio-samples/audio-worklet/) (now available in Chrome Beta) opens up many exciting possibilities for the Web Audio API. It allows us to process audio efficiently on the audio thread, and it will replace the deprecated ScriptProcessorNode.
@@ -75,7 +100,7 @@ There are several issues that a GSoC student could address, with a focus on util
 * Difficulty: intermediate
 
 ### + Addon Library Development
-Is there something you think p5.js should do, but it currently doesn't?  p5.js can be extended through [add-ons](https://p5js.org/libraries/) and we're always looking for contributions. Past GSoC library projects include [extending p5 to work with maps](https://github.com/cvalenzuela/Mappa) and [interacting with  other microprocessors from within the browser](https://github.com/sarahgp/p5bots). More information on how to create addon libraries [here](https://github.com/processing/p5.js/wiki/Libraries)
+Is there something you think p5.js should do, but it currently doesn't?  p5.js can be extended through [add-ons](https://p5js.org/libraries/) and we're always looking for contributions. Past GSoC library projects include [extending p5 to work with maps](https://github.com/cvalenzuela/Mappa) and [interacting with  other microprocessors from within the browser](https://github.com/sarahgp/p5bots). More information on how to create addon libraries [here](https://github.com/processing/p5.js/blob/master/developer_docs/creating_libraries.md)
 * Expected Outcomes: A github repository with library code, examples, and documentation. 
 * Skills Required: JavaScript, HTML, CSS, Github
 * Possible Mentors: Daniel Shiffman
