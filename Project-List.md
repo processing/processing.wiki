@@ -111,6 +111,13 @@ Is there something you think p5.js should do, but it currently doesn't?  p5.js c
 
 The [p5.js Web Editor](editor.p5js.org) is an online platform for creating, editing, and sharing p5.js sketches. It was created three years ago, with a public release the fall of 2018, and currently in active development.
 
+### + Add ability to make sketches private
+Currently, all projects are public. This project would allow users to make sketches private if they chose. A possible advanced feature could authorize certain users to see a sketch.
+* Expected Outcomes: a public/private switch for all sketches
+* Skills Required: JavaScript, HTML, CSS, Github
+* Possible Mentors: Cassie Tarakajian
+* Difficulty: Easy
+
 ### + Adding Test Coverage
 Currently the framework exists for adding tests, using [Enzyme](https://airbnb.io/enzyme/) and [Jest](https://jestjs.io/). This is a great project as it would make contributing to the web editor easier, and is self-contained and modular, which makes it easy for a variety of skill levels to work on it.
 * Expected Outcomes: Testing files added to web editor repository
