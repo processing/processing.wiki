@@ -12,7 +12,10 @@ In particular, you might take a look through all of the [issues tagged enhanceme
 
 ## Summer 2019
 
-The Processing Foundation works each summer with students who are interested in contributing to open source. We are in the process of applying for [Google Summer of Code 2019](https://summerofcode.withgoogle.com/). If our application is accepted this page will be updated with information on how to apply.
+The Processing Foundation works each summer with students who are interested in contributing to open source. Processing is participating again in [Google Summer of Code](https://summerofcode.withgoogle.com/) for 2019. Here is how to apply.
+* [Google Summer of Code website](https://summerofcode.withgoogle.com/)
+* [Processing Foundation GSoC Page](https://summerofcode.withgoogle.com/organizations/5693461928345600/)
+* [Application and Eligibility](https://summerofcode.withgoogle.com/get-started/) - Applications open March 25, 2019 at 14:00 (Eastern Daylight Time). 
 
 ### Previous year GSOC reports
 The Processing Foundation participated in GSoC from 2011-2015 and 2017-2018. To get a sense of the kinds of project we work on via GSOC, take a look at these reports.
