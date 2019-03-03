@@ -104,7 +104,7 @@ There are several issues that a GSoC student could address, with a focus on util
 * Difficulty: intermediate
 
 ### Create p5 Music examples - interactive and generative
-- Assist with the development of interactives and code examples for the upcoming online book The Code of Music
+- Assist with the development of interactives and code examples for the upcoming online book The Code of Music, based on the [class taught at NYU ITP](https://luisaph.github.io/the-code-of-music-2018/)
 - Publish a subset of examples on the p5.js website under the category of Music.
 - Investigate integrating Tone.js with p5 more seamlessly. This might mean creating a lightweight wrapper for Tone.
 * Skills Required: JavaScript
