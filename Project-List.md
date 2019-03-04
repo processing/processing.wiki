@@ -48,7 +48,7 @@ We are aiming for a 1.0 release in early 2020, see this [roadmap](https://github
 Currently the p5.js library is written in ES5. We are in the process of updating the examples and reference materials, but the codebase itself still needs updating to ES6. This project would involve making this update across the library and updating documentation as needed. Also see issues [#2215](https://github.com/processing/p5.js/issues/2215) and [#3424](https://github.com/processing/p5.js/issues/3424) and [#3418](https://github.com/processing/p5.js/issues/3418).
 * Expected Outcomes: p5.js codebase updated to ES6
 * Skills Required: JavaScript, familiarity with Github or version control
-* Possible Mentors: Lauren McCarthy, TBD
+* Possible Mentors: TBD
 * Difficulty: intermediate, advanced
 
 ### + Improving p5.js WebGL/3D functionality
