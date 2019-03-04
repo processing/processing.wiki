@@ -180,6 +180,13 @@ One of the oldest tickets, [p5.js-web-editor#4](https://github.com/processing/p5
 * Possible Mentors: Cassie Tarakajian
 * Difficulty: advanced
 
+### + Code Slang-p5.js library
+Is a library that uses slang to code. This project is in the beginning stages of its development. You would be helping shape the beta version of this library. You can see more about the concept here: http://unoseistres.com/work/talks-and-presentations/    
+* Expected Outcomes: Creating the first set of slang functions accompanied with examples. Developing the code logic for the library.
+* Skills Required: JavaScript, familiarity with Github or version control
+* Possible Mentors: Sharon De La Cruz
+* Difficulty: intermediate
+
 ### + Other Ideas
 - code refactoring and clean up
 - public/private sketches
