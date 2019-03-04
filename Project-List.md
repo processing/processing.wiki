@@ -10,7 +10,7 @@ In addition to this list, we track specific bugs and enhancements via github iss
 
 In particular, you might take a look through all of the [issues tagged enhancement](https://github.com/processing/processing/issues?labels=enhancement&page=1&state=open) as well as those [tagged help](https://github.com/processing/processing/issues?q=is%3Aopen+is%3Aissue+label%3Ahelp) in any of our repos.
 
-### If you have questions about an idea or need guidance on forming your proposal, please post to the [Processing Forum](https://discourse.processing.org). This is the best way to get feedback and develop your idea.
+## If you have questions about an idea or need guidance on forming your proposal, please post to the [Processing Forum](https://discourse.processing.org). This is the best way to get feedback and develop your idea. This makes it possible for everyone to learn from your questions and contribute their thoughts.
 
 ## Summer 2019
 
