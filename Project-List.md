@@ -93,10 +93,12 @@ Currently, animated .gif files loaded via `loadImage()` and displayed via `image
 * Possible Mentors: Jason Sigal
 * Difficulty: intermediate
 
-### + Modularize [p5.Sound](https://github.com/processing/p5.js-sound/) library, update & improve infrastructure
-There are several issues that a GSoC student could address, with a focus on utilizing p5.sound in modern web projects, utilizing tools that can improve the developer experience, and decoupling the components of the library.
+### + Modernize examples and codebase of the [p5.Sound](https://github.com/processing/p5.js-sound/) library
+There are several issues that a GSoC student could address, with a focus on utilizing p5.sound in modern web projects, and improving the developer experience.
 * Expected Outcomes:
-  - Improved experience for p5 sound developers who can use the latest JavaScript beyond ES5
+  - All examples  for p5.sound and MediaElements (part of p5.dom) address the [Chrome autoplay policy](https://github.com/processing/p5.js-sound/issues/249)
+  - Update AudioIn for compatibility with latest mobile and desktop browsers
+  - Improved experience for p5 sound developers who can use the latest JavaScript (beyond ES5)
   - Developers have sourcemaps for easier debugging
   - Our GitHub becomes focused on issues, rather than questions, because we have examples covering common usage scenarios
     - Create examples that show how to upload sound files to a server (#[211](https://github.com/processing/p5.js-sound/issues/211))
