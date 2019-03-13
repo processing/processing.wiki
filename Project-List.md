@@ -63,6 +63,14 @@ You can learn more about the current WebGl architecture [here](https://github.co
 * Possible Mentors: Kate Hollenbach, Stalgia Grigg
 * Difficulty: intermediate, advanced
 
+### + Stabilizing and improving p5.xr during Alpha release
+p5.xr is a library for p5.js that enables [WebXR](https://github.com/immersive-web/webxr) capabilities with p5 sketches. The goal of the library is to allow p5.js sketches to become multiplatform AR or VR projects with little added code. The planned initial release for the project is early summer 2019. This project would involve working alongside Stalgia Grigg to stabilize the library, develop the pre/post release roadmap, test functionality, and expand features in the time leading up to the release as well as immediately afterwards. A successful project would also need to produce clear documentation.
+This project will rely heavily on the WebGL Renderer for p5.js. You can learn more about the current WebGl architecture [here](https://github.com/processing/p5.js/wiki/WebGL-Module-Architecture) and the WebXR API [here](https://immersive-web.github.io/webxr-reference/webxr-device-api/).
+* Expected Outcomes: Major contributions in all or some of the following: stabilization, documentation, testing, and feature implementation for p5.xr library. The specific expectations will be developed with mentor at beginning of summer.
+* Skills Required: JavaScript, experience with WebGL or GL programming, familiarity with AR/VR familiarity with Github or version control
+* Possible Mentors: Stalgia Grigg
+* Difficulty: intermediate, advanced
+
 ### + Improve p5.js unit tests
 Currently, p5.js has a number of [unit tests](https://github.com/processing/p5.js/tree/master/developer_docs#unit-tests) that are run when the library is built. This project would start with a survey to understand which areas are in need of unit tests and which are sufficiently covered. Then the student would implement the needed tests. They may post issues for some sections of missing tests to invite the contributor community to help in completing the unit test coverage. This project would also ideally include a tutorial covering the basics of unit testing for p5.js and how to write and add them, so new contributors can learn how.
 * Expected Outcomes: More complete unit test coverage, p5.js unit testing tutorial
