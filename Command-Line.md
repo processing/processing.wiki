@@ -43,7 +43,7 @@ https://github.com/processing/processing/wiki/Command-Line
 
 ### Example and Explanation
 
-` processing-java --sketch=/full/path/to/your/sketch/dir --output=/full/path/to/your/output/dir --force --run`
+` processing-java --sketch=/full/path/to/your/sketch/dir --output=/path/to/output/dir --force --run`
 
 This is an example of processing-java running a sketch.
 
@@ -72,3 +72,4 @@ Cause: the dir containing the sketch is different from the sketch name
     you run into trouble, please let us know by posting a bug report.
     Note that even though the compiler can run in headless mode,
     Processing sketches still cannot.
+-   You cann
