@@ -257,7 +257,7 @@ Is there something you think Processing should do, but it currently doesn't?  Pr
 ## Processing for Android
 
 ### + Revisit Android SDK and emulator installer system
-The Android mode downloads and installs the SDK and emulator files automatically, however, due to Google's continues updates to Android, we may be falling behind in the mode. We need to make sure that our installer works as intended across platforms and uses the most recent SDK and emulator files. Some things are not working at this point already, such as download and installation progress, and the ability to apply patches, and have anecdotal evidence that Intel's HAMX installer is failing so that the emulator acceleration is disabled.
+The Android mode downloads and installs the SDK and emulator files automatically, however, due to Google's continues updates to Android, we may be falling behind in the mode. We need to make sure that our installer works as intended across platforms and uses the most recent SDK and emulator files. Some things are not working at this point already, such as download and installation progress, and the ability to apply patches, and have anecdotal evidence that Intel's HAXM installer is failing so that the emulator acceleration is disabled.
 * Expected Outcomes: Up-to-date SDK and emulator installer
 * Skills Required: Github, Android development
 * Possible Mentors: Andres Colubri
