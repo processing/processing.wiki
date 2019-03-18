@@ -47,13 +47,6 @@ We are aiming for a 1.0 release in early 2020, see this [roadmap](https://github
 * Possible Mentors: Lauren McCarthy, Stalgia Grigg
 * Difficulty: beginner, intermediate, or advanced
 
-### + Update p5.js library to ES6
-Currently the p5.js library is written in ES5. We are in the process of updating the examples and reference materials, but the codebase itself still needs updating to ES6. This project would involve making this update across the library and updating documentation as needed. Also see issues [#2215](https://github.com/processing/p5.js/issues/2215) and [#3424](https://github.com/processing/p5.js/issues/3424) and [#3418](https://github.com/processing/p5.js/issues/3418).
-* Expected Outcomes: p5.js codebase updated to ES6
-* Skills Required: JavaScript, familiarity with Github or version control
-* Possible Mentors: Evelyn Masso
-* Difficulty: intermediate, advanced
-
 ### + Improving p5.js WebGL/3D functionality
 This project would involve extending the 3D API and adding to the general functionality, performance, clarity of documentation, and usability for p5's 3D API. An example for a project that fits within this may be improving the lighting fidelity and options to be more in line with Processing OpenGL mode, or improving performance of the WebGL Renderer by refactoring sections of the codebase to avoid redundant WebGL function calls/expand caching. These are two possible options but you are welcome to submit project proposals that suggest alternate ideas for what might signify a major improvement to p5's 3D functionality. 
 In addition to implementing the code functionality, a successful project would also address documentation, updated examples, and unit tests.
