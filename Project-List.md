@@ -209,13 +209,6 @@ One of the oldest tickets, [p5.js-web-editor#4](https://github.com/processing/p5
 
 The desktop version of Processing has ~250,000 unique users. Daily, there are 25-30,000 people who make use of the PDE. We want to improve the experience those people have with the software, and need far more people than just the tiny team of contributors.
 
-### + Analytical Visualization Tools (Priority)
-Implement a better way to understand how people use Processing. We collect stats on the number of people using Processing, what version they're on, what OS, etc. We also collect stats for what people have installed so that we know where to put our efforts for Libraries, Modes, and Tools. At the moment, these are looked at manually when we're trying to make decisions ([documentation of how to access the data](https://github.com/processing/processing/wiki/Usage-Statistics)).  But it'd be great to have a better way to share these with the community in an ongoing basis (Scratch does a [nice job](https://scratch.mit.edu/statistics/) with this), and also for us to keep an eye on how things are going.
-* Expected Outcomes: Series of scripts and web visualizations
-* Skills Required: JavaScript, HTML/CSS
-* Possible Mentors: Casey Reas
-* Difficulty: beginner tech / advanced design
-
 ### + Video (Priority)
 The video library for Processing uses an engine built on top of [GStreamer](http://gstreamer.freedesktop.org/). During the previous years there have been different efforts to update GStreamer to more contemporary (1.x) versions, and we currently have a [2.0 beta version](https://github.com/processing/processing-video/releases/tag/r3-v2.0-beta1) of the video library that uses the most recent version of GStreamer 1.x (1.12.3) and the [gst1-java-core](https://github.com/gstreamer-java/gst1-java-core) Java-GStreamer bindings, based on this [fork](https://github.com/gohai/processing-video) from [Gottfried Haider](https://github.com/gohai). Even though this beta version of the library works on Linux, macOS, and Windows, it needs addressing [some issues](https://github.com/processing/processing-video/pull/84#issue-276600018) to become the default.
 * Expected Outcomes: Updated stable 2.0 release of the Video library
@@ -230,19 +223,19 @@ JOGL's development [has slowed down](https://github.com/sgothel/jogl/commits/mas
 * Possible Mentors: Andres Colubri
 * Difficulty: advanced
 
-### + Development Environment: Beginner/New User Experience Features
-The initial experience of using Processing should be improved. We have 100s of examples, and a better way to get people started with the PDE would be to introduce more of them, along with the tutorials, as part of the initial experience with the PDE. This work might also include improving or expanding upon the tutorials as well.
-* Expected Outcomes: Variable; maybe a set of loading screens, documentation built-in to the editor, a set of new Tools to guide beginners
-* Skills Required: Java
-* Possible Mentors: Scott Murray, Daniel Shiffman
-* Difficulty: beginner, intermediate
-
 ### + Development Environment: Processing Language Server
 The Processing Development Environment (PDE) is currently built in Java, using custom components that make use of Java's “Swing” library, which is even more outdated now than when it was first released. Long-term we are considering moving to a JavaScript-based solution that would 1) allow more people to contribute to its further development, 2) provide better support for building the UI, 3) have more visually consistent cross-platform results, and 4) potentially open up other ways to distribute the PDE. In order for this to happen, we would like to first create a Processing "[Language Server](https://langserver.org/)" In addition to a new PDE itself, this would allow for more sophisticated integration with existing code editors like Visual Studio Code, Atom, and more.
 * Expected Outcomes: Working Processing/Java Language Server ~Working prototype of a JavaScript IDE for Processing~
 * Skills Required: Java Development
 * Possible Mentors: Manindra Moharana, Casey Reas
 * Difficulty: advanced
+
+### + Analytical Visualization Tools
+Implement a better way to understand how people use Processing. We collect stats on the number of people using Processing, what version they're on, what OS, etc. We also collect stats for what people have installed so that we know where to put our efforts for Libraries, Modes, and Tools. At the moment, these are looked at manually when we're trying to make decisions ([documentation of how to access the data](https://github.com/processing/processing/wiki/Usage-Statistics)).  But it'd be great to have a better way to share these with the community in an ongoing basis (Scratch does a [nice job](https://scratch.mit.edu/statistics/) with this), and also for us to keep an eye on how things are going.
+* Expected Outcomes: Series of scripts and web visualizations
+* Skills Required: JavaScript, HTML/CSS
+* Possible Mentors: Casey Reas
+* Difficulty: beginner tech / advanced design
 
 ### + Library Development
 Is there something you think Processing should do, but it currently doesn't?  Processing can be extended through [libraries](https://processing.org/reference/libraries/) and we're always looking for contributions.  Instructions for building libraries are here on the [GitHub wiki](https://github.com/processing/processing/wiki). Past GSoC library projects include an [Image Processing Library to Ease Differentiation of Colors for People with Colorblindness](https://medium.com/@ProcessingOrg/image-processing-library-to-ease-differentiation-of-colors-for-people-with-colorblindness-cc550f0670e0) and [Kinect v2 Processing library for Windows](http://codigogenerativo.com/kinectpv2/).
