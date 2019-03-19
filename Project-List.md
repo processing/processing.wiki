@@ -253,7 +253,7 @@ The Android mode downloads and installs the SDK and emulator files automatically
 * Difficulty: intermediate
 
 ### + Update OpenGL renderer to use OpenGL ES 3.0 and GLSL 3.0
-Currently the OpenGL renderer in the Android mode uses OpenGL ES 2.0 and GLSL 2.0. With OpenGL ES 3.0 support at [over 70%](https://developer.android.com/about/dashboards/#OpenGL) across devices, this is a good time to update.
+Currently the OpenGL renderer in the Android mode uses OpenGL ES 2.0 and GLSL 2.0. With OpenGL ES 3.0 support at [over 70%](https://developer.android.com/about/dashboards/#OpenGL) across devices, this is a good time to update ([issue #515](https://github.com/processing/processing-android/issues/515)).
 * Expected Outcomes: Updated core OpenGL library in Android mode
 * Skills Required: Android development, OpenGL ES, GLSL
 * Possible Mentors: Andres Colubri
