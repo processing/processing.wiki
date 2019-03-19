@@ -136,6 +136,9 @@ Is there something you think p5.js should do, but it currently doesn't?  p5.js c
 * Possible Mentors: Daniel Shiffman
 * Difficulty: intermediate
 
+### + Update p5.js library to ES6
+We have removed this project from the list because, after further consideration, we didn't feel it was the right scope for a Google Summer of Code project. We apologize for any confusion this may have caused!
+
 ## p5.js Web Editor
 
 The [p5.js Web Editor](editor.p5js.org) is an online platform for creating, editing, and sharing p5.js sketches. It was created three years ago, with a public release the fall of 2018, and currently in active development. [Here is the p5.js web editor github repository.](https://github.com/processing/p5.js-web-editor)
