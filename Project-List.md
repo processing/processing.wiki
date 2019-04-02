@@ -316,3 +316,11 @@ Processing for Android tries to make the programming of Android apps easier to p
 * Expected Outcomes: better website and other online presence, events for users of different levels (workshops, meetups), curated list of projects 
 * Skills Required: Communication (online and face-to-face), familiarity with Processing and Android communities, event organization
 * Difficulty: beginner technical, advanced community organization
+
+## Processing for iOS
+
+### Kotlin Native
+Jetbrains is putting a significant amount of energy into this project which allows developers to compile Kotlin not only to the JVM but also to LLVM based backends. The Android community has already accepted Kotlin as the defacto language to develop in and major libraries are being ported to be multiplatform. Processing could be amongst those early adopters. The first step would be to migrate the Processing Android library to Kotlin. Next, to a "multiplatform" library with one platform implementation (JVM) and a common Kotlin interface. After that is done, an iOS platform implementation with stubbed methods could be added and gradually built out. This is a big project with risk involved using features that are still considered "experimental". If completed, it would be a great way to better integrate with the Android community. 
+* Expected Outcomes: Kotlin multiplatform implementation of Processing for Android with some reasonable percentage of the APIs implemented on iOS 
+* Skills Required: Kotlin, iOS development 
+* Difficulty: advanced technical
