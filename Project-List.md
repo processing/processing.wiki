@@ -252,7 +252,7 @@ The Android mode has grown into a complex code base that supports several kinds 
   * Structure of the core library and contributed library template: The organization of the core library for Android largely follows that of the core library in the Java mode, however, this structure does not follow the current Android conventions for library projects, thus making it harder for Android developers to contribute to the project. Some steps have been taken to address this issue, such as the use of Gradle to build the core library and the mode, and the inclusion of a "debug" Android Studio project that allows debugging the core library from Android Studio. However, this organization is not typical of Android library projects, and could be made more standarized. Same issues affect the Processing library template for Android, which has been recently updated to be compatible with Gradle and Android Studio but still uses a non-standard structure.
 * Expected Outcomes: Up-to-date SDK and emulator installer/updater, more standarized code structure of core library and library template.
 * Skills Required: Github, Android development
-* Possible Mentors: kfrajer, Sarah Lensing, Andres Colubri
+* Possible Mentors: Cristian Mosquera, Sarah Lensing, Andres Colubri
 * Difficulty: intermediate, advanced
 
 ### + Update OpenGL renderer to use OpenGL ES 3.0 and GLSL 3.0
