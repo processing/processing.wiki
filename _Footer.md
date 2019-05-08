@@ -1,1 +1,0 @@
-This link was empty so I just copied the help menu. To the next person who needs help using the tool, you figure it out and fix my laziness. A quick hint though, when running on MacOSX (I can't speak for other systems) it won't run where it was launched from. You need to start all paths from '/' and not from the location of the launch. 
