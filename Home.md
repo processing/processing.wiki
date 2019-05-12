@@ -8,7 +8,7 @@
   - [[OpenGL Issues|OpenGL-Issues]]
 - **[[Advanced OpenGL|Advanced-OpenGL]]**: Using low-level OpenGL functions in Processing, and other advanced topics
 - **[[Supported Platforms|Supported-Platforms]]**: Notes from the PRTAQAC
-- **[[Processing CLI: Command Line Interface|Processing-CLI:-Command-Line-Interface]]**: Yes, we have a CLI.
+- **[[Processing CLI: Command Line Interface|Command-Line]]**: Yes, we have a CLI.
 - **[[Export Info and Tips|Export-Info-and-Tips]]**: Application export and present mode
 - **[[Window Size and Full Screen|Window-Size-and-Full-Screen]]**: Resizing, full screen, multiple monitors
 
