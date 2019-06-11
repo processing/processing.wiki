@@ -5,10 +5,10 @@ If you have questions about the contents of this document, ask them in [the foru
 Let's try the easy route first:
 
 * Install Java 8
-    * On Windows and Linux, install the latest [JRE 8](http://www.oracle.com/technetwork/java/javase/downloads) from Oracle. 
-    * On macOS, download and install [JDK 8](http://www.oracle.com/technetwork/java/javase/downloads). 
-    * Previous versions of Java are [not supported](https://github.com/processing/processing/wiki/Supported-Platforms#java-versions). Later versions of Java (9, 10, whatever) [don't work either](https://github.com/processing/processing/wiki/Supported-Platforms#java-9-10-and-11).
-    * OpenJDK is also [not supported](https://github.com/processing/processing/wiki/Supported-Platforms#linux)
+    * On Windows and Linux, install ~~the latest [JRE 8](http://www.oracle.com/technetwork/java/javase/downloads)~~ [JRE 8u202](https://www.oracle.com/technetwork/java/javase/downloads/java-archive-javase8-2177648.html) from Oracle. 
+    * On macOS, download and install ~~[JDK 8](http://www.oracle.com/technetwork/java/javase/downloads)~~ [JDK 8u202](https://www.oracle.com/technetwork/java/javase/downloads/java-archive-javase8-2177648.html). 
+    * Other versions of Java are [not supported](https://github.com/processing/processing/wiki/Supported-Platforms#java-versions). It must be 8u202. Later versions of Java (9, 10, 13, whatever) [don't work either](https://github.com/processing/processing/wiki/Supported-Platforms#java-9-10-and-11).
+    * OpenJDK is also [not supported](https://github.com/processing/processing/wiki/Supported-Platforms#linux). *Really.* Please don't use it (and then complain when things break).
 
 * Install [Apache Ant](http://ant.apache.org/)
     * On Windows and Linux, use the [installation instructions](http://ant.apache.org/manual/)
