@@ -465,4 +465,4 @@ Same goes for using "Processing", "Pro", or "P5" just like "P", or whether it's 
 
 If, however, your library is a Processing port of or a bridge to another framework, you can name it something along the lines of "XXX for Processing". 
 
-Similarly, please don't use `processing` as the prefix for your library packages. We'd like to keep that name space clear for official things as well. 
+Similarly, please don't use `processing` as the prefix for your library packages. We'd like to keep that name space clear for official things as well. * 
