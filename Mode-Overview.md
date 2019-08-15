@@ -41,7 +41,7 @@ PDE Contributions Manager automatically places downloaded and installed modes in
 
 ## Creating Your Own Mode
 
-**Documentation on how to author and build a mode is currently incomplete.**
+> **Documentation on how to author and build a mode is currently incomplete.**
 
 Mode developers currently learn by examining the structure and layout existing modes on their public code repositories.
 
@@ -80,12 +80,12 @@ In order for modes to be distributed via PDE Contributions Manager, the mode mus
 1. **define properties** by creating a mode properties txt file, e.g. mymode.txt
 2. **build and package** the mode in a zip file with an identical name, e.g. mymode.zip
 3. **release** the mode by uploading both files to the same public URL directory.
-4. **list in PDE** by adding the .txt url as a pull request to the PDE file sources.conf
+4. **list in PDE** by submitting the .txt URL to Processing for listing in the PDE file sources.conf
 
 For an existing example, see Python mode:
 
--  the properties .txt file url: https://py.processing.org/3/PythonMode.txt
--  the mode .zip file url: https://py.processing.org/3/PythonMode.zip
+-  the properties .txt file URL: https://py.processing.org/3/PythonMode.txt
+-  the mode .zip file URL: https://py.processing.org/3/PythonMode.zip
 -  the sources.conf line: ["169 \ https://py.processing.org/3/PythonMode.txt"](https://github.com/processing/processing-docs/blob/master/contrib_generate/sources.conf#L319)
 
 To update a mode, update the txt and zip. No changes need be made to sources.conf.
@@ -115,7 +115,7 @@ The file may be hand-edited. However, many modes generate them automatically at 
 
 This is the downloadable and installable release of your mode. It is created during your build process, e.g. using Eclipse.
 
-**Documentation on how to author and build a mode is currently incomplete.**
+> **Documentation on how to author and build a mode is currently incomplete.**
 
 #### 3. Release: publishing the mode
 
@@ -125,7 +125,7 @@ For this example, we will assume:
 
 -  You have created a public repo https://github.com/foo/mymode/
 -  You have written your mode, it builds, and it can be locally installed in PDE
--  You are using a GitHub repo and GitHub releases for your public urls -- although this could be any web server.
+-  You are using a GitHub repo and GitHub releases for your public URLs -- although this could be any web server.
 
 To publish your mode, whether the first time or as an update:
 
@@ -138,12 +138,12 @@ To publish your mode, whether the first time or as an update:
    -  attach the two build artifacts to the release: `mymode.txt` and `mymode.zip`
    -  publish the release
 
-Your mode is now available via two urls:
+Your mode is now available via two URLs:
 
 -  https://github.com/foo/mymode/releases/tag/v1.0
 -  https://github.com/foo/mymode/releases/latest/
 
-...and those have two corresponding download urls:
+...and those have two corresponding download URLs:
 
 -  https://github.com/foo/mymode/releases/download/v1.0.7/mymode.txt
 -  https://github.com/foo/mymode/releases/download/latest/mymode.txt
@@ -155,16 +155,6 @@ To update your mode, follow the numbered steps above again. Your new release wil
 
 ### List in PDE: appearing in the Contributions Manager for install
 
-Listing your mode in PDE only needs to be done once, the very first time you publish your mode--not every time you make a new release. Once you have published your your stable mode properties .txt URL, add it to the Processing sources.conf and make a pull request.
+Once you have published your stable mode properties .txt URL, send your static links to the Processing Librarian: [Elie Zananiri](mailto:prisonerjohn+p5@gmail.com). We'll review your properties file to make sure everything is in order and add your contribution to the list of advertised libraries. New listings are discovered by PDE Contributions Manager -- generally on restart -- and available for download.
 
-1. read the [editing guidelines for sources.conf](https://github.com/processing/processing-docs/blob/master/contrib_generate/README.md)
-2. submit a pull request change on the official Processing repo to the [sources.conf file] (https://github.com/processing/processing-docs/blob/master/contrib_generate/sources.conf) 
-3. Processing repo admins will accept your listing, which will be discovered and downloaded by PDE Contributions Manager.
-
-Once your pull request is accepted then the updated sources list is published to the server and is periodically downloaded by PDE installs on restart, allowing users to see the newly available mode and download it directly. All future updates to your public .txt + .zip will be automatically discovered by PDE Contributions Manager through that listing.
- 
-Example:
-
-If your stable URL is https://github.com/foo/mymode/releases/download/latest/mymode.txt, and the sources.conf file header is `Next ID: 243`, then increment the top line value to 244, and in the section `[Mode : ]` add your line:
-
-    243 \ https://github.com/foo/mymode/releases/download/latest/mymode.txt
+> Note: Submitting your mode for listing in PDE only needs to be done once, the very first time you publish your mode--not every time you make a new release. All future updates to your public .txt + .zip will be automatically discovered by PDE Contributions Manager through that listing, although the may require a PDE restart to be detected.
