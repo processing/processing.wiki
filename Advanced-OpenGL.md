@@ -346,6 +346,46 @@ void setup() {
 ```
 * When working with profiles 3 and 4, you can subclass the PShader class to implement your own custom geometry and tessellation shaders, to see how to do this take a look at the sample code available in [this repo](https://github.com/codeanticode/pshader-experiments), particularly [SphereSubdivGS](https://github.com/codeanticode/pshader-experiments/blob/master/SphereSubdivGS/GeometryShader.pde), [SphereTess](https://github.com/codeanticode/pshader-experiments/blob/master/SphereTess/TessellationShader.pde), and [TerrainTess](https://github.com/codeanticode/pshader-experiments/blob/master/TerrainTess/GL4Shader.pde).
 
+OpenGL Processing shaders
+----------------------
+
+A table of what variables are used in what shaders. Sourced from: https://discourse.processing.org/t/opengl-processing-shader-sheet/13432
+
+|                                | TexLightFrag | TexFrag | PointFrag | MaskFrag | LineFrag | LightFrag | ColorFrag | TexVert | TexLightVert | PointVert | LineVert | LightVert | ColorVert |
+|--------------------------------|--------------|---------|-----------|----------|----------|-----------|-----------|---------|--------------|-----------|----------|-----------|-----------|
+| attribute float shininess;     |              |         |           |          |          |           |           |         | x            |           |          | x         |           |
+| attribute vec2 offset;         |              |         |           |          |          |           |           |         |              | x         |          |           |           |
+| attribute vec2 texCoord;       |              |         |           |          |          |           |           | x       | x            |           |          |           |           |
+| attribute vec3 normal;         |              |         |           |          |          |           |           |         | x            |           |          | x         |           |
+| attribute vec4 ambient;        |              |         |           |          |          |           |           |         | x            |           |          | x         |           |
+| attribute vec4 color;          |              |         |           |          |          |           |           | x       | x            | x         | x        | x         | x         |
+| attribute vec4 direction;      |              |         |           |          |          |           |           |         |              |           | x        |           |           |
+| attribute vec4 emissive;       |              |         |           |          |          |           |           |         | x            |           |          | x         |           |
+| attribute vec4 position;       |              |         |           |          |          |           |           | x       | x            | x         | x        | x         | x         |
+| attribute vec4 specular;       |              |         |           |          |          |           |           |         | x            |           |          | x         |           |
+| uniform int lightCount;        |              |         |           |          |          |           |           |         | x            |           |          | x         |           |
+| uniform int perspective;       |              |         |           |          |          |           |           |         |              | x         | x        |           |           |
+| uniform mat3 normalMatrix;     |              |         |           |          |          |           |           |         | x            |           |          | x         |           |
+| uniform mat4 modelviewMatrix;  |              |         |           |          |          |           |           |         | x            | x         | x        | x         |           |
+| uniform mat4 projectionMatrix; |              |         |           |          |          |           |           |         |              | x         | x        |           |           |
+| uniform mat4 texMatrix;        |              |         |           |          |          |           |           | x       | x            |           |          |           |           |
+| uniform mat4 transformMatrix;  |              |         |           |          |          |           |           | x       | x            |           |          | x         | x         |
+| uniform sampler2D mask;        |              |         | x         | x        |          |           |           |         |              |           |          |           |           |
+| uniform sampler2D texture;     | x            | x       | x         | x        |          |           |           |         |              |           |          |           |           |
+| uniform vec2 lightSpot[8];     |              |         |           |          |          |           |           |         | x            |           |          | x         |           |
+| uniform vec2 texOffset;        | x            | x       |           |          |          |           |           |         |              |           |          |           |           |
+| uniform vec3 lightAmbient[8];  |              |         |           |          |          |           |           |         | x            |           |          | x         |           |
+| uniform vec3 lightDiffuse[8];  |              |         |           |          |          |           |           |         | x            |           |          | x         |           |
+| uniform vec3 lightFalloff[8];  |              |         |           |          |          |           |           |         | x            |           |          | x         |           |
+| uniform vec3 lightNormal[8];   |              |         |           |          |          |           |           |         | x            |           |          | x         |           |
+| uniform vec3 lightSpecular[8]; |              |         |           |          |          |           |           |         | x            |           |          | x         |           |
+| uniform vec3 scale;            |              |         |           |          |          |           |           |         |              |           | x        |           |           |
+| uniform vec4 lightPosition[8]; |              |         |           |          |          |           |           |         | x            |           |          | x         |           |
+| uniform vec4 viewport;         |              |         |           |          |          |           |           |         |              | x         | x        |           |           |
+| varying vec4 backVertColor;    | x            |         |           |          |          | x         |           |         | x            |           |          | x         |           |
+| varying vec4 vertColor;        | x            | x       | x         |          | x        | x         | x         | x       | x            | x         | x        | x         | x         |
+| varying vec4 vertTexCoord;     | x            | x       | x         | x        |          |           |           | x       | x            |           |          |           |           |
+
 
 Processing 2.x
 ----------------------
