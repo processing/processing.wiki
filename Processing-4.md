@@ -50,6 +50,23 @@ Some of these are covered in more detail on the [Project List](https://github.co
     * Make the `sketch.properties` file ever-present, and don't require the main `.pde` file to share the sketch name.
     * This comes from a shift in priorities since we first started. When we began, we didn't even have multiple tabs, and it was common to have single `.pde` files for entire sketches. We didn't want to make things needlessly complex by adding another file that just pointed to the first file. Nowadays, many/most sketches have multiple tabs, and folks don't mind project files all that much.
 
+## Other nuts and bolts
+
+* Redo JSON implementation
+    * Working with JSON in Java is a huge headache. We can do better.
+* New vector class
+    * `PVector` is optimized in ways that people don’t really use, making it more confusing than necessary
+* Better handling of pixel vs. non-pixel surfaces
+    * We started at a time when Processing was about high-performance ways to work with pixel data from surfaces. Nowadays, those features make Processing slower than necessary.
+    * We have a hodgepodge of workarounds like `loadPixels()` and hidden API calls in OpenGL for sending video to textures, but these need to be ironed out better.
+* Mutable/immutable versions of the “data” classes
+    * `Table` was built to be mostly immutable, but that's not the way a lot of people use it. Splitting into separate versions would help performance and make behavior clearer.
+* Improve or replace `PShape`
+    * `PShape` has grown very complex and should probably be handled differently.
+    * When started, we were looking for a lightweight (a few Kb) way to do SVG. Nowadays, size footprint isn't much of an issue, so it might be better to get improved support by using something like [Batik](https://xmlgraphics.apache.org/batik/) underneath.
+* Move more of the utility functions in `PApplet` into a `PUtil` class that doesn't require a `PApplet` instance. I often wind up building quasi versions of this in professional work, which undermines the point of reusable code.
+* Reworking parts of the `processing.data` classes for concurrency (one of the primary reasons to use Java for data handling work). 
+
 ## More fun, but even more work
 
 * HTML/CSS/JavaScript version of the PDE
@@ -64,18 +81,6 @@ Some of these are covered in more detail on the [Project List](https://github.co
 * Focus on large-scale, full screen work
     * Since most smaller projects are moving to p5.js, the desktop version should be about more advanced use.
     * This might also involve redoing the examples to use a larger area, or at least making them more adjustable.
-* Redo JSON implementation
-    * Working with JSON in Java is a huge headache. We can do better.
-* New vector class
-    * `PVector` is optimized in ways that people don’t really use, making it more confusing than necessary
-* Better handling of pixel vs. non-pixel surfaces
-    * We started at a time when Processing was about high-performance ways to work with pixel data from surfaces. Nowadays, those features make Processing slower than necessary.
-    * We have a hodgepodge of workarounds like `loadPixels()` and hidden API calls in OpenGL for sending video to textures, but these need to be ironed out better.
-* Mutable/immutable versions of the “data” classes
-    * `Table` was built to be mostly immutable, but that's not the way a lot of people use it. Splitting into separate versions would help performance and make behavior clearer.
-* Improve or replace `PShape`
-    * `PShape` has grown very complex and should probably be handled differently.
-    * When started, we were looking for a lightweight (a few Kb) way to do SVG. Nowadays, size footprint isn't much of an issue, so it might be better to get improved support by using something like [Batik](https://xmlgraphics.apache.org/batik/) underneath.
 * Create paid app store versions of Processing to support the Foundation
     * Build a nice version of the software that's available from the Mac App Store or Windows Store. Using these releases would be optional, but provide a subscription-based way for people to support the project.
     * [Multiple](https://codea.io/) [projects](http://omz-software.com/pythonista/) have already released paid, closed-source software that use our API and approach (even to the point of copying our documentation), usually without attribution. It'd be nice to at least have a venue for paid support of the project outside of asking for donations.
