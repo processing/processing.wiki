@@ -73,7 +73,7 @@ Some of these are covered in more detail on the [Project List](https://github.co
     * Having refactored to a Language Server setup, it would be nice to get rid of the Swing-based PDE and rewrite it as a web UI (i.e. an Electron app) that speaks the language server protocol. It's been incredibly difficult to find people to contribute to fixing the Editor, and this would open it up to more contributors.
 * Automatic version control of sketches
     * Some sort of semi-automated way of running Git behind the scenes for sketches, but without requiring people to learn Git. This would harken back to the “History” feature we started with in 2001, but never finally implemented.
-* Sketchbook sync to Dropbox or S3
+* Sketchbook sync to Dropbox and/or S3
 * Improving the startup and examples experience for the PDE
     * Have an easier way of getting started—a useful welcome page that also covers recent updates
 * Implement a better way to browse examples
@@ -81,6 +81,9 @@ Some of these are covered in more detail on the [Project List](https://github.co
 * Focus on large-scale, full screen work
     * Since most smaller projects are moving to p5.js, the desktop version should be about more advanced use.
     * This might also involve redoing the examples to use a larger area, or at least making them more adjustable.
+    * Working from 4K and larger displays
+* Generally speaking, covering the split between what can't be done with JS (performance or implementation-wise) and what's still difficult to do with C++ and others. 
+* Better than 8-bit color… This is a *huge* shift, but things are moving quickly in this area, and you can make some really, really beautiful things with HDR, 10-bit color, etc.
 * Create paid app store versions of Processing to support the Foundation
     * Build a nice version of the software that's available from the Mac App Store or Windows Store. Using these releases would be optional, but provide a subscription-based way for people to support the project.
     * [Multiple](https://codea.io/) [projects](http://omz-software.com/pythonista/) have already released paid, closed-source software that use our API and approach (even to the point of copying our documentation), usually without attribution. It'd be nice to at least have a venue for paid support of the project outside of asking for donations.
