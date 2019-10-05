@@ -1,7 +1,9 @@
 OpenGL (Open Graphics Library) is a cross-platform graphics interface
 for 3D and 2D graphics. This library allows Processing programs to
 utilize the speed of an OpenGL accelerated graphics card. This expands
-
+the potential for drawing more to the screen and creating larger
+windows. Processing interfaces with OpenGL through JOGL, an initiative
+formerly from the Game Technology Group at Sun. For more information,
 please visit the [OpenGL](http://www.opengl.org/) and
 [JOGL](http://jogamp.org/jogl/www/) websites.
 
