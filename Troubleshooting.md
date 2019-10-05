@@ -95,6 +95,18 @@ on. Useful things when reporting:
     issue is changed, Processing will start and you'll know where the
     issue is.
 
+-   If you're behind a proxy, you'll need to manually set the options for it inside `preferences.txt`. Complete these lines with the correct settings for your institution. 
+
+        proxy.http.host=
+        proxy.http.port=
+        proxy.https.host=
+        proxy.https.port=
+        proxy.socks.host=
+        proxy.socks.port=
+        proxy.system=true
+
+    If your proxy requires a username/password, that's not currently supported. There's an [open issue](https://github.com/processing/processing/issues/5203) about that.
+
 -   Errors inside code that is outside of setup() or draw() may just
     hang/freeze Processing. For instance, with this code, if "blah.vlw"
     is not in the "data" folder, it may just hang (and won't work in any
