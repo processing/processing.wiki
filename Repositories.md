@@ -60,5 +60,5 @@ All the code behind the lovely, lively, and useful [forum](http://forum.processi
 [https://github.com/jdf/processing.py](https://github.com/jdf/processing.py)  
 Python Mode for Processing source.
 
-[https://github.com/kazimuth/processing-py-site](https://github.com/kazimuth/processing-py-site)  
+[https://github.com/jdf/processing-py-site](https://github.com/jdf/processing-py-site)  
 Source for the Python Mode’s documentation and website, [py.processing.org](http://py.processing.org)
