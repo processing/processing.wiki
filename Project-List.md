@@ -10,20 +10,23 @@ In addition to this list, we track specific bugs and enhancements via github iss
 
 In particular, you might take a look through all of the [issues tagged enhancement](https://github.com/processing/processing/issues?labels=enhancement&page=1&state=open) as well as those [tagged help](https://github.com/processing/processing/issues?q=is%3Aopen+is%3Aissue+label%3Ahelp) in any of our repos.
 
-## Summer 2019
+## Summer 2020
 
-The Processing Foundation works each summer with students who are interested in contributing to open source. Processing is participating again in [Google Summer of Code](https://summerofcode.withgoogle.com/) for 2019. Here is how to apply.
+The Processing Foundation is applying to be a mentoring organization for [Google Summer of Code](https://summerofcode.withgoogle.com/) 2020. If we are accepted into the program, we'll update this page with information on how to apply!
+
+<!-- The Processing Foundation works each summer with students who are interested in contributing to open source. Processing is participating again in [Google Summer of Code](https://summerofcode.withgoogle.com/) for 2019. Here is how to apply.
 * [Google Summer of Code website](https://summerofcode.withgoogle.com/)
 * [Processing Foundation GSoC Page](https://summerofcode.withgoogle.com/organizations/5693461928345600/)
 * [Processing Forum](https://discourse.processing.org/c/summer-of-code) for guidance on developing proposals
 * [Application and Eligibility](https://summerofcode.withgoogle.com/get-started/) - Applications open March 25, 2019 at 14:00 (Eastern Daylight Time). 
 
-_**If you have questions about an idea or need guidance on forming your proposal, please post to the [Processing Forum](https://discourse.processing.org/c/summer-of-code). This is the best way to get feedback and develop your idea. This makes it possible for everyone to learn from your questions and contribute their thoughts.**_
+_**If you have questions about an idea or need guidance on forming your proposal, please post to the [Processing Forum](https://discourse.processing.org/c/summer-of-code). This is the best way to get feedback and develop your idea. This makes it possible for everyone to learn from your questions and contribute their thoughts.**_-->
 
 ### Previous year GSOC reports
-The Processing Foundation participated in GSoC from 2011-2015 and 2017-2018. To get a sense of the kinds of project we work on via GSOC, take a look at these reports.
+The Processing Foundation participated in GSoC from 2011-2015 and 2017-2019. To get a sense of the kinds of project we work on via GSOC, take a look at these reports.
 
 * [All Processing Foundation articles about GSoC](https://medium.com/processing-foundation/pfgsoc/home)
+* [GSOC 2019 wrap-up post](https://medium.com/processing-foundation/google-summer-of-code-2019-wrap-up-post-3478323bb0ea)
 * [GSOC 2018 wrap-up post](https://medium.com/processing-foundation/2018-google-summer-of-code-grand-wrap-up-post-c13a5ea449e8)
 * [GSOC 2017 wrap-up post](https://medium.com/@ProcessingOrg/2017-google-summer-of-code-grand-wrap-up-post-16680b1438db)
 * [Processing Foundation GSOC Page](https://processingfoundation.org/advocacy/google-summer-of-code)
