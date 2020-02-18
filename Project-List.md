@@ -43,11 +43,11 @@ Currently the p5.js website supports translations for Spanish and Simplified Chi
 * Skills Required: Fluency in a second language besides English, JavaScript, familiarity with Github or version control
 * Difficulty: beginner, intermediate, or advanced
 
-### + Curate set of p5.js examples for 1.0 release
-We are aiming for a 1.0 release in early 2020, see this [roadmap](https://github.com/processing/p5.js/blob/master/developer_docs/roadmap.md) for plans. As part of this release, we would like to also release a new curated set of examples on the p5.js website. This project would involve identifying and curating an artist list, finding their contact information, reaching out to them for existing examples or inviting them to make new ones, gathering and standardizing the files, and adding them to the p5.js website.
-* Expected Outcomes: Updated set of p5.js examples for p5.js website for 1.0 release
+### + Continued development of p5.js Showcase
+We recently launched a new [curated showcase](http://p5js.org/showcase) on the p5.js website. This project would involve updating and continuing to develop this gallery. This means identifying and curating an artist list, finding their contact information, reaching out to them for existing examples or inviting them to make new ones, gathering and standardizing the files, and adding them to the p5.js website. It would also involve developing the showcase webpage with consideration for accessibility and interaction.
+* Expected Outcomes: Updated set of p5.js examples for p5.js website showcase
 * Skills Required: JavaScript, HTML, CSS, communication skills
-* Possible Mentors: Lauren McCarthy, Stalgia Grigg
+* Possible Mentors: Lauren Lee McCarthy, Kate Hollenbach
 * Difficulty: beginner, intermediate, or advanced
 
 ### + Improving p5.js WebGL/3D functionality
@@ -81,7 +81,7 @@ The Friendly Error System (FES) is a system designed to help new programmers wit
 * Possible Mentors: Evelyn Masso
 * Difficulty: intermediate, advanced
 
-### + Adding GIF support
+### + Improving GIF support
 Currently, animated .gif files loaded via `loadImage()` and displayed via `image()` will display as static images. A current workaround is to use the `createImg()` function, but this adds complexity and it would be nice for gifs to work with the core `image()` function. 
 * Expected Outcomes: Implementation of GIF support in `loadImage()` and `image()` functions.
 * Skills Required: JavaScript, familiarity with Github or version control
@@ -138,9 +138,6 @@ Is there something you think p5.js should do, but it currently doesn't?  p5.js c
 * Skills Required: JavaScript, HTML, CSS, Github
 * Possible Mentors: Daniel Shiffman
 * Difficulty: intermediate
-
-### + Update p5.js library to ES6
-We have removed this project from the list because, after further consideration, we didn't feel it was the right scope for a Google Summer of Code project. We apologize for any confusion this may have caused!
 
 ## p5.js Web Editor
 
