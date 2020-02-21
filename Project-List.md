@@ -12,13 +12,11 @@ In particular, you might take a look through all of the [issues tagged enhanceme
 
 ## Summer 2020
 
-The Processing Foundation is applying to be a mentoring organization for [Google Summer of Code](https://summerofcode.withgoogle.com/) 2020. If we are accepted into the program, we'll update this page with information on how to apply!
-
-<!-- The Processing Foundation works each summer with students who are interested in contributing to open source. Processing is participating again in [Google Summer of Code](https://summerofcode.withgoogle.com/) for 2019. Here is how to apply.
+<!-- The Processing Foundation works each summer with students who are interested in contributing to open source. Processing is participating again in [Google Summer of Code](https://summerofcode.withgoogle.com/) for 2020. Here is how to apply.
 * [Google Summer of Code website](https://summerofcode.withgoogle.com/)
-* [Processing Foundation GSoC Page](https://summerofcode.withgoogle.com/organizations/5693461928345600/)
+* [Processing Foundation GSoC Page](https://summerofcode.withgoogle.com/organizations/6670663730855936/)
 * [Processing Forum](https://discourse.processing.org/c/summer-of-code) for guidance on developing proposals
-* [Application and Eligibility](https://summerofcode.withgoogle.com/get-started/) - Applications open March 25, 2019 at 14:00 (Eastern Daylight Time). 
+* [Application and Eligibility](https://summerofcode.withgoogle.com/get-started/) - Applications open March 16, 2020 at 14:00 (Eastern Daylight Time). 
 
 _**If you have questions about an idea or need guidance on forming your proposal, please post to the [Processing Forum](https://discourse.processing.org/c/summer-of-code). This is the best way to get feedback and develop your idea. This makes it possible for everyone to learn from your questions and contribute their thoughts.**_-->
 
