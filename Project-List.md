@@ -18,7 +18,7 @@ The Processing Foundation works each summer with students who are interested in 
 * [Processing Forum](https://discourse.processing.org/c/summer-of-code) for guidance on developing proposals
 * [Application and Eligibility](https://summerofcode.withgoogle.com/get-started/) - Applications open March 16, 2020 at 14:00 (Eastern Daylight Time). 
 
-_**If you have questions about an idea or need guidance on forming your proposal, please post to the [Processing Forum](https://discourse.processing.org/c/summer-of-code). This is the best way to get feedback and develop your idea. This makes it possible for everyone to learn from your questions and contribute their thoughts.
+_**If you have questions about an idea or need guidance on forming your proposal, please post to the [Processing Forum](https://discourse.processing.org/c/summer-of-code). This is the best way to get feedback and develop your idea. This makes it possible for everyone to learn from your questions and contribute their thoughts.**_
 
 ### Previous year GSOC reports
 The Processing Foundation participated in GSoC from 2011-2015 and 2017-2019. To get a sense of the kinds of project we work on via GSOC, take a look at these reports.
