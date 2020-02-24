@@ -224,13 +224,6 @@ The Processing Development Environment (PDE) is currently built in Java, using c
 * Possible Mentors: Manindra Moharana, Casey Reas
 * Difficulty: advanced
 
-### + Analytical Visualization Tools
-Implement a better way to understand how people use Processing. We collect stats on the number of people using Processing, what version they're on, what OS, etc. We also collect stats for what people have installed so that we know where to put our efforts for Libraries, Modes, and Tools. At the moment, these are looked at manually when we're trying to make decisions ([documentation of how to access the data](https://github.com/processing/processing/wiki/Usage-Statistics)).  But it'd be great to have a better way to share these with the community in an ongoing basis (Scratch does a [nice job](https://scratch.mit.edu/statistics/) with this), and also for us to keep an eye on how things are going.
-* Expected Outcomes: Series of scripts and web visualizations
-* Skills Required: JavaScript, HTML/CSS
-* Possible Mentors: Casey Reas
-* Difficulty: beginner tech / advanced design
-
 ### + Library Development
 Is there something you think Processing should do, but it currently doesn't?  Processing can be extended through [libraries](https://processing.org/reference/libraries/) and we're always looking for contributions.  Instructions for building libraries are here on the [GitHub wiki](https://github.com/processing/processing/wiki). Past GSoC library projects include an [Image Processing Library to Ease Differentiation of Colors for People with Colorblindness](https://medium.com/@ProcessingOrg/image-processing-library-to-ease-differentiation-of-colors-for-people-with-colorblindness-cc550f0670e0) and [Kinect v2 Processing library for Windows](http://codigogenerativo.com/kinectpv2/).
 * Expected Outcomes:
