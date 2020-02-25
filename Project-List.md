@@ -187,7 +187,7 @@ One of the oldest tickets, [p5.js-web-editor#4](https://github.com/processing/p5
 
 ## Processing
 
-The desktop version of Processing has ~250,000 unique users. Daily, there are 25-30,000 people who make use of the PDE. We want to improve the experience those people have with the software, and need far more people than just the tiny team of contributors.
+The desktop version of Processing has ~250-300,000 unique users each month. Daily, there are 25-30,000 people who make use of the PDE. We want to improve the experience those people have with the software, and need far more people than just the tiny team of contributors.
 
 ### + Video (Priority)
 The video library for Processing uses an engine built on top of [GStreamer](http://gstreamer.freedesktop.org/). During the previous years there have been different efforts to update GStreamer to more contemporary (1.x) versions, and we currently have a [2.0 beta version](https://github.com/processing/processing-video/releases/tag/r3-v2.0-beta1) of the video library that uses the stable versions of GStreamer 1.x and the [gst1-java-core](https://github.com/gstreamer-java/gst1-java-core) Java-GStreamer bindings, based on this [fork](https://github.com/gohai/processing-video) from [Gottfried Haider](https://github.com/gohai). Even though this beta version of the library works on Linux, macOS, and Windows, it still need some work to become the default. The [2.0 milestone](https://github.com/processing/processing-video/) aggregates all the issues that should be addressed for this release.
@@ -204,10 +204,10 @@ JOGL's development [has slowed down](https://github.com/sgothel/jogl/commits/mas
 * Difficulty: advanced
 
 ### + Development Environment: Processing Language Server
-The Processing Development Environment (PDE) is currently built in Java, using custom components that make use of Java's “Swing” library, which is even more outdated now than when it was first released. Long-term we are considering moving to a JavaScript-based solution that would 1) allow more people to contribute to its further development, 2) provide better support for building the UI, 3) have more visually consistent cross-platform results, and 4) potentially open up other ways to distribute the PDE. In order for this to happen, we would like to first create a Processing "[Language Server](https://langserver.org/)" In addition to a new PDE itself, this would allow for more sophisticated integration with existing code editors like Visual Studio Code, Atom, and more.
-* Expected Outcomes: Working Processing/Java Language Server ~Working prototype of a JavaScript IDE for Processing~
+The Processing Development Environment (PDE) is currently built in Java, using custom components that make use of Java's “Swing” library, which is even more outdated now than when it was first released. Long-term we are considering moving to a JavaScript-based solution for the UI portions that would 1) open up more people to contribute to its further development, 2) provide better support for building the UI, 3) have more visually consistent cross-platform results, and 4) provide other ways to make the PDE available. In order for this to happen, we would like to first create a Processing "[Language Server](https://langserver.org/)" This would allow for more sophisticated integration with existing code editors like Visual Studio Code, Atom, and many others. The project would primarily consist of taking the code from the [Processing 4 repo](https://github.com/processing/processing4) and reworking the [Java Mode classes](https://github.com/processing/processing4/tree/master/java/src/processing/mode/java) to expose the Language Server API.
+* Expected Outcomes: Working Processing/Java Language Server
 * Skills Required: Java Development
-* Possible Mentors: Manindra Moharana, Casey Reas
+* Possible Mentors: Ben Fry, Casey Reas, Manindra Moharana
 * Difficulty: advanced
 
 ### + Library Development
