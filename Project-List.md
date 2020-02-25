@@ -49,20 +49,12 @@ We recently launched a new [curated showcase](http://p5js.org/showcase) on the p
 * Difficulty: beginner, intermediate, or advanced
 
 ### + Improving p5.js WebGL/3D functionality
-This project would involve extending the 3D API and adding to the general functionality, performance, clarity of documentation, and usability for p5's 3D API. An example for a project that fits within this may be improving the lighting fidelity and options to be more in line with Processing OpenGL mode, or improving performance of the WebGL Renderer by refactoring sections of the codebase to avoid redundant WebGL function calls/expand caching. These are two possible options but you are welcome to submit project proposals that suggest alternate ideas for what might signify a major improvement to p5's 3D functionality. 
+This project would involve extending the 3D API and adding to the general functionality, performance, clarity of documentation, and usability for p5's 3D API. An example for a project that fits this would be a refactoring of the WebGL rendering pipeline so that multiple materials can be applied to geometry simultaneously. This just an example to help kickstart the creative process but we welcome project proposals that suggest alternate ideas for what might signify a major improvement to p5's 3D functionality. 
 In addition to implementing the code functionality, a successful project would also address documentation, updated examples, and unit tests.
 You can learn more about the current WebGl architecture [here](https://github.com/processing/p5.js/wiki/WebGL-Module-Architecture) and see all open issues [here](https://github.com/processing/p5.js/issues?utf8=%E2%9C%93&q=is%3Aissue%20is%3Aopen%20webgl).
 * Expected Outcomes: Implementation of expanded functionality or performance improvement for WebGL mode, updated documentation and tests
 * Skills Required: JavaScript, experience with WebGL or GL programming, familiarity with Github or version control
 * Possible Mentors: Kate Hollenbach, Stalgia Grigg
-* Difficulty: intermediate, advanced
-
-### + Stabilizing and improving p5.xr during Alpha release
-p5.xr is a library for p5.js that enables [WebXR](https://github.com/immersive-web/webxr) capabilities with p5 sketches. The goal of the library is to allow p5.js sketches to become multiplatform AR or VR projects with little added code. The planned initial release for the project is early summer 2019. This project would involve working alongside Stalgia Grigg to stabilize the library, develop the pre/post release roadmap, test functionality, and expand features in the time leading up to the release as well as immediately afterwards. A successful project would also need to produce clear documentation.
-This project will rely heavily on the WebGL Renderer for p5.js. You can learn more about the current WebGl architecture [here](https://github.com/processing/p5.js/wiki/WebGL-Module-Architecture) and the WebXR API [here](https://immersive-web.github.io/webxr-reference/webxr-device-api/).
-* Expected Outcomes: Major contributions in all or some of the following: stabilization, documentation, testing, and feature implementation for p5.xr library. The specific expectations will be developed with mentor at beginning of summer.
-* Skills Required: JavaScript, experience with WebGL or GL programming, familiarity with AR/VR familiarity with Github or version control
-* Possible Mentors: Stalgia Grigg
 * Difficulty: intermediate, advanced
 
 ### + Improve p5.js unit tests
@@ -77,12 +69,6 @@ The Friendly Error System (FES) is a system designed to help new programmers wit
 * Expected Outcomes: Improvement of p5.js FES and documentation
 * Skills Required: JavaScript, familiarity with Github or version control
 * Possible Mentors: Evelyn Masso
-* Difficulty: intermediate, advanced
-
-### + Improving GIF support
-Currently, animated .gif files loaded via `loadImage()` and displayed via `image()` will display as static images. A current workaround is to use the `createImg()` function, but this adds complexity and it would be nice for gifs to work with the core `image()` function. 
-* Expected Outcomes: Implementation of GIF support in `loadImage()` and `image()` functions.
-* Skills Required: JavaScript, familiarity with Github or version control
 * Difficulty: intermediate, advanced
 
 ### + Utilize the Audio Worklet in [p5.Sound](https://github.com/processing/p5.js-sound/) library
