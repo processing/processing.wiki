@@ -42,7 +42,7 @@ Currently the p5.js website supports translations for Spanish and Simplified Chi
 * Difficulty: beginner, intermediate, or advanced
 
 ### + Continued development of p5.js Showcase
-We recently launched a new [curated showcase](http://p5js.org/showcase) on the p5.js website. This project would involve updating and continuing to develop this gallery. This means identifying and curating an artist list, finding their contact information, reaching out to them for existing examples or inviting them to make new ones, gathering and standardizing the files, and adding them to the p5.js website. It would also involve developing the showcase webpage with consideration for accessibility and interaction.
+We recently launched a new [curated showcase](https://github.com/processing/p5.js-website/tree/showcase) on the p5.js website. This project would involve updating and continuing to develop this gallery. This means identifying and curating an artist list, finding their contact information, reaching out to them for existing examples or inviting them to make new ones, gathering and standardizing the files, and adding them to the p5.js website. It would also involve developing the showcase webpage with consideration for accessibility and interaction.
 * Expected Outcomes: Updated set of p5.js examples for p5.js website showcase
 * Skills Required: JavaScript, HTML, CSS, communication skills
 * Possible Mentors: Lauren Lee McCarthy, Kate Hollenbach
