@@ -35,8 +35,11 @@ The Processing Foundation participated in GSoC from 2011-2015 and 2017-2019. To 
 
 [p5.js](http://p5js.org) is a JavaScript library that starts with the original goal of Processing, to make coding accessible for artists, designers, educators, beginners, and reinterprets this for today's web. Using the original metaphor of a software sketchbook, p5.js has a full set of drawing functionality. However, you’re not limited to your drawing canvas, you can think of your whole browser page as your sketch! p5.js has addon libraries that make it easy to interact with other HTML5 objects, including text, input, video, webcam, and sound. p5.js is a new interpretation of Processing, not an emulation or port, and it is in active development.
 
+### + Bug Fixes
+There are a number of [open issues on GitHub](https://github.com/processing/p5.js/issues). Any of these could be packaged together as a proposal for a project. We recommend selecting several issues that are either of a similar skill level or in one domain/area of the project.
+
 ### + Internationalization improvements
-Currently the p5.js website supports translations for Spanish and Simplified Chinese. Both of these could use updated translations for sections of the text. [This page gives an overview of the translation process.](https://github.com/processing/p5.js-website/blob/master/contributor_docs/i18n_contribution.md) Alternatively, a student might propose adding another language that is not currently supported.
+Currently the p5.js website supports translations for Spanish and Simplified Chinese. We are also in the process of adding [Korean](https://github.com/processing/p5.js-website/tree/korean) and [Hindi](https://github.com/processing/p5.js-website/tree/hindi). Any of these could use updated translations for sections of the text. [This page gives an overview of the translation process.](https://github.com/processing/p5.js-website/blob/master/contributor_docs/i18n_contribution.md) Alternatively, a student might propose adding another language that is not currently supported. Please note: we are more likely to accept proposals that develop currently supported languages because we'd like to get these to full implementation before adding others.
 * Expected Outcomes: Update of p5js.org translations, or addition of a new language
 * Skills Required: Fluency in a second language besides English, JavaScript, familiarity with Github or version control
 * Difficulty: beginner, intermediate, or advanced
@@ -51,7 +54,7 @@ We recently launched a new [curated showcase](https://github.com/processing/p5.j
 ### + Improving p5.js WebGL/3D functionality
 This project would involve extending the 3D API and adding to the general functionality, performance, clarity of documentation, and usability for p5's 3D API. An example for a project that fits this would be a refactoring of the WebGL rendering pipeline so that multiple materials can be applied to geometry simultaneously. This just an example to help kickstart the creative process but we welcome project proposals that suggest alternate ideas for what might signify a major improvement to p5's 3D functionality. 
 In addition to implementing the code functionality, a successful project would also address documentation, updated examples, and unit tests.
-You can learn more about the current WebGl architecture [here](https://github.com/processing/p5.js/wiki/WebGL-Module-Architecture) and see all open issues [here](https://github.com/processing/p5.js/issues?utf8=%E2%9C%93&q=is%3Aissue%20is%3Aopen%20webgl).
+You can learn more about the [current WebGl architecture](https://github.com/processing/p5.js/blob/master/contributor_docs/webgl_mode_architecture.md) and [see all open issues](https://github.com/processing/p5.js/issues?q=is%3Aissue+is%3Aopen+webgl+label%3Aarea%3Awebgl).
 * Expected Outcomes: Implementation of expanded functionality or performance improvement for WebGL mode, updated documentation and tests
 * Skills Required: JavaScript, experience with WebGL or GL programming, familiarity with Github or version control
 * Possible Mentors: Kate Hollenbach, Stalgia Grigg
