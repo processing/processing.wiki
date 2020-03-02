@@ -192,18 +192,18 @@ One of the oldest tickets, [p5.js-web-editor#4](https://github.com/processing/p5
 
 The desktop version of Processing has ~250-300,000 unique users each month. Daily, there are 25-30,000 people who make use of the PDE. We want to improve the experience those people have with the software, and need far more people than just the tiny team of contributors.
 
-### + Video (Priority)
-The video library for Processing uses an engine built on top of [GStreamer](http://gstreamer.freedesktop.org/). During the previous years there have been different efforts to update GStreamer to more contemporary (1.x) versions, and we currently have a [2.0 beta version](https://github.com/processing/processing-video/releases/tag/r3-v2.0-beta1) of the video library that uses the stable versions of GStreamer 1.x and the [gst1-java-core](https://github.com/gstreamer-java/gst1-java-core) Java-GStreamer bindings, based on this [fork](https://github.com/gohai/processing-video) from [Gottfried Haider](https://github.com/gohai). Even though this beta version of the library works on Linux, macOS, and Windows, it still need some work to become the default. The [2.0 milestone](https://github.com/processing/processing-video/) aggregates all the issues that should be addressed for this release.
-* Expected Outcomes: Updated stable 2.0 release of the Video library
-* Skills Required: Java, GStreamer, java bindings for GStreamer, JNA
-* Possible Mentors: Gottfried Haider, Andres Colubri
-* Difficulty: intermediate, advanced
+### + Finalize P2DX for general use on desktop and Android
+A contributor has created an experimental OpenGL 2D rederer that is significantly faster than P2D, as discussed in this [GitHub issue](https://github.com/processing/processing/issues/5256). This renderer is called P2DX in the Android mode and has been included in recent version of the mode for early testing. It still needs better integration with the existing shader API, as it uses vertex data differently. See [this other issue](https://github.com/processing/processing-android/issues/565) for more details.
+* Expected Outcomes: OpenGL renderer using Vulkan through LWJGL
+* Skills Required: Java and OpenGL Development
+* Possible Mentors:
+* Difficulty: advanced
 
-### + New OpenGL Renderer (Priority)
-JOGL's development [has slowed down](https://github.com/sgothel/jogl/commits/master) considerably during the last few years, so it may be a good idea to work on a [LWJGL](https://www.lwjgl.org/)-based renderer, even as a contributed library at first. We have created a LWJGL-based [rendering library](https://github.com/codeanticode/processing-lwjgl/), it runs but it is not yet completely functional, but could serve as a starting point.
-* Expected Outcomes: New library using LWJGL that can later be integrated into the core renderer
-* Skills Required: Java, OpenGL
-* Possible Mentors: Andres Colubri
+### + Vulkan implementation of the OpenGL renderer
+An experimental [LWJGL-based renderer](https://github.com/codeanticode/processing-openjdk/tree/lwjgl-renderer) has been developed and might be released alongside Processing 4. [LWJGL](https://www.lwjgl.org/) supports [Vulkan](https://en.wikipedia.org/wiki/Vulkan_(API)), the new cross-platform 3D graphics and computing API ([example code](https://github.com/LWJGL/lwjgl3-demos/tree/master/src/org/lwjgl/demo/vulkan)). The LWJGL renderer could be reimplemented using Vulkan, while keeping the same drawing API, for improved performance. 
+* Expected Outcomes: OpenGL renderer using Vulkan through LWJGL
+* Skills Required: Java Development, Vulkan, LWJGL
+* Possible Mentors:
 * Difficulty: advanced
 
 ### + Development Environment: Processing Language Server
@@ -222,25 +222,15 @@ Is there something you think Processing should do, but it currently doesn't?  Pr
 * Possible Mentors: Daniel Shiffman
 * Difficulty: intermediate
 
-
 ## Processing for Android
 
-### + Maintenance of Android mode: SDK downloader/updater, emulator, library structure (Priority)
-The Android mode has grown into a complex code base that supports several kinds of Android apps (normal fragment-based apps, live wallpapers, watch faces, VR and AR apps). There is also a [library template](https://github.com/processing/processing-android-library-template) that contributors can use to create Processing libraries with Android-specific functionality. In order to ease the maintenance of the mode and facilitate contributions, there are a number of areas that need to be improved:
-  * SDK downloader/updater: The Android mode downloads and installs the SDK and emulator files automatically, however, due to Google's continuous updates, we need to make sure that we are using the up-to-date repositories. Using a newer version of the Android platform (currently the mode downloads Android 26) while ensuring that the mode works well with is an important task. There are some issues already documented: ([#362](https://github.com/processing/processing-android/issues/362), [#523](https://github.com/processing/processing-android/issues/523), [#524](https://github.com/processing/processing-android/issues/524)
-  * Emulator: Fixing current issues: [#467](https://github.com/processing/processing-android/issues/467), [#474](https://github.com/processing/processing-android/issues/474), and maybe adding some useful new features such as the possibility to set some emulator parameters more easily (i.e.: resolution, etc).
-  * Structure of the core library and contributed library template: The organization of the core library for Android largely follows that of the core library in the Java mode, however, this structure does not follow the current Android conventions for library projects, thus making it harder for Android developers to contribute to the project. Some steps have been taken to address this issue, such as the use of Gradle to build the core library and the mode, and the inclusion of a "debug" Android Studio project that allows debugging the core library from Android Studio. However, this organization is not typical of Android library projects, and could be made more standarized. Same issues affect the Processing library template for Android, which has been recently updated to be compatible with Gradle and Android Studio but still uses a non-standard structure.
-* Expected Outcomes: Up-to-date SDK and emulator installer/updater, more standarized code structure of core library and library template.
-* Skills Required: Github, Android development
-* Possible Mentors: Cristian Mosquera, Sarah Lensing, Andres Colubri
-* Difficulty: intermediate, advanced
+### + Support for Kotlin Native 
+Jetbrains is putting a significant amount of energy into this project which allows developers to compile Kotlin not only to the JVM but also to [LLVM-based backends](https://kotlinlang.org/docs/tutorials/native/mpp-ios-android.html). The Android community has already accepted [Kotlin](https://en.wikipedia.org/wiki/Kotlin_(programming_language)) as the de-facto language to develop in and major libraries are being ported to be multiplatform. Processing could be among those early adopters. The first step would be to migrate the Processing Android library to Kotlin. Then split the Android specific logic from plain Java. Next, restructure to a ["multiplatform" library](https://play.kotlinlang.org/hands-on/Introduction to Kotlin Multiplatform/01_Introduction) with one platform implementation (JVM) and a common Kotlin interface. After that is done, an iOS platform implementation with stubbed methods could be added and gradually built out. This is a big project with risk involved using features that are still considered "experimental". The following code templates can be useful to get started with this project: [Kotlin Multiplatform Project (MPP) Processing library](https://github.com/sarahlensing/kotlin-mpp-processing-lib) and [Kotlin Multiplatform Project (MPP) Processing app](https://github.com/sarahlensing/kotlin-mpp-processing-app).
 
-### + Update OpenGL renderer to use OpenGL ES 3.0 and GLSL 3.0
-Currently the OpenGL renderer in the Android mode uses OpenGL ES 2.0 and GLSL 2.0. With OpenGL ES 3.0 support at [over 70%](https://developer.android.com/about/dashboards/#OpenGL) across devices, this is a good time to update ([issue #515](https://github.com/processing/processing-android/issues/515)).
-* Expected Outcomes: Updated core OpenGL library in Android mode
-* Skills Required: Android development, OpenGL ES, GLSL
-* Possible Mentors: Andres Colubri
-* Difficulty: advanced
+* Expected Outcomes: Kotlin multiplatform implementation of Processing for Android with some reasonable percentage of the APIs implemented on iOS 
+* Skills Required: Kotlin, iOS development 
+* Possible Mentors: Sarah Lensing, Andres Colubri
+* Difficulty: advanced technical
 
 ## Processing Python
 
@@ -294,17 +284,3 @@ There are a number of smaller projects that could be handled by someone who does
 * Translations: The Processing for Android [website](https://android.processing.org/) is available at this moment in Spanish and English, so translations into other languages are needed. The Android mode's UI is in English, but recent work has been made recently to put all the message strings in a [separate language file](https://github.com/processing/processing-android/blob/master/mode/languages/mode.properties) to facilitate translation of the UI into other languages.
 * New tutorials: Currently, the website includes a number introductory tutorials on a range of topics (installation, sensors, VR), but we need new tutorials bridging the gap from simple applications to more advanced topics.
 * Video/Media library for Processing Android? This would probably wrap the [media engine](http://developer.android.com/reference/android/media/package-summary.html) and [player](http://developer.android.com/reference/android/media/MediaPlayer.html) already available in Android. A former GSoC student developed a [video library](https://github.com/omerjerk/processing-video-android) for the Android mode, supports video playback and camera capture through OpenGL textures for good performance. Perhaps it can be continued/expanded. 
-
-## Processing for iOS
-
-### Kotlin Native
-Jetbrains is putting a significant amount of energy into this project which allows developers to compile Kotlin not only to the JVM but also to [LLVM-based backends](https://kotlinlang.org/docs/tutorials/native/mpp-ios-android.html). The Android community has already accepted [Kotlin](https://en.wikipedia.org/wiki/Kotlin_(programming_language)) as the defacto language to develop in and major libraries are being ported to be multiplatform. Processing could be amongst those early adopters. The first step would be to migrate the Processing Android library to Kotlin. Then split the Android specific logic from plain Java. Next, restructure to a ["multiplatform" library](https://play.kotlinlang.org/hands-on/Introduction to Kotlin Multiplatform/01_Introduction) with one platform implementation (JVM) and a common Kotlin interface. After that is done, an iOS platform implementation with stubbed methods could be added and gradually built out. This is a big project with risk involved using features that are still considered "experimental". The following code templates can be useful to get started with this project:
-
-Kotlin Multiplatform Project (MPP) Processing library: https://github.com/sarahlensing/kotlin-mpp-processing-lib
-
-Kotlin Multiplatform Project (MPP) Processing app: https://github.com/sarahlensing/kotlin-mpp-processing-app
-
-* Expected Outcomes: Kotlin multiplatform implementation of Processing for Android with some reasonable percentage of the APIs implemented on iOS 
-* Skills Required: Kotlin, iOS development 
-* Possible Mentors: Sarah Lensing, Andres Colubri
-* Difficulty: advanced technical
