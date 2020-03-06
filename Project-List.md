@@ -196,14 +196,14 @@ The desktop version of Processing has ~250-300,000 unique users each month. Dail
 A contributor has created an experimental OpenGL 2D rederer that is significantly faster than P2D, as discussed in this [GitHub issue](https://github.com/processing/processing/issues/5256). This renderer is called P2DX in the Android mode and has been included in recent version of the mode for early testing. It still needs better integration with the existing shader API, as it uses vertex data differently. See [this other issue](https://github.com/processing/processing-android/issues/565) for more details.
 * Expected Outcomes: OpenGL renderer using Vulkan through LWJGL
 * Skills Required: Java and OpenGL Development
-* Possible Mentors:
+* Possible Mentors: TBD
 * Difficulty: advanced
 
 ### + Vulkan implementation of the OpenGL renderer
 An experimental [LWJGL-based renderer](https://github.com/codeanticode/processing-openjdk/tree/lwjgl-renderer) has been developed and might be released alongside Processing 4. [LWJGL](https://www.lwjgl.org/) supports [Vulkan](https://en.wikipedia.org/wiki/Vulkan_(API)), the new cross-platform 3D graphics and computing API ([example code](https://github.com/LWJGL/lwjgl3-demos/tree/master/src/org/lwjgl/demo/vulkan)). The LWJGL renderer could be reimplemented using Vulkan, while keeping the same drawing API, for improved performance. 
 * Expected Outcomes: OpenGL renderer using Vulkan through LWJGL
 * Skills Required: Java Development, Vulkan, LWJGL
-* Possible Mentors:
+* Possible Mentors: TBD
 * Difficulty: advanced
 
 ### + Development Environment: Processing Language Server
@@ -229,7 +229,7 @@ Jetbrains is putting a significant amount of energy into this project which allo
 
 * Expected Outcomes: Kotlin multiplatform implementation of Processing for Android with some reasonable percentage of the APIs implemented on iOS 
 * Skills Required: Kotlin, iOS development 
-* Possible Mentors: Sarah Lensing, Andres Colubri
+* Possible Mentors: TBD
 * Difficulty: advanced technical
 
 ## Processing Python
