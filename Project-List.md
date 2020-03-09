@@ -210,7 +210,7 @@ An experimental [LWJGL-based renderer](https://github.com/codeanticode/processin
 The Processing Development Environment (PDE) is currently built in Java, using custom components that make use of Java's “Swing” library, which is even more outdated now than when it was first released. Long-term we are considering moving to a JavaScript-based solution for the UI portions that would 1) open up more people to contribute to its further development, 2) provide better support for building the UI, 3) have more visually consistent cross-platform results, and 4) provide other ways to make the PDE available. In order for this to happen, we would like to first create a Processing "[Language Server](https://langserver.org/)" This would allow for more sophisticated integration with existing code editors like Visual Studio Code, Atom, and many others. The project would primarily consist of taking the code from the [Processing 4 repo](https://github.com/processing/processing4) and reworking the [Java Mode classes](https://github.com/processing/processing4/tree/master/java/src/processing/mode/java) to expose the Language Server API.
 * Expected Outcomes: Working Processing/Java Language Server
 * Skills Required: Java Development
-* Possible Mentors: Ben Fry, Casey Reas, Manindra Moharana
+* Possible Mentors: Ben Fry, Casey Reas, [Syam Sundar K](mailto:k.syamsundar21@gmail.com)
 * Difficulty: advanced
 
 ### + Library Development
@@ -252,7 +252,7 @@ We have started work on [a native (C Python) version of Processing](https://gith
     * [GSoC 2017 API Progress (Google Sheets)](https://docs.google.com/spreadsheets/d/1kFdCCZfsZJ1BB84zwK0Q4CP2GZavBVxGdVjhQUG5Hpw/edit?usp=sharing)
 
 * Skills Required: Python, OpenGL
-* Possible Mentors: Abhik Pal, Manindra Moharana
+* Possible Mentors: Abhik Pal
 * Difficulty: advanced
 
 # Ongoing Projects
