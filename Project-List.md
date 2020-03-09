@@ -229,7 +229,7 @@ Jetbrains is putting a significant amount of energy into this project which allo
 
 * Expected Outcomes: Kotlin multiplatform implementation of Processing for Android with some reasonable percentage of the APIs implemented on iOS 
 * Skills Required: Kotlin, iOS development 
-* Possible Mentors: TBD
+* Possible Mentors: Sarah Lensing	
 * Difficulty: advanced technical
 
 ## Processing Python
