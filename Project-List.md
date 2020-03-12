@@ -74,33 +74,18 @@ The Friendly Error System (FES) is a system designed to help new programmers wit
 * Possible Mentors: TBD
 * Difficulty: intermediate, advanced
 
-### + Utilize the Audio Worklet in [p5.Sound](https://github.com/processing/p5.js-sound/) library
-[Audio Worklet](https://googlechromelabs.github.io/web-audio-samples/audio-worklet/) (now available in Chrome Beta) opens up many exciting possibilities for the Web Audio API. It allows us to process audio efficiently on the audio thread, and it will replace the deprecated ScriptProcessorNode.
+### + Improve Test Coverage in [p5.Sound](https://github.com/processing/p5.js-sound/) library
+Unit tests can be fun! [Test coverage](https://github.com/processing/p5.js-sound/tree/master/test) in p5.sound could be improved. If we can improve the test coverage, this will make the library much more sustainable. We may also want to make updates to our testing framework to make it more fun and easy to write and run tests.
 * Expected Outcomes:
-  - Phase out use of the ScriptProcessorNode in favor of the Audio Worklet, with a fallback for unsupported browsers
-  - Creation of new custom nodes that utilize the Audio Worklet
-  - Library is more efficient and reliable
-* Skills Required: Audio / Digital Signal Processing, JavaScript
+  - We have improved [documentation](https://github.com/processing/p5.js-sound/wiki/Contribute#testing) for how to write tests for p5.sound
+  - We can track test coverage
+  - We can write tests in ES6
+  - Test coverage improves by x %
+  - Tests run on every pull request in a headless browser
+* Skills Required: Audio / Digital Signal Processing, JavaScript, unit tests
 * Possible Mentors: Jason Sigal
 * Difficulty: intermediate
 
-### + Modernize examples and codebase of the [p5.Sound](https://github.com/processing/p5.js-sound/) library
-There are several issues that a GSoC student could address, with a focus on utilizing p5.sound in modern web projects, and improving the developer experience.
-* Expected Outcomes:
-  - All examples  for p5.sound and MediaElements (part of p5.dom) address the [Chrome autoplay policy](https://github.com/processing/p5.js-sound/issues/249)
-  - Update AudioIn for compatibility with latest mobile and desktop browsers
-  - Improved experience for p5 sound developers who can use the latest JavaScript (beyond ES5)
-  - Developers have sourcemaps for easier debugging
-  - Our GitHub becomes focused on issues, rather than questions, because we have examples covering common usage scenarios
-    - Create examples that show how to upload sound files to a server (#[211](https://github.com/processing/p5.js-sound/issues/211))
-    - Create examples of importing p5.sound in Webpack module bundler; use with frameworks like [Angular](https://github.com/processing/p5.js-sound/issues/229) and React 
-    - Examples of using p5.sound with other sound libraries, especially Meyda (#[228](https://github.com/processing/p5.js-sound/issues/228)) (for audio visualization)
-  - Increase unit testing coverage
-    - Continuous Integration with Travis CI on every pull request
-  - p5.sound can be used with or without p5.js, and in combination with other Web Audio libraries like Tone.JS and Meyda
-* Skills Required: JavaScript
-* Possible Mentors: Jason Sigal
-* Difficulty: intermediate
 
 ### + Create p5 Music examples - interactive and generative
 Assist with the development of interactives and code examples for the upcoming online book The Code of Music, based on the [class taught at NYU ITP](https://luisaph.github.io/the-code-of-music-grad-fall-2019/)
