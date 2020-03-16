@@ -218,6 +218,15 @@ Jetbrains is putting a significant amount of energy into this project which allo
 * Possible Mentors: Sarah Lensing	
 * Difficulty: advanced technical
 
+### + Migrating core library to Android X
+
+Many packages in the Android SDK have been renamed in Android X (API level 29). The core library needs to be updated to be use the new naming conventions, and tested to make sure that nothing breaks in the process. This could be also an opportunity to reorganize the project structure for clarity, following any relevant Android standards. This [GitHub issue](https://github.com/processing/processing-android/issues/560) describes the problem in more detail.
+
+* Expected Outcomes: Version of processing-core library compatible with Android X 
+* Skills Required: Android development 
+* Possible Mentors: TBD
+* Difficulty: advanced technical
+
 ## Processing Python
 
 ### + Native Python and Processing (Priority)
