@@ -129,13 +129,6 @@ Is there something you think p5.js should do, but it currently doesn't?  p5.js c
 
 The [p5.js Web Editor](editor.p5js.org) is an online platform for creating, editing, and sharing p5.js sketches. It was created three years ago, with a public release the fall of 2018, and currently in active development. [Here is the p5.js web editor github repository.](https://github.com/processing/p5.js-web-editor)
 
-### + Add ability to make sketches private
-Captured as [processing/p5.js-web-editor#91](https://github.com/processing/p5.js-web-editor/issues/91). Currently, all projects are public. This project would allow users to make sketches private if they chose. A possible advanced feature could authorize certain users to see a sketch.
-* Expected Outcomes: a public/private switch for all sketches
-* Skills Required: JavaScript, HTML, CSS, Github
-* Possible Mentors: Cassie Tarakajian
-* Difficulty: Easy
-
 ### + Adding Test Coverage
 Currently the framework exists for adding tests, using [Enzyme](https://airbnb.io/enzyme/) and [Jest](https://jestjs.io/). This is a great project as it would make contributing to the web editor easier, and is self-contained and modular, which makes it easy for a variety of skill levels to work on it.
 * Expected Outcomes: Testing files added to web editor repository
@@ -168,13 +161,6 @@ The web editor supports the usage of images, videos, and other assets. There are
 * Possible Mentors: Cassie Tarakajian
 * Difficulty: intermediate
 
-### Search in Sketch List
-Captured as [p5.js-web-editor#231](https://github.com/processing/p5.js-web-editor/issues/231), the ability to search though a list of sketches via a text input.
-* Expected Outcomes: An implemented sketch search feature.
-* Skills Required: JavaScript, HTML, React, CSS, Github
-* Possible Mentors: Cassie Tarakajian
-* Difficulty: easy
-
 ### Library Management
 One of the oldest tickets, [p5.js-web-editor#4](https://github.com/processing/p5.js-web-editor/issues/4) allows users to upload and manage different libraries as part of their sketches.
 * Expected Outcomes: A UI for managing library dependencies
@@ -184,7 +170,6 @@ One of the oldest tickets, [p5.js-web-editor#4](https://github.com/processing/p5
 
 ### + Other Ideas
 - code refactoring and clean up
-- public/private sketches
 - implementing design changes
 
 ## Processing
