@@ -264,6 +264,31 @@ additional progress in 2020.
 * Possible Mentors: Abhik Pal
 * Difficulty: advanced
 
+## Swift Processing
+
+Swift Processing is an iOS Swift Package that brings the joy of Processing into the world of Swift iOS. It aspires to demystify the app development experience and give creative coders the ability to create their own experiences on the iPhone.
+
+### Tutorial / Example Content
+
+Swift Processing is in its early stages of development and would benefit from more tutorial and example content being created to showcase what can be accomplished using the package. 
+
+* Requirements: Access to Mac hardware suitable for iOS development
+* Skills Required: Swift
+* Difficulty: Beginner / Intermediate 
+* Possible Mentors: Jon Kaufman
+
+### Library Development 
+
+Swift Processing is in its early stages of development and has a growing set of issues being organized through GitHub. https://github.com/jjkaufman/SwiftProcessing/issues 
+
+Additionally, beginner friendly abstractions for native iOS APIs could be created within Swift Processing to give creative coders new tools in the sketch environment. https://developer.apple.com/documentation
+
+* Requirements: Access to Mac hardware suitable for iOS development
+* Skills Required: iOS Development 
+* Difficulty: Intermediate / Advanced
+* Possible Mentors: Jon Kaufman
+
+
 # Ongoing Projects
 
 ## Processing
