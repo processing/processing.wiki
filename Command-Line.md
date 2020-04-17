@@ -72,4 +72,3 @@ Cause: the dir containing the sketch is different from the sketch name
     you run into trouble, please let us know by posting a bug report.
     Note that even though the compiler can run in headless mode,
     Processing sketches still cannot.
--   You cann
