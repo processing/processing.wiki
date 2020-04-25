@@ -227,8 +227,6 @@ Processing 3 uses Java 8 (but again, [does not support](https://github.com/proce
 
 ### Java 9, 10, and 11
 
-Java 9 includes major changes to how the VM interacts with the OS, particularly on macOS. It will require rewriting and testing some fundamental code (how files are opened, how some menus work), which will take some time. There is no estimated date for when this work will be done. If you find a problem with Java 9 or 10, file an issue, but it'll be considered an "enhancement" for the time being. 
+It's not possible to use Processing 3.x with Java 9 or later, due to several internal changes that break Processing libraries or the PDE itself. Java 9+ includes major changes to how the VM interacts with the OS, particularly on macOS. It requires rewriting and testing some fundamental code (how files are opened, how some menus work), and will take some time. There is no estimated date for when this work will be done. 
 
-At the moment, it's likely not even possible to use Processing with Java 9 or later, due to several internal changes that break Processing libraries or the PDE itself.
-
-Unfortunately, Oracle's [Java Road Map](http://www.oracle.com/technetwork/java/eol-135779.html) is a complete mess for a project like ours. Java 9 will already be unsupported as of March 2018, and Java 10 will be unsupported just six months later in September 2018. As a result, there are no plans to support Java 9 or 10. The first version we might use is Java 11, a "long term support" release, scheduled for September 2018. However, without anyone contributing their time to rework the code for Java 9/10/11, we'll be using Java 8 for the foreseeable future. 
+We've skipped Java 9 and 10, but are working on Java 11 support in a new repository for [Processing 4](https://github.com/processing/processing4) with some major contributions from [Sam Pottinger](https://github.com/sampottinger). Thanks Sam!
