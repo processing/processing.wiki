@@ -17,4 +17,4 @@ You should manually install the latest beta version of the [video library](https
 ![video capture test](https://aws1.discourse-cdn.com/standard10/uploads/processingfoundation1/optimized/2X/9/9e9941b5583c2d9d9bebad95eab382d468979604_2_999x750.png) 
 
 see 
-![processing forum.](https://discourse.processing.org/t/video-capture-on-raspberrypi4-with-manjaro-arm/21523)
+![processing forum](https://discourse.processing.org/t/video-capture-on-raspberrypi4-with-manjaro-arm/21523).
