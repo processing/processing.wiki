@@ -1,5 +1,5 @@
 ## NB this all beta but it works
-1. Install Manjaro ARM linux (Raspbian OS 64 bit is not ready)
+1. Install [Manjaro ARM linux](https://forum.manjaro.org/t/manjaro-arm-20-04-released/133374) (Raspbian OS 64 bit is not ready)
 2. Use pacman to update your system `sudo pacman -Syu`
 3. Install aarch64 bit jdk `sudo pacman -S jdk-openjdk`
 4. Install Sam Pottingers development version of [processing4](https://discourse.processing.org/t/processing-in-style-with-java-11/13776/5) 
