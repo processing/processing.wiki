@@ -55,7 +55,7 @@ Oh well, here are more details for what may have gone wrong:
 * When running ant, the warnings about `unable to locate tools.jar` and mentions of `JAVA_HOME` not being set can be ignored. It's not necessary to set `JAVA_HOME` to build Processing. (Before Processing 2.1, it was necessary. No longer.)
 
 * The build process on Windows and Linux will download its own JRE from Oracle so that it's using the correct/tested version. We only support one version of Java for each release. This helps minimize the already ridiculous number of variables we already have to test against. 
-  * As this download does not work anymore without a login, you need to download manually the file `jre-8u202-windows-x64.tar.gz` from [Java SE 8 Archive Downloads (JDK 8u202 and earlier) ](https://www.oracle.com/java/technologies/javase/javase8-archive-downloads.html). Then, copy that file to `path-to-your-GitHub-folder\processing\build\windows\` and rename it as `jre-8u202.tgz`. Now, you can `ant run` again.
+  * As this download does not work anymore without a login, you need to download manually the file `jre-8u202-windows-x64.tar.gz` from [Java SE 8 Archive Downloads (JDK 8u202 and earlier) ](https://www.oracle.com/java/technologies/javase/javase8-archive-downloads.html). Then, copy that file to `path-to-your-GitHub-folder\processing\build\windows\` and rename it as `jre-8u202.tgz`. Now, you can `ant run` again in the `...\build\` folder.
 
 * In Processing 3, examples are not included in the build by default. You'll have to clone [processing-docs](https://github.com/processing/processing-docs) alongside the processing folder if you want to use the examples.
 
