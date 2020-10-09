@@ -96,6 +96,7 @@ That means it'll go looking for JDK 8u51 on your system. You can change that val
 
 * Since Processing 2.1, a full JDK is no longer required on Linux. Just the JRE.
 * Use Oracle's Java. We don't test with OpenJDK, and over the years it's been problematic. Please just download the version of Java from Oracle. You may think that Oracle is evil incarnate and that the name is an acronym for “One Rich Asshole Called Larry Ellison”. However, this saves me time because you won't be filing bugs about OpenJDK quirks breaking the build or Processing itself.
+* Make sure you have 'rsync' installed.
 
 ### Other Notes
 
