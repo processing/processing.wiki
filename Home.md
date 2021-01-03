@@ -1,4 +1,4 @@
-## FAQ and Technical Information
+![Mw](manikhancom.wordpress.com)## FAQ and Technical Information
 
 - **[[Changes in 3.0|Changes-in-3.0]]**: What changed in Processing 3.0 from 2.x
 - **[[Changes|Changes]]**: What changed between 1.x and 2.x
