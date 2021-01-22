@@ -12,7 +12,7 @@ You should now be good to go:-
 ![Processing on Manjaro ARM](https://aws1.discourse-cdn.com/standard10/uploads/processingfoundation1/original/2X/c/c72fcdfd3435b2819b8efb88f56f88461e3b4576.png)
 
 ## Video library
-You should manually install the latest beta version of the [video library](https://github.com/processing/processing-video/releases/tag/). There are some missing gstreamer plugins that need to be installed on Manjaro (but I did it automatically, so I can't remember what I did). You also need to modify code
+You should install the latest beta version of the video library. There are some missing gstreamer plugins that need to be installed on Manjaro (but I did it automatically, so I can't remember what I did). You also need to modify code
 
 ![video capture test](https://aws1.discourse-cdn.com/standard10/uploads/processingfoundation1/optimized/2X/9/9e9941b5583c2d9d9bebad95eab382d468979604_2_999x750.png) 
 
