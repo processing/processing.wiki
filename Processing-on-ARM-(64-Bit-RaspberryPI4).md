@@ -19,6 +19,6 @@ You should install the latest beta version of the video library. There are some 
 see 
 [processing forum](https://discourse.processing.org/t/video-capture-on-raspberrypi4-with-manjaro-arm/21523).
 
-For some reason the official alpha processing-4.03a prevents the sketches from running see my [blog entry][blog], so you should avoid that.
+For some reason the official alpha processing-4.03a release prevents the sketches from running see my [blog entry][blog], so you should avoid that.
 
 [blog]:https://monkstone.github.io/jruby_art/update/2021/01/21/ManjaroArm.html
