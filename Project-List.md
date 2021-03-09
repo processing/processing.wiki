@@ -10,9 +10,9 @@ In addition to this list, we track specific bugs and enhancements via github iss
 
 In particular, you might take a look through all of the [issues tagged enhancement](https://github.com/processing/processing/issues?labels=enhancement&page=1&state=open) as well as those [tagged help](https://github.com/processing/processing/issues?q=is%3Aopen+is%3Aissue+label%3Ahelp) in any of our repos.
 
-## Summer 2020
+## Summer 2021
 
-The Processing Foundation works each summer with students who are interested in contributing to open source. Processing is participating again in [Google Summer of Code](https://summerofcode.withgoogle.com/) for 2020. Here is how to apply.
+The Processing Foundation works each summer with students who are interested in contributing to open source. Processing is participating again in [Google Summer of Code](https://summerofcode.withgoogle.com/) for 2021. Here is how to apply.
 * [Google Summer of Code website](https://summerofcode.withgoogle.com/)
 * [Processing Foundation GSoC Page](https://summerofcode.withgoogle.com/organizations/6670663730855936/)
 * [Processing Forum](https://discourse.processing.org/c/summer-of-code) for guidance on developing proposals
@@ -52,10 +52,10 @@ We recently launched a new [curated showcase](https://p5js.org/showcase/) [showc
 * Difficulty: beginner, intermediate, or advanced
 
 ### + Improving p5.js WebGL/3D functionality
-This project would involve extending the 3D API and adding to the general functionality, performance, clarity of documentation, and usability for p5's 3D API. An example for a project that fits this would be a refactoring of the WebGL rendering pipeline so that multiple materials can be applied to geometry simultaneously. This just an example to help kickstart the creative process but we welcome project proposals that suggest alternate ideas for what might signify a major improvement to p5's 3D functionality. 
+This project would involve extending the 3D API and adding to the general functionality, performance, clarity of documentation, and usability for p5's 3D API. An example of a project that fits this would be a refactoring of the WebGL rendering pipeline so that multiple materials can be applied to geometry simultaneously. This just an example to help kickstart the creative process but we welcome project proposals that suggest alternate ideas for what might signify a major improvement to p5's 3D functionality. 
 In addition to implementing the code functionality, a successful project would also address documentation, updated examples, and unit tests.
 You can learn more about the [current WebGl architecture](https://github.com/processing/p5.js/blob/master/contributor_docs/webgl_mode_architecture.md) and [see all open issues](https://github.com/processing/p5.js/issues?q=is%3Aissue+is%3Aopen+webgl+label%3Aarea%3Awebgl).
-* Expected Outcomes: Implementation of expanded functionality or performance improvement for WebGL mode, updated documentation and tests
+* Expected Outcomes: Implementation of expanded functionality or performance improvement for WebGL mode, updated documentation, and tests
 * Skills Required: JavaScript, experience with WebGL or GL programming, familiarity with Github or version control
 * Possible Mentors: TBD
 * Difficulty: intermediate, advanced
@@ -117,6 +117,13 @@ Is a library that uses slang to code. This project is in the beginning stages of
 * Skills Required: JavaScript, familiarity with Github or version control
 * Possible Mentors: Sharon De La Cruz
 * Difficulty: intermediate
+
+### + Improvements to p5.xr library
+[p5.xr](https://github.com/stalgiag/p5.xr) is a library that makes it easy to create p5 sketches that use WebXR (AR & VR) functionality. This project is still in an early stage of development so you would be helping shape it in a fundamental way. Some ideas for how you could improve it: adding an anchor API for AR, developing a series of examples & tutorials, expanding the documentation, improving the automated testing, or create a way for people to easily report device support. That list is in no way exhaustive so feel free to propose something that you are personally interested in. One note is that you should have access to a device that supports p5.xr in some capacity. [See device support here.](https://p5xr.org/#/quick-start/device-support)
+* Expected Outcomes: Improvement to the p5.xr library through the implementation of additional features, new documentation, or added examples
+* Skills Required: JavaScript, familiarity with Github or version control
+* Possible Mentors: Stalgia Grigg
+* Difficulty: intermediate or advanced
 
 ### + Addon Library Development
 Is there something you think p5.js should do, but it currently doesn't?  p5.js can be extended through [add-ons](https://p5js.org/libraries/) and we're always looking for contributions. Past GSoC library projects include [extending p5 to work with maps](https://github.com/cvalenzuela/Mappa) and [interacting with  other microprocessors from within the browser](https://github.com/sarahgp/p5bots). More information on how to create addon libraries [here](https://github.com/processing/p5.js/blob/master/contributor_docs/creating_libraries.md)
