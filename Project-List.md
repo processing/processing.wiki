@@ -118,7 +118,7 @@ Is a library that uses slang to code. This project is in the beginning stages of
 * Possible Mentors: Sharon De La Cruz
 * Difficulty: intermediate
 
-### + Improvements to p5.xr library
+### + Improve p5.xr library
 [p5.xr](https://github.com/stalgiag/p5.xr) is a library that makes it easy to create p5 sketches that use WebXR (AR & VR) functionality. This project is still in an early stage of development so you would be helping shape it in a fundamental way. Some ideas for how you could improve it: adding an anchor API for AR, developing a series of examples & tutorials, expanding the documentation, improving the automated testing, or create a way for people to easily report device support. That list is in no way exhaustive so feel free to propose something that you are personally interested in. One note is that you should have access to a device that supports p5.xr in some capacity. [See device support here.](https://p5xr.org/#/quick-start/device-support)
 * Expected Outcomes: Improvement to the p5.xr library through the implementation of additional features, new documentation, or added examples
 * Skills Required: JavaScript, familiarity with Github or version control
