@@ -16,14 +16,15 @@ The Processing Foundation works each summer with students who are interested in 
 * [Google Summer of Code website](https://summerofcode.withgoogle.com/)
 * [Processing Foundation GSoC Page](https://summerofcode.withgoogle.com/organizations/6670663730855936/)
 * [Processing Forum](https://discourse.processing.org/c/summer-of-code) for guidance on developing proposals
-* [Application and Eligibility](https://summerofcode.withgoogle.com/get-started/) - Applications open March 16, 2020 at 14:00 (Eastern Daylight Time). 
+* [Application and Eligibility](https://summerofcode.withgoogle.com/get-started/) - Applications open March 29, 2021 at 14:00 (Eastern Daylight Time).
 
 _**If you have questions about an idea or need guidance on forming your proposal, please post to the [Processing Forum](https://discourse.processing.org/c/summer-of-code). This is the best way to get feedback and develop your idea. This makes it possible for everyone to learn from your questions and contribute their thoughts.**_
 
 ### Previous year GSOC reports
-The Processing Foundation participated in GSoC from 2011-2015 and 2017-2019. To get a sense of the kinds of project we work on via GSOC, take a look at these reports.
+The Processing Foundation participated in GSoC from 2011-2015 and 2017-2020. To get a sense of the kinds of project we work on via GSOC, take a look at these reports.
 
 * [All Processing Foundation articles about GSoC](https://medium.com/processing-foundation/pfgsoc/home)
+* [GSOC 2020 wrap-up post](https://medium.com/processing-foundation/google-summer-of-code-2020-wrap-up-post-14dd16d4e9be)
 * [GSOC 2019 wrap-up post](https://medium.com/processing-foundation/google-summer-of-code-2019-wrap-up-post-3478323bb0ea)
 * [GSOC 2018 wrap-up post](https://medium.com/processing-foundation/2018-google-summer-of-code-grand-wrap-up-post-c13a5ea449e8)
 * [GSOC 2017 wrap-up post](https://medium.com/@ProcessingOrg/2017-google-summer-of-code-grand-wrap-up-post-16680b1438db)
