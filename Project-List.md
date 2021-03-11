@@ -38,7 +38,7 @@ The Processing Foundation participated in GSoC from 2011-2015 and 2017-2020. To 
 
 _**When proposing p5.js projects, please read through our [access statement](https://github.com/processing/p5.js/blob/main/contributor_docs/access.md) and be sure to include in your proposal an explanation of how your project will expand access.**_
 
-### + Bug Fixes
+### + Bug Fixes (High Priority!)
 There are a number of [open issues on GitHub](https://github.com/processing/p5.js/issues). Any of these could be packaged together as a proposal for a project. We recommend selecting several issues that are either of a similar skill level or in one domain/area of the project.
 
 ### + Internationalization improvements
