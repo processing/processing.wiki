@@ -36,6 +36,8 @@ The Processing Foundation participated in GSoC from 2011-2015 and 2017-2020. To 
 
 [p5.js](http://p5js.org) is a JavaScript library that starts with the original goal of Processing, to make coding accessible for artists, designers, educators, beginners, and reinterprets this for today's web. Using the original metaphor of a software sketchbook, p5.js has a full set of drawing functionality. However, you’re not limited to your drawing canvas, you can think of your whole browser page as your sketch! p5.js has addon libraries that make it easy to interact with other HTML5 objects, including text, input, video, webcam, and sound. p5.js is a new interpretation of Processing, not an emulation or port, and it is in active development.
 
+* When proposing p5.js projects, please read through our [access statement](https://github.com/processing/p5.js/blob/main/contributor_docs/access.md) and be sure to include in your proposal an explanation of how your project will expand access. *
+
 ### + Bug Fixes
 There are a number of [open issues on GitHub](https://github.com/processing/p5.js/issues). Any of these could be packaged together as a proposal for a project. We recommend selecting several issues that are either of a similar skill level or in one domain/area of the project.
 
