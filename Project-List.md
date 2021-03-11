@@ -63,13 +63,6 @@ You can learn more about the [current WebGl architecture](https://github.com/pro
 * Possible Mentors: TBD
 * Difficulty: intermediate, advanced
 
-### + Improve p5.js unit tests
-Currently, p5.js has a number of [unit tests](https://github.com/processing/p5.js/blob/master/contributor_docs/unit_testing.md) that are run when the library is built. This project would start with a survey to understand which areas are in need of unit tests and which are sufficiently covered. Then the student would implement the needed tests. They may post issues for some sections of missing tests to invite the contributor community to help in completing the unit test coverage. This project would also ideally include a tutorial covering the basics of unit testing for p5.js and how to write and add them, so new contributors can learn how.
-* Expected Outcomes: More complete unit test coverage, p5.js unit testing tutorial
-* Skills Required: JavaScript, familiarity with Github or version control
-* Possible Mentors: TBD
-* Difficulty: intermediate, advanced
-
 ### + Improve Friendly Error System (FES) and documentation
 The Friendly Error System (FES) is a system designed to help new programmers with common user errors as they get started learning. It catches common beginning errors and provides clear language and links to help a user resolve the error. This project would involve improving the FES code and documentation. This might mean things like updating the [FES developer doc](https://github.com/processing/p5.js/blob/master/contributor_docs/friendly_error_system.md), adding comments inline to [the code](https://github.com/processing/p5.js/blob/master/src/core/error_helpers.js), and proposing and implementing new features. Another big goal we have is to [add internationalization/localization to the FES](https://github.com/processing/p5.js/issues/3390) so error messages may be given in different languages.
 * Expected Outcomes: Improvement of p5.js FES and documentation
