@@ -40,6 +40,14 @@ _**When proposing p5.js projects, please read through our [access statement](htt
 
 ### + Bug Fixes (High Priority!)
 There are a number of [open issues on GitHub](https://github.com/processing/p5.js/issues). Any of these could be packaged together as a proposal for a project. We recommend selecting several issues that are either of a similar skill level or in one domain/area of the project.
+Priority issues:
+* https://github.com/processing/p5.js/issues/2525
+* https://github.com/processing/p5.js/issues/4998
+* https://github.com/processing/p5.js/issues/4831
+* https://github.com/processing/p5.js/issues/4760
+* https://github.com/processing/p5.js/issues/4535
+* https://github.com/processing/p5.js/issues/4711
+* [webgl issues](https://github.com/processing/p5.js/issues?q=is%3Aissue+is%3Aopen+label%3Aarea%3Awebgl)
 
 ### + Internationalization improvements
 Currently the p5.js website supports translations for Spanish and Simplified Chinese. We are also in the process of adding [Korean](https://github.com/processing/p5.js-website/tree/korean) and [Hindi](https://github.com/processing/p5.js-website/tree/hindi). Any of these could use updated translations for sections of the text. [This page gives an overview of the translation process.](https://github.com/processing/p5.js-website/blob/master/contributor_docs/i18n_contribution.md) Alternatively, a student might propose adding another language that is not currently supported. We are more likely to accept proposals that develop currently supported languages because we'd like to get these to full implementation before adding others. Please note: GSOC requires that projects involve code development, so proposals should not be for text translation only. For example, you might propose improvements to the i18n engine or website, editor, or documentation build process.
