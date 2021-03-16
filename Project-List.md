@@ -91,22 +91,13 @@ The Friendly Error System (FES) is a system designed to help new programmers wit
 Unit tests can be fun! [Test coverage](https://github.com/processing/p5.js-sound/tree/master/test) in p5.sound could be improved. If we can improve the test coverage, this will make the library much more sustainable. We may also want to make updates to our testing framework to make it more fun and easy to write and run tests.
 * Expected Outcomes:
   - We have improved [documentation](https://github.com/processing/p5.js-sound/wiki/Contribute#testing) for how to write tests for p5.sound
-  - We can track test coverage
-  - We can write tests in ES6
   - Test coverage improves by x %
   - Tests run on every pull request in a headless browser
 * Skills Required: Audio / Digital Signal Processing, JavaScript, unit tests
 * Possible Mentors: Jason Sigal
 * Difficulty: intermediate
 
-### + Use ES6 Import and Classes in [p5.Sound](https://github.com/processing/p5.js-sound/) library
-- p5.sound library is defining classes using the ES5 prototype approach. p5.js has updated to use `class` introduced in ECMAScript 6, and p5.sound should do the same.
-- p5.sound library is using Asynchronous Module Definition (AMD) with require/define. p5.js has updated to use ECMAScript 6 modules, and p5.sound should do the same.
-* Skills Required: ES5 and ES6
-* Possible Mentors: Jason Sigal
-* Difficulty: intermediate
-
-### + p5.sound: Improve & Normalize Documentation & API
+### + p5.sound: Improve Documentation & API
 - Many p5.sound classes implement the same method, such as `.amp` to modify amplitude, and have shared properties such as an `output` `GainNode`. How might we utilize prototypal inheritance and/or composition to make the p5.sound API more consistent and easier to modify?
 - Currently, we have a separate documentation block for every implementation of the .amp method. This makes it difficult to update our documentation and keep it consistent from one class to the next. How can we simplify our documentation so that when we want to change it, we only need to update it in one place?
 * Skills Required: ES5 and ES6, JSDoc
