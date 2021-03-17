@@ -134,6 +134,32 @@ Is there something you think p5.js should do, but it currently doesn't?  p5.js c
 
 The [p5.js Web Editor](editor.p5js.org) is an online platform for creating, editing, and sharing p5.js sketches. It was created five years ago, with a public release the fall of 2018, and currently in active development. [Here is the p5.js web editor github repository.](https://github.com/processing/p5.js-web-editor)
 
+### + Adding Test Coverage
+Currently the framework exists for adding tests, using React Testing Library and Jest. This is a great project as it would make contributing to the web editor easier, and is self-contained and modular, which makes it easy for a variety of skill levels to work on it.
+
+Expected Outcomes: Testing files added to web editor repository
+Skills Required: JavaScript, HTML, CSS, Github
+Difficulty: intermediate
+
+### + Library Management
+One of the oldest tickets, [p5.js-web-editor#4](https://github.com/processing/p5.js-web-editor/issues/4) allows users to upload and manage different libraries as part of their sketches.
+* Expected Outcomes: A UI for managing library dependencies
+* Skills Required: JavaScript, HTML, React, CSS, Github
+* Possible Mentors: Cassie Tarakajian
+* Difficulty: advanced
+* Tasks
+    * What does it look like in the sidebar? Are p5 files under "Sketch Files" or in a "Resources" section?
+    * What does the modal overlay look like to add a library?
+    * Filter/Search? List of p5 libraries + (Tone.js and ml5.js) above adding a separate library
+        * are their other libraries people use with p5 often?
+    * Should we edit the HTML file? If so, how? 
+        * how do we tell the user that the web editor is programmatically changing their file?
+
+### + Autocomplete
+
+### + Converting Sketch Updates to CRDTs
+
+
 ## Processing
 
 The desktop version of Processing has ~250-300,000 unique users each month. Daily, there are 25-30,000 people who make use of the PDE. We want to improve the experience those people have with the software, and need far more people than just the tiny team of contributors.
