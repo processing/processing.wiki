@@ -168,6 +168,11 @@ Captured in [p5.js-web-editor#1759](https://github.com/processing/p5.js-web-edit
 Very useful obviously! There should be no changes in behavior.
 * Difficulty: Intermediate, advanced
 
+### + Offline Mode
+Use p5.js Web Editor offline.
+* Uses service worker/Offline Web Applications API (see [p5.js-web-editor#813](https://github.com/processing/p5.js-web-editor/issues/813))
+* Uses localstorage via localforeage (see [p5.js-web-editor#103](https://github.com/processing/p5.js-web-editor/issues/103))
+
 ## Processing
 
 The desktop version of Processing has ~250-300,000 unique users each month. Daily, there are 25-30,000 people who make use of the PDE. We want to improve the experience those people have with the software, and need far more people than just the tiny team of contributors.
