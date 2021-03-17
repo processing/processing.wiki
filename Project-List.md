@@ -160,7 +160,13 @@ Captured in [p5.js-web-editor#99](https://github.com/processing/p5.js-web-editor
 * Difficulty: intermediate, advanced
 
 ### + Converting Sketch Updates to CRDTs
-
+Captured in [p5.js-web-editor#1759](https://github.com/processing/p5.js-web-editor/issues/1759). Currently sketch updates are transmitted by replacing the entire file (i.e. just replacing the contents of `sketch.js`). By using [y.js](https://github.com/yjs/yjs), this will allow for future features such as:
+* Live collaborative editing using web sockets
+* Making updates to a sketch without needing to restart the entire thing
+* Being able to run the sketch in a new window, and push updates from the code editor
+* Resolve issues with updating the same sketch running in multiple tabs
+Very useful obviously! There should be no changes in behavior.
+* Difficulty: Intermediate, advanced
 
 ## Processing
 
