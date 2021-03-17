@@ -106,7 +106,7 @@ Unit tests can be fun! [Test coverage](https://github.com/processing/p5.js-sound
 
 
 ### + Create p5 Music examples - interactive and generative
-Assist with the development of interactives and code examples for the upcoming online book The Code of Music, based on the [class taught at NYU ITP](https://luisaph.github.io/the-code-of-music-grad-fall-2019/)
+Assist with the development of interactives and code examples for the upcoming online book The Code of Music, based on the [class taught at NYU ITP](https://luisaph.github.io/the-code-of-music-UG-spring-2021)
 * Expected outcomes: 
   - Develop interactives that illustrate musical concepts, and examples of how to manipulate them in code
   - Publish a subset of examples on the p5.js website under the category of Music
