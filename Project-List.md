@@ -165,6 +165,7 @@ Captured in [p5.js-web-editor#1759](https://github.com/processing/p5.js-web-edit
 * Making updates to a sketch without needing to restart the entire thing
 * Being able to run the sketch in a new window, and push updates from the code editor
 * Resolve issues with updating the same sketch running in multiple tabs
+
 Very useful obviously! There should be no changes in behavior.
 * Difficulty: Intermediate, advanced
 
@@ -172,6 +173,7 @@ Very useful obviously! There should be no changes in behavior.
 Use p5.js Web Editor offline.
 * Uses service worker/Offline Web Applications API (see [p5.js-web-editor#813](https://github.com/processing/p5.js-web-editor/issues/813))
 * Uses localstorage via localforeage (see [p5.js-web-editor#103](https://github.com/processing/p5.js-web-editor/issues/103))
+* Difficulty: intermediate, advanced
 
 ## Processing
 
