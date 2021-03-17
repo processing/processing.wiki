@@ -136,16 +136,14 @@ The [p5.js Web Editor](editor.p5js.org) is an online platform for creating, edit
 
 ### + Adding Test Coverage
 Currently the framework exists for adding tests, using React Testing Library and Jest. This is a great project as it would make contributing to the web editor easier, and is self-contained and modular, which makes it easy for a variety of skill levels to work on it.
-
-Expected Outcomes: Testing files added to web editor repository
-Skills Required: JavaScript, HTML, CSS, Github
-Difficulty: intermediate
+* Expected Outcomes: Testing files added to web editor repository
+* Skills Required: JavaScript, HTML, CSS, Github
+* Difficulty: intermediate
 
 ### + Library Management
 One of the oldest tickets, [p5.js-web-editor#4](https://github.com/processing/p5.js-web-editor/issues/4) allows users to upload and manage different libraries as part of their sketches.
 * Expected Outcomes: A UI for managing library dependencies
 * Skills Required: JavaScript, HTML, React, CSS, Github
-* Possible Mentors: Cassie Tarakajian
 * Difficulty: advanced
 * Tasks
     * What does it look like in the sidebar? Are p5 files under "Sketch Files" or in a "Resources" section?
@@ -156,6 +154,10 @@ One of the oldest tickets, [p5.js-web-editor#4](https://github.com/processing/p5
         * how do we tell the user that the web editor is programmatically changing their file?
 
 ### + Autocomplete
+Captured in [p5.js-web-editor#99](https://github.com/processing/p5.js-web-editor/issues/99), [previous autocomplete work](https://github.com/processing/p5.js-web-editor/wiki/Autocomplete-for-the-p5.js-web-editor). Previously worked on as a GSOC project but not completed. Should use [Ternjs](https://ternjs.net/doc/demo/index.html) to add autocomplete to CodeMirror. A good first step is autocompleting JS/CSS/HTML, including variables. Next step would be autocompleting p5.js variables, and integrating/linking to the documentation into the autocomplete.
+* Expected Outcomes: Autocomplete integrated into the code editor in the p5.js Editor
+* Skills Required: JavaScript, HTML, CSS, Github
+* Difficulty: intermediate, advanced
 
 ### + Converting Sketch Updates to CRDTs
 
