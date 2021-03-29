@@ -41,14 +41,14 @@ _**When proposing p5.js projects, please read through our [access statement](htt
 ### + Bug Fixes (High Priority!)
 There are a number of [open issues on GitHub](https://github.com/processing/p5.js/issues). Any of these could be packaged together as a proposal for a project. We recommend selecting several issues that are either of a similar skill level or in one domain/area of the project.
 Priority issues:
-* https://github.com/processing/p5.js/issues/2525
 * https://github.com/processing/p5.js/issues/4998
 * https://github.com/processing/p5.js/issues/4831
-* https://github.com/processing/p5.js/issues/4760
 * https://github.com/processing/p5.js/issues/4535
-* https://github.com/processing/p5.js/issues/4711
 * https://github.com/processing/p5.js/issues/5032
 * https://github.com/processing/p5.js/issues/3156
+* https://github.com/processing/p5.js/issues/5118
+* https://github.com/processing/p5.js/issues/4998
+* https://github.com/processing/p5.js/issues/4831
 * [webgl issues](https://github.com/processing/p5.js/issues?q=is%3Aissue+is%3Aopen+label%3Aarea%3Awebgl)
 
 ### + Internationalization improvements
