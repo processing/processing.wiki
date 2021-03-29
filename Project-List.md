@@ -65,10 +65,7 @@ We recently launched a new [curated showcase](https://showcase.p5js.org/) on the
 * Difficulty: intermediate, or advanced
 
 ### + Web Accessibility on p5js.org and documentation:
-- Adapting documentation to use p5.js core accessibility functions
-- Revising accessibility of tutorials and learn examples of p5 website to use accessibility functions
-- Writing tutorials
--  Test, refine and document the new alt-text feature
+- We would like to continue the push for accessibility within the p5.js project. The most promising approaches are to continue to adapt documentation to use p5.js core accessibility functions, revising accessibility of tutorials and learn examples of p5 website to use accessibility functions, write tutorials, and test, refine and document the new alt-text feature
 * Expected Outcomes: Updated set of p5.js accessibility functions
 * Skills Required: JavaScript, HTML, CSS, communication skills
 * Possible Mentors: Claire Kearney-Volpe or Luis Morales Navarro
