@@ -78,6 +78,13 @@ We would like to continue the push for accessibility within the p5.js project an
 * Possible Mentors: Claire Kearney-Volpe or Luis Morales-Navarro
 * Difficulty: beginner or intermediate
 
+### + Imagining new screen-reader accessible p5.js canvas descriptions using machine learning
+We want to explore how to we can use existing machine learning frameworks to create a prototype or add-on to p5.js with functions that generate screen-reader accessible descriptions of canvas graphics.  This will be a more experimental project where we explore the accuracy and limitations of current ML frameworks to create screen-reader accessible library generated descriptions. 
+* Expected Outcomes: A prototype of p5.js accessibility functions that create screen-reader accessible descriptions of the canvas
+* Skills Required: JavaScript, HTML, GitHub version control & user testing.
+* Possible Mentors: Luis Morales-Navarro or Claire Kearney-Volpe
+* Difficulty: intermediate or advanced
+
 ### + Improving p5.js WebGL/3D functionality
 This project would involve extending the 3D API and adding to the general functionality, performance, clarity of documentation, and usability for p5's 3D API. An example of a project that fits this would be a refactoring of the WebGL rendering pipeline so that multiple materials can be applied to geometry simultaneously. This just an example to help kickstart the creative process but we welcome project proposals that suggest alternate ideas for what might signify a major improvement to p5's 3D functionality. 
 In addition to implementing the code functionality, a successful project would also address documentation, updated examples, and unit tests.
