@@ -151,63 +151,6 @@ Is there something you think p5.js should do, but it currently doesn't?  p5.js c
 * Possible Mentors: Daniel Shiffman
 * Difficulty: intermediate
 
-## p5.js Web Editor
-
-The [p5.js Web Editor](editor.p5js.org) is an online platform for creating, editing, and sharing p5.js sketches. It was created five years ago, with a public release the fall of 2018, and currently in active development. [Here is the p5.js web editor github repository.](https://github.com/processing/p5.js-web-editor)
-
-### + Adding Test Coverage
-Currently the framework exists for adding tests, using React Testing Library and Jest. This is a great project as it would make contributing to the web editor easier, and is self-contained and modular, which makes it easy for a variety of skill levels to work on it.
-* Expected Outcomes: Testing files added to web editor repository
-* Skills Required: JavaScript, HTML, CSS, Github
-* Difficulty: intermediate
-
-### + Library Management
-One of the oldest tickets, [p5.js-web-editor#4](https://github.com/processing/p5.js-web-editor/issues/4) allows users to upload and manage different libraries as part of their sketches.
-* Expected Outcomes: A UI for managing library dependencies
-* Skills Required: JavaScript, HTML, React, CSS, Github
-* Difficulty: advanced
-* Tasks
-    * What does it look like in the sidebar? Are p5 files under "Sketch Files" or in a "Resources" section?
-    * What does the modal overlay look like to add a library?
-    * Filter/Search? List of p5 libraries + (Tone.js and ml5.js) above adding a separate library
-        * are their other libraries people use with p5 often?
-    * Should we edit the HTML file? If so, how? 
-        * how do we tell the user that the web editor is programmatically changing their file?
-
-### + Canvas Output Accessibility
-Work on updating the accessible outputs of the p5.js editor. This would include: 1) Updating accessibility output features on the editor to use core library accessibility functions, 2) Update accessibility menu and settings, 3) Test and refine accessibility output features.
-  * Skills Required: JavaScript, HTML, CSS, Github
-  * Difficulty: intermediate, advanced
-  * Possible Mentors: Luis Morales-Navarro or Claire Kearney-Vople 
-
-### + Code editor Accessibility
-Work on the accessibility features of the p5.js text editor. Plan and evaluate feasibility of switching from CodeMirror text editor to other more accessible tools (maybe Monaco?).
-  * Skills Required: JavaScript, HTML, CSS, Github  
-  * Difficulty: advanced
-  * Possible Mentors: Claire Kearney-Vople + Cassie Tarakajian
-
-### + Autocomplete
-Captured in [p5.js-web-editor#99](https://github.com/processing/p5.js-web-editor/issues/99), [previous autocomplete work](https://github.com/processing/p5.js-web-editor/wiki/Autocomplete-for-the-p5.js-web-editor). Previously worked on as a GSOC project but not completed. Should use [Ternjs](https://ternjs.net/doc/demo/index.html) to add autocomplete to CodeMirror. A good first step is autocompleting JS/CSS/HTML, including variables. Next step would be autocompleting p5.js variables, and integrating/linking to the documentation into the autocomplete.
-* Expected Outcomes: Autocomplete integrated into the code editor in the p5.js Editor
-* Skills Required: JavaScript, HTML, CSS, Github
-* Difficulty: intermediate, advanced
-
-### + Converting Sketch Updates to CRDTs
-Captured in [p5.js-web-editor#1759](https://github.com/processing/p5.js-web-editor/issues/1759). Currently sketch updates are transmitted by replacing the entire file (i.e. just replacing the contents of `sketch.js`). By using [y.js](https://github.com/yjs/yjs), this will allow for future features such as:
-* Live collaborative editing using web sockets
-* Making updates to a sketch without needing to restart the entire thing
-* Being able to run the sketch in a new window, and push updates from the code editor
-* Resolve issues with updating the same sketch running in multiple tabs
-
-Very useful obviously! There should be no changes in behavior.
-* Difficulty: Intermediate, advanced
-
-### + Offline Mode
-Use p5.js Web Editor offline.
-* Uses service worker/Offline Web Applications API (see [p5.js-web-editor#813](https://github.com/processing/p5.js-web-editor/issues/813))
-* Uses localstorage via localforeage (see [p5.js-web-editor#103](https://github.com/processing/p5.js-web-editor/issues/103))
-* Difficulty: intermediate, advanced
-
 ## Processing
 
 The desktop version of Processing has ~250-300,000 unique users each month. Daily, there are 25-30,000 people who make use of the PDE. We want to improve the experience those people have with the software, and need far more people than just the tiny team of contributors.
