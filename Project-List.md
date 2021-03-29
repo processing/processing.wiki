@@ -64,6 +64,16 @@ We recently launched a new [curated showcase](https://showcase.p5js.org/) on the
 * Possible Mentors: TBD
 * Difficulty: intermediate, or advanced
 
+### + Web Accessibility on p5js.org and documentation:
+- Adapting documentation to use p5.js core accessibility functions
+- Revising accessibility of tutorials and learn examples of p5 website to use accessibility functions
+- Writing tutorials
+-  Test, refine and document the new alt-text feature
+* Expected Outcomes: Updated set of p5.js accessibility functions
+* Skills Required: JavaScript, HTML, CSS, communication skills
+* Possible Mentors: Claire Kearney-Volpe or Luis Morales Navarro
+* Difficulty: intermediate, or advanced 
+
 ### + Improving p5.js WebGL/3D functionality
 This project would involve extending the 3D API and adding to the general functionality, performance, clarity of documentation, and usability for p5's 3D API. An example of a project that fits this would be a refactoring of the WebGL rendering pipeline so that multiple materials can be applied to geometry simultaneously. This just an example to help kickstart the creative process but we welcome project proposals that suggest alternate ideas for what might signify a major improvement to p5's 3D functionality. 
 In addition to implementing the code functionality, a successful project would also address documentation, updated examples, and unit tests.
@@ -152,6 +162,21 @@ One of the oldest tickets, [p5.js-web-editor#4](https://github.com/processing/p5
         * are their other libraries people use with p5 often?
     * Should we edit the HTML file? If so, how? 
         * how do we tell the user that the web editor is programmatically changing their file?
+
+### + Accessibility
+* Accessibility of the p5.js editor:
+          - Plan and evaluate feasibility of switching from CodeMirror text editor to Monaco (needs coordination with Cassie)
+
+* Accessible outputs on the p5.js editor:
+- Test and refine accessibility output features 
+-updating accessibility output features on the editor to use core library accessibility functions
+
+* Expanding accessible outputs for the p5.js canvas:
+-building on current accessibility infrastructure expand the accessibility outputs to:
+-support library generated canvas descriptions that use push() & pop()
+-support whole canvas meaning-making: describe relationships between shapes
+-downloadable SVG files
+- improve library generated grid output to better represent shape areas and shape overlapping 
 
 ### + Autocomplete
 Captured in [p5.js-web-editor#99](https://github.com/processing/p5.js-web-editor/issues/99), [previous autocomplete work](https://github.com/processing/p5.js-web-editor/wiki/Autocomplete-for-the-p5.js-web-editor). Previously worked on as a GSOC project but not completed. Should use [Ternjs](https://ternjs.net/doc/demo/index.html) to add autocomplete to CodeMirror. A good first step is autocompleting JS/CSS/HTML, including variables. Next step would be autocompleting p5.js variables, and integrating/linking to the documentation into the autocomplete.
