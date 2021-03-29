@@ -160,20 +160,17 @@ One of the oldest tickets, [p5.js-web-editor#4](https://github.com/processing/p5
     * Should we edit the HTML file? If so, how? 
         * how do we tell the user that the web editor is programmatically changing their file?
 
-### + Accessibility
-* Accessibility of the p5.js editor:
-          - Plan and evaluate feasibility of switching from CodeMirror text editor to Monaco (needs coordination with Cassie)
+### + Canvas Output Accessibility
+Work on updating the accessible outputs of the p5.js editor. This would include: 1) Updating accessibility output features on the editor to use core library accessibility functions, 2) Update accessibility menu and settings, 3) Test and refine accessibility output features.
+  * Skills Required: JavaScript, HTML, CSS, Github
+  * Difficulty: intermediate, advanced
+  * Possible Mentors: Luis Morales-Navarro or Claire Kearney-Vople 
 
-* Accessible outputs on the p5.js editor:
-- Test and refine accessibility output features 
--updating accessibility output features on the editor to use core library accessibility functions
-
-* Expanding accessible outputs for the p5.js canvas:
--building on current accessibility infrastructure expand the accessibility outputs to:
--support library generated canvas descriptions that use push() & pop()
--support whole canvas meaning-making: describe relationships between shapes
--downloadable SVG files
-- improve library generated grid output to better represent shape areas and shape overlapping 
+### + Code editor Accessibility
+Work on the accessibility features of the p5.js text editor. Plan and evaluate feasibility of switching from CodeMirror text editor to other more accessible tools (maybe Monaco?).
+  * Skills Required: JavaScript, HTML, CSS, Github  
+  * Difficulty: advanced
+  * Possible Mentors: Claire Kearney-Vople + Cassie Tarakajian
 
 ### + Autocomplete
 Captured in [p5.js-web-editor#99](https://github.com/processing/p5.js-web-editor/issues/99), [previous autocomplete work](https://github.com/processing/p5.js-web-editor/wiki/Autocomplete-for-the-p5.js-web-editor). Previously worked on as a GSOC project but not completed. Should use [Ternjs](https://ternjs.net/doc/demo/index.html) to add autocomplete to CodeMirror. A good first step is autocompleting JS/CSS/HTML, including variables. Next step would be autocompleting p5.js variables, and integrating/linking to the documentation into the autocomplete.
