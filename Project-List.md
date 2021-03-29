@@ -64,12 +64,19 @@ We recently launched a new [curated showcase](https://showcase.p5js.org/) on the
 * Possible Mentors: TBD
 * Difficulty: intermediate, or advanced
 
+### + Expanding p5.js accessible outputs:
+We would like to build on current [accessibility infrastructure](https://p5js.org/contributor-docs/#/web_accessibility) and expand the accessible outputs in any of the following directions: support whole canvas meaning-making in library generated-descriptions: describe relationships between shapes (improve library generated grid output to better represent shape areas and shape overlapping), add feature to library to easily download canvas graphics as SVG files, extend library generated descriptions to 3D graphics. This is an exciting learning opportunity as we expect that regardless of interest all participants will write unit tests and document accessibility functions in contributor docs, test accessibility functions and make decisions based on user experiences.
+* Expected Outcomes: Updated p5.js accessibility functions & well documented new accessibility functions
+* Skills Required: JavaScript, HTML, GitHub version control & user testing. If interested in 3D graphics and accessibility, WebGL experience is required. 
+* Possible Mentors: Luis Morales-Navarro or Claire Kearney-Volpe
+* Difficulty: intermediate or advanced
+
 ### + Web Accessibility on p5js.org and documentation:
-- We would like to continue the push for accessibility within the p5.js project. The most promising approaches are to continue to adapt documentation to use p5.js core accessibility functions, revising accessibility of tutorials and learn examples of p5 website to use accessibility functions, write tutorials, and test, refine and document the new alt-text feature
-* Expected Outcomes: Updated set of p5.js accessibility functions
+We would like to continue the push for accessibility within the p5.js project and community. The most promising approaches are to continue to adapt documentation to use p5.js core accessibility functions, revising accessibility of tutorials and learn examples of p5 website to use accessibility functions, write tutorials, and test, refine and document the new alt-text features
+* Expected Outcomes: Updated p5js.org tutorials, documentation, and learn examples. Accessibility audit of site.
 * Skills Required: JavaScript, HTML, CSS, communication skills
-* Possible Mentors: Claire Kearney-Volpe or Luis Morales Navarro
-* Difficulty: intermediate, or advanced 
+* Possible Mentors: Claire Kearney-Volpe or Luis Morales-Navarro
+* Difficulty: beginner or intermediate
 
 ### + Improving p5.js WebGL/3D functionality
 This project would involve extending the 3D API and adding to the general functionality, performance, clarity of documentation, and usability for p5's 3D API. An example of a project that fits this would be a refactoring of the WebGL rendering pipeline so that multiple materials can be applied to geometry simultaneously. This just an example to help kickstart the creative process but we welcome project proposals that suggest alternate ideas for what might signify a major improvement to p5's 3D functionality. 
