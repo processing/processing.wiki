@@ -215,6 +215,7 @@ There are number of [open issues on GitHub](https://github.com/processing/proces
 * [#623](https://github.com/processing/processing-android/issues/623) Migration of Maven-publish to latest standards
 * [#625](https://github.com/processing/processing-android/issues/625) **Support building Android libs with Java 11 targetting Java 8**
 * [#645](https://github.com/processing/processing-android/issues/645) **updating android-mode with latest permission updates, depreciations**
+* **Improving the support of [net library](https://processing.org/reference/libraries/net/index.html) for android-mode by making wrapper over [android.net](https://developer.android.com/reference/android/net/package-summary)**
 * [Adding support of JDK 9+ in processing-android](https://github.com/processing/processing-android/milestone/11)
 
 * **Expected Outcome:** Most of the high priority bugs will be fixed and android-mode will be ready for 4.3+ releases
