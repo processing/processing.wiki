@@ -189,10 +189,14 @@ Is there something you think Processing should do, but it currently doesn't?  Pr
 ## Processing for Android
 
 ### + Support for Kotlin Native 
-Jetbrains is putting a significant amount of energy into this project which allows developers to compile Kotlin not only to the JVM but also to [LLVM-based backends](https://kotlinlang.org/docs/tutorials/native/mpp-ios-android.html). The Android community has already accepted [Kotlin](https://en.wikipedia.org/wiki/Kotlin_(programming_language)) as the de-facto language to develop in and major libraries are being ported to be multiplatform. Processing could be among those early adopters. The first step would be to migrate the Processing Android library to Kotlin. Then split the Android specific logic from plain Java. Next, restructure to a [multiplatform library](https://play.kotlinlang.org/hands-on/Introduction%20to%20Kotlin%20Multiplatform/01_Introduction) with one platform implementation (JVM) and a common Kotlin interface. After that is done, an iOS platform implementation with stubbed methods could be added and gradually built out. This is a big project with risk involved using features that are still considered "experimental". The following code templates can be useful to get started with this project: [Kotlin Multiplatform Project (MPP) Processing library](https://github.com/sarahlensing/kotlin-mpp-processing-lib) and [Kotlin Multiplatform Project (MPP) Processing app](https://github.com/sarahlensing/kotlin-mpp-processing-app).
+Jetbrains is putting a significant amount of energy into this project which allows developers to compile Kotlin not only to the JVM but also to [LLVM-based backends](https://kotlinlang.org/docs/tutorials/native/mpp-ios-android.html). The Android community has already accepted [Kotlin](https://en.wikipedia.org/wiki/Kotlin_(programming_language)) as the de-facto language to develop in and major libraries are being ported to be multiplatform. Processing could be among those early adopters.
 
-* Expected Outcomes: Kotlin multiplatform implementation of Processing for Android with some reasonable percentage of the APIs implemented on iOS 
-* Skills Required: Kotlin, iOS development 
+A former GSoC student has successfully [migrated the Processing Android library](https://github.com/ranaaditya/processing-android) (including core, mode, AR, VR library)  from Java to Kotlin and has implemented Processing APIs primarily for Android(JVM).
+
+Now the project need to be restructured to a [multiplatform library](https://play.kotlinlang.org/hands-on/Introduction%20to%20Kotlin%20Multiplatform/01_Introduction) with a common Kotlin interface. After that is done, an iOS platform implementation could be added and gradually built out with [Metal](https://developer.apple.com/metal/). This is a big project with risk involved using features that are still considered "experimental". The following code templates can be useful to get started with this project: [Kotlin Multiplatform Project (MPP) Processing library](https://github.com/sarahlensing/kotlin-mpp-processing-lib) and [Kotlin Multiplatform Project (MPP) Processing app](https://github.com/sarahlensing/kotlin-mpp-processing-app).
+
+* Expected Outcomes: Kotlin multiplatform implementation of Processing for iOS with reasonable percentage of the APIs implemented on iOS 
+* Skills Required: [Kotlin Native](https://kotlinlang.org/docs/native-overview.html), iOS development, [Metal](https://developer.apple.com/metal/)
 * Possible Mentors: Sarah Lensing	
 * Difficulty: advanced technical
 
