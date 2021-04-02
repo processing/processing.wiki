@@ -200,6 +200,29 @@ Now the project need to be restructured to a [multiplatform library](https://pla
 * Possible Mentors: Sarah Lensing	
 * Difficulty: advanced technical
 
+### + Bug Fixes(High Priority Issues!)
+There are number of [open issues on GitHub](https://github.com/processing/processing-android/issues). Any of these could be packaged together as a proposal for a project. We recommend selecting several issues that are either of a similar skill level or in one domain/area of the project. These are some high Priority issues as of now, **if you find any other potential high priority bug you can add that in your proposal**:
+
+* [#470](https://github.com/processing/processing-android/issues/470) **Adding the support of [Foreground Service](https://developer.android.com/guide/components/services) in android-mode**
+* [#496](https://github.com/processing/processing-android/issues/496) **Replacing [deprecated](https://stackoverflow.com/questions/35301409/is-java-8-java-util-base64-a-drop-in-replacement-for-sun-misc-base64) Base64Encoder API**
+* [#571](https://github.com/processing/processing-android/issues/571) **Improving the support of Android Emulators in Linux distributions**
+* [#582](https://github.com/processing/processing-android/issues/582) **Gradle import issues from 4.1+ versions for processing-android artifacts**
+* [#583](https://github.com/processing/processing-android/issues/583) Implementing **_onComputerColor_** API for Wallpaper Engine in android-mode
+* [#594](https://github.com/processing/processing-android/issues/594) Adding support of [AAB](https://developer.android.com/guide/app-bundle) for Google playstore
+* [#598](https://github.com/processing/processing-android/issues/598) Adding support of _**lerpColor()**_ API in android-mode
+* [#599](https://github.com/processing/processing-android/issues/599) Fixing Android NDK support for new versions of Android NDK and Updating the android-mode to latest build tool's version
+* [#609](https://github.com/processing/processing-android/issues/609) Fixing the broken characters support for foreign languages in PDE for android-mode
+* [#623](https://github.com/processing/processing-android/issues/623) Migration of Maven-publish to latest standards
+* [#625](https://github.com/processing/processing-android/issues/625) **Support building Android libs with Java 11 targetting Java 8**
+* [#645](https://github.com/processing/processing-android/issues/645) **updating android-mode with latest permission updates, depreciations**
+* [Adding support of JDK 9+ in processing-android](https://github.com/processing/processing-android/milestone/11)
+
+* **Expected Outcome:** Most of the high priority bugs will be fixed and android-mode will be ready for 4.3+ releases
+* **Skills required:** Java, Android development, debugging, OpenGL-ES(optional), GLSL(optional)
+* **Possible Mentors:** [Aditya Rana](mailto:mail2aditya.rana98@gmail.com)
+* **Difficulty:** intermediate
+
+
 ## Processing Python
 
 ### + Native Python and Processing (Priority)
@@ -233,6 +256,8 @@ additional progress in 2020.
     [2017](https://abhikpal.github.io/blog/2017/08/27/p5-google-summer-of-code-progress-report),
     [2018](https://p5.readthedocs.io/en/latest/releasenotes/0.5.0.html),
     [2019](https://p5.readthedocs.io/en/latest/releasenotes/0.6.0.html).
+
+
 
 * Skills Required: Python, OpenGL
 * Possible Mentors: Abhik Pal
