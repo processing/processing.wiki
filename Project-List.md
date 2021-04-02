@@ -188,7 +188,7 @@ Is there something you think Processing should do, but it currently doesn't?  Pr
 
 ## Processing for Android
 
-### + Support for Kotlin Native 
+### + Support for Kotlin Native and Swift (iOS) for processing-kotlin-native
 Jetbrains is putting a significant amount of energy into this project which allows developers to compile Kotlin not only to the JVM but also to [LLVM-based backends](https://kotlinlang.org/docs/tutorials/native/mpp-ios-android.html). The Android community has already accepted [Kotlin](https://en.wikipedia.org/wiki/Kotlin_(programming_language)) as the de-facto language to develop in and major libraries are being ported to be multiplatform. Processing could be among those early adopters.
 
 A former GSoC student has successfully [migrated the Processing Android library](https://github.com/ranaaditya/processing-android) (including core, mode, AR, VR library)  from Java to Kotlin and has implemented Processing APIs primarily for Android(JVM).
