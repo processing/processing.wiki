@@ -47,8 +47,6 @@ Priority issues:
 * https://github.com/processing/p5.js/issues/5032
 * https://github.com/processing/p5.js/issues/3156
 * https://github.com/processing/p5.js/issues/5118
-* https://github.com/processing/p5.js/issues/4998
-* https://github.com/processing/p5.js/issues/4831
 * [webgl issues](https://github.com/processing/p5.js/issues?q=is%3Aissue+is%3Aopen+label%3Aarea%3Awebgl)
 
 ### + Internationalization improvements
