@@ -217,6 +217,7 @@ There are number of [open issues on GitHub](https://github.com/processing/proces
 * [#645](https://github.com/processing/processing-android/issues/645) **updating android-mode with latest permission updates, depreciations**
 * **Improving the support of [net library](https://processing.org/reference/libraries/net/index.html) for android-mode by making wrapper over [android.net](https://developer.android.com/reference/android/net/package-summary)**
 * [Adding support of JDK 9+ in processing-android](https://github.com/processing/processing-android/milestone/11)
+* [Adding the missing test coverage support for processing-android](https://github.com/processing/processing-android/issues/644)
 
 * **Expected Outcome:** Most of the high priority bugs will be fixed and android-mode will be ready for 4.3+ releases
 * **Skills required:** Java, Android development, debugging, OpenGL-ES(optional), GLSL(optional)
