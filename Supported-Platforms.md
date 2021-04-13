@@ -19,7 +19,7 @@ Things that can't be tested from a VM are run from machines at the Processing Re
 Windows
 =======
 
-Windows is generally the the best platform for running Java
+Windows is generally the best platform for running Java
 applications. It's not because we like Windows (we don't) but that's
 just how it is.
 
