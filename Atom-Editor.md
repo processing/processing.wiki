@@ -7,7 +7,6 @@ The script plugin assumes that you you have `processing-java` on your classpath 
 
 ## Benefits
 
-Much better editor options than with processing ide. I've also found that at least on linux I can replace the java in the processing ide, which seems to be blocked when using processing ide. I am currently experimenting with OpenJDK Runtime Environment GraalVM CE 21.1.0 (build 16.0.1+9-jvmci-21.1-b05)
-OpenJDK 64-Bit Server VM GraalVM CE 21.1.0 (build 16.0.1+9-jvmci-21.1-b05, mixed mode, sharing)
+Much better editor options than with processing ide. I've also found that at least on linux I can replace the java in the processing ide, which seems to be blocked when using processing ide. I am currently experimenting with OpenJDK Runtime Environment GraalVM CE 21.1.0 (build 16.0.1+9-jvmci-21.1-b05) OpenJDK 64-Bit Server VM GraalVM CE 21.1.0 (build 16.0.1+9-jvmci-21.1-b05, mixed mode, sharing) with processing-4.0a3.
 
 
