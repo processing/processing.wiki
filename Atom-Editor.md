@@ -3,7 +3,7 @@ The [atom editor](https://atom.io/) is a free open source editor, that is easy t
 1. [script](https://atom.io/packages/script) (the script plugin is capable of running `processing.pde` sketches and a large number of other scripts, including `PiCrate`and `propane` it supersedes the processing script by Bleikamp.
 2. [processing-language](https://atom.io/packages/processing-language) by Bleikamp
 
-The script plugin assumes that you you have `processing-java` on your classpath on Debian linux you could use `update-alternatives` to provide a symbolic link, for other linux distros you could just use the `ln -s` command. On the Mac I believe there are instructions for installing processing-java from the ide see [Bleikamp](https://atom.io/packages/Processing), which also describes how to add `processing-java` to the command prompt.
+The script plugin assumes that you you have `processing-java` on your classpath on Debian linux you could use `update-alternatives` to provide a symbolic link, for other linux distros you could just use the `ln -s` command. On the Mac I believe there are instructions for installing processing-java from the ide see [Bleikamp](https://atom.io/packages/Processing), which also describes how to add `processing-java` to the command prompt on Windows.
 
 ## Benefits
 
