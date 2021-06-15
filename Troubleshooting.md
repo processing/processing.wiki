@@ -7,18 +7,14 @@ Please use the [forum](https://forum.processing.org) for general troubleshooting
 #### What To Do
 
 * First, read through this page. 
-* Second, also check the [Supported Platforms](Supported-Platforms) page 
-in case it's something specific to your operating system.
-* Third, check [the Forum](http://forum.processing.org). The Forum is the place for 
-  "this isn't working" type questions. 
-* Fourth, search the [bug
-database](https://github.com/processing/processing/issues?state=open) to
-see if your problem has already been reported. 
+* Second, also check the [Supported Platforms](Supported-Platforms) page in case it's something specific to your operating system.
+* Third, check [the Forum](http://forum.processing.org). **The Forum is the place for “why isn't this working?” questions.** 
+* Fourth, search the [issues list](https://github.com/processing/processing/issues) to see if your problem has already been reported. 
 
 #### What Not To Do
 
 Please do not:
-* Submit an issue saying "Processing is broken" or "Processing won't start". That's not helpful (see below).
+* Submit an issue saying “Processing is broken” or “Processing won't start.” That's not helpful (see below).
 * Reinstall Java, it [does nothing](https://github.com/processing/processing/wiki/Supported-Platforms#java-versions) and just adds to the noise.
 
 #### If it's a bug
@@ -274,7 +270,7 @@ be more clever about how to deal with the limitations.
 To check the amount of memory that's used so far, or how much is
 available, use Java's Runtime object:
 
-```
+```java
 // The amount of memory allocated so far (usually the -Xms setting)
 long allocated = Runtime.getRuntime().totalMemory();
 
@@ -340,7 +336,7 @@ It no longer works. Same for strings coming from an external source
 
 ### Why does 2 / 5 = 0 instead of 0.4?
 
-The result of dividing two integers will always be another integer:
+In Java, the result of dividing two integers will always be another integer:
 
 ``` {.processing}
 int a = 2;
@@ -349,8 +345,7 @@ int result = a / b;
 // result is zero
 ```
 
-While somewhat confusing at first, this is later useful for more
-advanced programming.
+While somewhat confusing at first (especially if you've been using JavaScript or other languages that don't work this way), this is later useful for more advanced programming (or simply to confuse you further when you go back to those languages).
 
 To get fractions, use a 'float' instead:
 
@@ -550,15 +545,22 @@ Some things are out of our control, or not actually bugs:
 
 #### All Platforms
 
+-   If you're using coordinates larger than (or near) 16,384 (2^15) or 32,768 (2^16), 
+    you're likely to have problems. This is because of low-level hardware 
+    and operating system limits, and not something that we can control.
+    In fact, it's *so* out of our control that it's difficult when you'll
+    hit these issues: what operating systems, what hardware, etc. 
+    Bottom line: just use smaller numbers.
+
+-   If you're seeing a `sun.dc.pr.PRException`, it's because you're trying
+    to draw something that's waaaaay off screen (like an x coordinate of
+    -100,000 or something nutty like that).
+
 -   A long sketch menu that goes off the edge of the screen? Doesn't
     scroll properly? There's not much we can do. This is a java issue
     which happens on most platforms. To get around it, you can organize
     your sketches into subfolders which will appear as submenus (be sure
     to quit before reorganizing, and then restart when finished).
-
--   If you're seeing a sun.dc.pr.PRException, it's because you're trying
-    to draw something that's waaaaay off screen (like an x coordinate of
-    -100,000 or something nutty like that).
 
 #### Windows
 
