@@ -1,4 +1,4 @@
-This document is for Processing 3. There are major changes to theming in Processing 4, read about them [here](https://github.com/processing/processing4/wiki/Themes).
+### This document is for Processing 3. There are major changes to theming in Processing 4, read about them [here](https://github.com/processing/processing4/wiki/Themes).
 
 Programmers sometimes prefer to code on a dark background with light text when working late at night or in low-light conditions in order to avoid eye strain.
 
