@@ -1,3 +1,5 @@
+This document is for Processing 3. There are major changes to theming in Processing 4, read about them [here](https://github.com/processing/processing4/wiki/Themes).
+
 Programmers sometimes prefer to code on a dark background with light text when working late at night or in low-light conditions in order to avoid eye strain.
 
 As of Processing 3.4, it's possible to override the Processing theme colors in a way that doesn't require messing with the `theme.txt` file from the download. Simply copy `theme.txt` that came with Processing to your sketchbook folder, and edit that version directly. *You should never edit `theme.txt` inside the Processing folder. It will cause the software to break in strange ways.*
