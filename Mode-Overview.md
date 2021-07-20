@@ -49,7 +49,7 @@ Mode developers currently learn by examining the structure and layout existing m
 -  [processing.py](https://github.com/jdf/processing.py)
 -  [Proceesing.R](https://github.com/processing-r/Processing.R)
 
-> There is also a [mode template for PDE 2](https://github.com/martinleopold/TemplateMode), however it may be substantially out of date for PDE 3!
+> There is also a [mode template for PDE 3](https://github.com/soir20/processing-mode-template).
 
 If you are building your own mode, Eclipse is the recommended development environment. It's not possible to build modes from within the Processing application. Like libraries, **creating a mode with the PDE will cause problems** because the JAR file exported from the PDE will contain the current version of the `processing.core` classes, which will cause major conflicts when trying to use the PDE. Modes that contain `processing` packages in this manner will have to be rejected or removed from the site. Use an IDE such as Eclipse for to build new modes.
 
