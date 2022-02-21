@@ -24,6 +24,7 @@ _**If you have questions about an idea or need guidance on forming your proposal
 The Processing Foundation participated in GSoC from 2011-2015 and 2017-2020. To get a sense of the kinds of project we work on via GSOC, take a look at these reports.
 
 * [All Processing Foundation articles about GSoC](https://medium.com/processing-foundation/pfgsoc/home)
+* [GSOC 2021 wrap-up post](https://medium.com/processing-foundation/wrap-up-post-of-all-2021-google-summer-of-code-projects-d3bcb8713ebb)
 * [GSOC 2020 wrap-up post](https://medium.com/processing-foundation/google-summer-of-code-2020-wrap-up-post-14dd16d4e9be)
 * [GSOC 2019 wrap-up post](https://medium.com/processing-foundation/google-summer-of-code-2019-wrap-up-post-3478323bb0ea)
 * [GSOC 2018 wrap-up post](https://medium.com/processing-foundation/2018-google-summer-of-code-grand-wrap-up-post-c13a5ea449e8)
@@ -49,6 +50,25 @@ Priority issues:
 * https://github.com/processing/p5.js/issues/5118
 * [webgl issues](https://github.com/processing/p5.js/issues?q=is%3Aissue+is%3Aopen+label%3Aarea%3Awebgl)
 
+### + Reference code improvements
+We want to explore how to we can improve the reference code at the [Reference page](https://p5js.org/reference/) on p5.js website, like how we can make the reference code more beginner friendly. We'd love to ask you to propose a focus area of p5.js reference for you project and how you would improve it. p5.js DOM references is a known area of opportunity.
+* Expected Outcomes: Update of p5js.org Reference page
+* Skills Required: JavaScript, HTML, GitHub version control & user testing.
+* Difficulty: intermediate, or advanced
+
+### + Examples code improvements
+We want to explore how to we can improve the [Examples page](https://p5js.org/examples/) on p5.js website. We'd love to ask you to propose a focus area of p5.js Examples for you project and how you would improve it. 
+* Expected Outcomes: Update of p5js.org Examples page
+* Skills Required: JavaScript, HTML, GitHub version control & user testing.
+* Difficulty: intermediate, or advanced
+
+### + Continued development of p5.js Teach page
+We launched the [Teach page](https://p5js.org/teach/) on the p5.js website in 2020. This project would involve updating and continuing to develop this teaching resource page. This means reaching out to educators for existing teaching syllabus and slides or inviting them to make new ones, adding more materials of teaching p5.js with different skill levels, organizing teaching resources with different themes(like 'First p5.js assignment for beginners'), and adding them to the p5.js website.
+* Expected Outcomes: Update of p5js.org Teach page
+* Possible Mentor: Inhwa Yeom
+* Skills Required: JavaScript, HTML, GitHub version control & user testing.
+* Difficulty: intermediate, or advanced
+
 ### + Internationalization improvements
 Currently the p5.js website supports translations for Spanish and Simplified Chinese. We are also in the process of adding [Korean](https://github.com/processing/p5.js-website/tree/korean) and [Hindi](https://github.com/processing/p5.js-website/tree/hindi). Any of these could use updated translations for sections of the text. [This page gives an overview of the translation process.](https://github.com/processing/p5.js-website/blob/master/contributor_docs/i18n_contribution.md) Alternatively, a student might propose adding another language that is not currently supported. We are more likely to accept proposals that develop currently supported languages because we'd like to get these to full implementation before adding others. Please note: GSOC requires that projects involve code development, so proposals should not be for text translation only. For example, you might propose improvements to the i18n engine or website, editor, or documentation build process.
 * Expected Outcomes: Update of p5js.org translations, or addition of a new language
@@ -56,7 +76,7 @@ Currently the p5.js website supports translations for Spanish and Simplified Chi
 * Difficulty: beginner, intermediate, or advanced
 
 ### + Continued development of p5.js Showcase
-We recently launched a new [curated showcase](https://showcase.p5js.org/) on the p5.js website. This project would involve updating and continuing to develop this gallery. This means identifying and curating an artist list, finding their contact information, reaching out to them for existing examples or inviting them to make new ones, gathering and standardizing the files, and adding them to the p5.js website. It would also involve developing the showcase webpage with consideration for accessibility and interaction. It would be good to start by looking at the [write-up by Ashley Kang](https://medium.com/processing-foundation/p5-js-showcase-4a3756528542) and the [write-up by Connie Liu](https://medium.com/processing-foundation/increasing-the-organization-and-scope-of-the-p5-js-showcase-7193ef558c5a) who worked on this over the past two summers. Think about ways you might extend the project by (1) developing the site, and (2) adding to the curation of examples. What criteria would you use for curating? How would you reach out to people? What is missing?
+We recently launched a new [curated showcase](https://showcase.p5js.org/) on the p5.js website. This project would involve updating and continuing to develop this gallery. This means identifying and curating an artist list, finding their contact information, reaching out to them for existing examples or inviting them to make new ones, gathering and standardizing the files, and adding them to the p5.js website. It would also involve developing the showcase webpage with consideration for accessibility and interaction. It would be good to start by looking at the [write-up by Katie Chan](https://medium.com/processing-foundation/curating-the-p5-js-2021-showcase-by-theme-e9822b9b431f), [write-up by Ashley Kang](https://medium.com/processing-foundation/p5-js-showcase-4a3756528542) and the [write-up by Connie Liu](https://medium.com/processing-foundation/increasing-the-organization-and-scope-of-the-p5-js-showcase-7193ef558c5a) who worked on this over the past two summers. Think about ways you might extend the project by (1) developing the site and organizing the showcase GitHub workflow and repos, and (2) adding to the curation of examples. What criteria would you use for curating? How would you reach out to people? What is missing?
 * Expected Outcomes: Updated set of p5.js examples for p5.js website showcase
 * Skills Required: JavaScript, HTML, CSS, communication skills
 * Possible Mentors: TBD
@@ -121,17 +141,6 @@ Unit tests can be fun! [Test coverage](https://github.com/processing/p5.js-sound
 - Currently, we have a separate documentation block for every implementation of the .amp method. This makes it difficult to update our documentation and keep it consistent from one class to the next. How can we simplify our documentation so that when we want to change it, we only need to update it in one place?
 * Skills Required: ES5 and ES6, JSDoc
 * Possible Mentors: Jason Sigal
-* Difficulty: intermediate
-
-
-### + Create p5 Music examples - interactive and generative
-Assist with the development of interactives and code examples for the upcoming online book The Code of Music, based on the [class taught at NYU ITP](https://luisaph.github.io/the-code-of-music-UG-spring-2021)
-* Expected outcomes: 
-  - Develop interactives that illustrate musical concepts, and examples of how to manipulate them in code
-  - Publish a subset of examples on the p5.js website under the category of Music
-  - Investigate integrating Tone.js with p5 more seamlessly. This might mean creating a lightweight wrapper for Tone.
-* Skills Required: JavaScript
-* Possible Mentors: Luisa Pereira
 * Difficulty: intermediate
 
 ### + Code Slang-p5.js library
