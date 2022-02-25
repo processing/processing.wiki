@@ -167,6 +167,7 @@ A contributor has created an experimental OpenGL 2D rederer that is significantl
 * Expected Outcomes: OpenGL renderer using Vulkan through LWJGL
 * Skills Required: Java and OpenGL Development
 * Possible Mentors: TBD
+* Expected Size of Project: Either 175 or 350 hours
 * Difficulty: advanced
 
 ### + Vulkan implementation of the OpenGL renderer
@@ -174,6 +175,7 @@ An experimental [LWJGL-based renderer](https://github.com/codeanticode/processin
 * Expected Outcomes: OpenGL renderer using Vulkan through LWJGL
 * Skills Required: Java Development, Vulkan, LWJGL
 * Possible Mentors: TBD
+* Expected Size of Project: Either 175 or 350 hours
 * Difficulty: advanced
 
 ### + Development Environment: Processing Language Server
@@ -182,6 +184,7 @@ The Processing Development Environment (PDE) is currently built in Java, using c
 * Expected Outcomes: Improvements on existing Processing Language Server .i.e., [LS4P](https://github.com/processing-language-server/LS4P).
 * Skills Required: Java, TypeScript, Good Debugging skills and some experience with trees (in specific AST (Abstract Syntax Tree)) and Parsers would be most welcome.
 * Possible Mentors: Ben Fry, Casey Reas, [Syam Sundar K](mailto:k.syamsundar21@gmail.com).
+* Expected Size of Project: Either 175 or 350 hours
 * Difficulty: Intermediate / Advanced.
 
 ### + Library Development
@@ -191,6 +194,7 @@ Is there something you think Processing should do, but it currently doesn't?  Pr
    * Packaging and release of library via the Processing contributions manager 
 * Skills Required: Java Development
 * Possible Mentors: Daniel Shiffman
+* Expected Size of Project: Either 175 or 350 hours
 * Difficulty: intermediate
 
 ## Processing for Android
@@ -204,7 +208,8 @@ Now the project need to be restructured to a [multiplatform library](https://pla
 
 * Expected Outcomes: Kotlin multiplatform implementation of Processing for iOS with reasonable percentage of the APIs implemented on iOS 
 * Skills Required: [Kotlin Native](https://kotlinlang.org/docs/native-overview.html), iOS development, [Metal](https://developer.apple.com/metal/)
-* Possible Mentors: Sarah Lensing	
+* Possible Mentors: Sarah Lensing
+* Expected Size of Project: Either 175 or 350 hours	
 * Difficulty: advanced technical
 
 ### + Bug Fixes(High Priority Issues!)
@@ -229,6 +234,7 @@ There are number of [open issues on GitHub](https://github.com/processing/proces
 * **Expected Outcome:** Most of the high priority bugs will be fixed and android-mode will be ready for 4.3+ releases
 * **Skills required:** Java, Android development, debugging, OpenGL-ES(optional), GLSL(optional)
 * **Possible Mentors:** [Aditya Rana](mailto:mail2aditya.rana98@gmail.com)
+* Expected Size of Project: Either 175 or 350 hours
 * **Difficulty:** intermediate
 
 
@@ -270,6 +276,7 @@ additional progress in 2020.
 
 * Skills Required: Python, OpenGL
 * Possible Mentors: Abhik Pal
+* Expected Size of Project: Either 175 or 350 hours
 * Difficulty: advanced
 
 ## Swift Processing
@@ -282,8 +289,10 @@ Swift Processing is in its early stages of development and would benefit from mo
 
 * Requirements: Access to Mac hardware suitable for iOS development
 * Skills Required: Swift
+* Possible Mentors: Masood Kamandy-Milne
+* Expected Size of Project: Either 175 or 350 hours
 * Difficulty: Beginner / Intermediate 
-* Possible Mentors: Jon Kaufman
+
 
 ### Library Development 
 
@@ -293,8 +302,9 @@ Additionally, beginner friendly abstractions for native iOS APIs could be create
 
 * Requirements: Access to Mac hardware suitable for iOS development
 * Skills Required: iOS Development 
-* Difficulty: Intermediate / Advanced
-* Possible Mentors: Jon Kaufman
+* Possible Mentors: Masood Kamandy-Milne
+* Expected Size of Project: Either 175 or 350 hours
+* Difficulty: Beginner / Intermediate 
 
 
 # Ongoing Projects
