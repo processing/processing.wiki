@@ -49,17 +49,20 @@ Priority issues:
 * https://github.com/processing/p5.js/issues/3156
 * https://github.com/processing/p5.js/issues/5118
 * [webgl issues](https://github.com/processing/p5.js/issues?q=is%3Aissue+is%3Aopen+label%3Aarea%3Awebgl)
+* Expected Size of Project: Either 175 or 350 hours
 
 ### + Reference code improvements
 We want to explore how to we can improve the reference code at the [Reference page](https://p5js.org/reference/) on p5.js website, like how we can make the reference code more beginner friendly. We'd love to ask you to propose a focus area of p5.js reference for you project and how you would improve it. p5.js DOM references is a known area of opportunity.
 * Expected Outcomes: Update of p5js.org Reference page
 * Skills Required: JavaScript, HTML, GitHub version control & user testing.
+* Expected Size of Project: Either 175 or 350 hours
 * Difficulty: intermediate, or advanced
 
 ### + Examples code improvements
 We want to explore how to we can improve the [Examples page](https://p5js.org/examples/) on p5.js website. We'd love to ask you to propose a focus area of p5.js Examples for you project and how you would improve it. 
 * Expected Outcomes: Update of p5js.org Examples page
 * Skills Required: JavaScript, HTML, GitHub version control & user testing.
+* Expected Size of Project: Either 175 or 350 hours
 * Difficulty: intermediate, or advanced
 
 ### + Continued development of p5.js Teach page
@@ -67,12 +70,14 @@ We launched the [Teach page](https://p5js.org/teach/) on the p5.js website in 20
 * Expected Outcomes: Update of p5js.org Teach page
 * Possible Mentor: Inhwa Yeom
 * Skills Required: JavaScript, HTML, GitHub version control & user testing.
+* Expected Size of Project: Either 175 or 350 hours
 * Difficulty: intermediate, or advanced
 
 ### + Internationalization improvements
 Currently the p5.js website supports translations for Spanish and Simplified Chinese. We are also in the process of adding [Korean](https://github.com/processing/p5.js-website/tree/korean) and [Hindi](https://github.com/processing/p5.js-website/tree/hindi). Any of these could use updated translations for sections of the text. [This page gives an overview of the translation process.](https://github.com/processing/p5.js-website/blob/master/contributor_docs/i18n_contribution.md) Alternatively, a student might propose adding another language that is not currently supported. We are more likely to accept proposals that develop currently supported languages because we'd like to get these to full implementation before adding others. Please note: GSOC requires that projects involve code development, so proposals should not be for text translation only. For example, you might propose improvements to the i18n engine or website, editor, or documentation build process.
 * Expected Outcomes: Update of p5js.org translations, or addition of a new language
 * Skills Required: Fluency in a second language besides English, JavaScript, familiarity with Github or version control
+* Expected Size of Project: Either 175 or 350 hours
 * Difficulty: beginner, intermediate, or advanced
 
 ### + Continued development of p5.js Showcase
@@ -80,6 +85,7 @@ We recently launched a new [curated showcase](https://showcase.p5js.org/) on the
 * Expected Outcomes: Updated set of p5.js examples for p5.js website showcase
 * Skills Required: JavaScript, HTML, CSS, communication skills
 * Possible Mentors: TBD
+* Expected Size of Project: Either 175 or 350 hours
 * Difficulty: intermediate, or advanced
 
 ### + Expanding p5.js accessible outputs:
@@ -87,6 +93,7 @@ We would like to build on current [accessibility infrastructure](https://p5js.or
 * Expected Outcomes: Updated p5.js accessibility functions & well documented new accessibility functions
 * Skills Required: JavaScript, HTML, GitHub version control & user testing. If interested in 3D graphics and accessibility, WebGL experience is required. 
 * Possible Mentors: Luis Morales-Navarro or Claire Kearney-Volpe
+* Expected Size of Project: Either 175 or 350 hours
 * Difficulty: intermediate or advanced
 
 ### + Web Accessibility on p5js.org and documentation:
@@ -94,6 +101,7 @@ We would like to continue the push for accessibility within the p5.js project an
 * Expected Outcomes: Updated p5js.org tutorials, documentation, and learn examples. Accessibility audit of site.
 * Skills Required: JavaScript, HTML, CSS, communication skills
 * Possible Mentors: Claire Kearney-Volpe or Luis Morales-Navarro
+* Expected Size of Project: Either 175 or 350 hours
 * Difficulty: beginner or intermediate
 
 ### + Imagining new screen-reader accessible p5.js canvas descriptions using machine learning
@@ -101,6 +109,7 @@ We want to explore how to we can use existing machine learning frameworks to cre
 * Expected Outcomes: A prototype of p5.js accessibility functions that create screen-reader accessible descriptions of the canvas
 * Skills Required: JavaScript, HTML, GitHub version control & user testing.
 * Possible Mentors: Luis Morales-Navarro or Claire Kearney-Volpe
+* Expected Size of Project: Either 175 or 350 hours
 * Difficulty: intermediate or advanced
 
 ### + Improving p5.js WebGL/3D functionality
@@ -110,6 +119,7 @@ You can learn more about the [current WebGl architecture](https://github.com/pro
 * Expected Outcomes: Implementation of expanded functionality or performance improvement for WebGL mode, updated documentation, and tests
 * Skills Required: JavaScript, experience with WebGL or GL programming, familiarity with Github or version control
 * Possible Mentors: TBD
+* Expected Size of Project: Either 175 or 350 hours
 * Difficulty: intermediate, advanced
 
 ### + Improve Friendly Error System (FES) and documentation
@@ -117,6 +127,7 @@ The Friendly Error System (FES) is a system designed to help new programmers wit
 * Expected Outcomes: Improvement of p5.js FES and documentation
 * Skills Required: JavaScript, familiarity with Github or version control
 * Possible Mentors: TBD
+* Expected Size of Project: Either 175 or 350 hours
 * Difficulty: intermediate, advanced
 
 ### + Improve p5.xr library
@@ -124,6 +135,7 @@ The Friendly Error System (FES) is a system designed to help new programmers wit
 * Expected Outcomes: Improvement to the p5.xr library through the implementation of additional features, new documentation, or added examples
 * Skills Required: JavaScript, familiarity with Github or version control
 * Possible Mentors: Stalgia Grigg
+* Expected Size of Project: Either 175 or 350 hours
 * Difficulty: intermediate or advanced
 
 ### + Improve Test Coverage in [p5.Sound](https://github.com/processing/p5.js-sound/) library
@@ -134,6 +146,7 @@ Unit tests can be fun! [Test coverage](https://github.com/processing/p5.js-sound
   - Tests run on every pull request in a headless browser
 * Skills Required: Audio / Digital Signal Processing, JavaScript, unit tests
 * Possible Mentors: Jason Sigal
+* Expected Size of Project: Either 175 or 350 hours
 * Difficulty: intermediate
 
 ### + p5.sound: Improve Documentation & API
@@ -141,6 +154,7 @@ Unit tests can be fun! [Test coverage](https://github.com/processing/p5.js-sound
 - Currently, we have a separate documentation block for every implementation of the .amp method. This makes it difficult to update our documentation and keep it consistent from one class to the next. How can we simplify our documentation so that when we want to change it, we only need to update it in one place?
 * Skills Required: ES5 and ES6, JSDoc
 * Possible Mentors: Jason Sigal
+* Expected Size of Project: Either 175 or 350 hours
 * Difficulty: intermediate
 
 ### + Code Slang-p5.js library
@@ -148,6 +162,7 @@ Is a library that uses slang to code. This project is in the beginning stages of
 * Expected Outcomes: Creating the first set of slang functions accompanied with examples. Developing the code logic for the library.
 * Skills Required: JavaScript, familiarity with Github or version control
 * Possible Mentors: Sharon De La Cruz
+* Expected Size of Project: Either 175 or 350 hours
 * Difficulty: intermediate
 
 
@@ -156,6 +171,7 @@ Is there something you think p5.js should do, but it currently doesn't?  p5.js c
 * Expected Outcomes: A github repository with library code, examples, and documentation. 
 * Skills Required: JavaScript, HTML, CSS, Github
 * Possible Mentors: Daniel Shiffman
+* Expected Size of Project: Either 175 or 350 hours
 * Difficulty: intermediate
 
 ## Processing
