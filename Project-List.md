@@ -49,7 +49,8 @@ Priority issues:
 * https://github.com/processing/p5.js/issues/3156
 * https://github.com/processing/p5.js/issues/5118
 * [webgl issues](https://github.com/processing/p5.js/issues?q=is%3Aissue+is%3Aopen+label%3Aarea%3Awebgl)
-* Expected Size of Project: Either 175 or 350 hours
+
+Expected Size of Project: Either 175 or 350 hours
 
 ### + Reference code improvements
 We want to explore how to we can improve the reference code at the [Reference page](https://p5js.org/reference/) on p5.js website, like how we can make the reference code more beginner friendly. We'd love to ask you to propose a focus area of p5.js reference for you project and how you would improve it. p5.js DOM references is a known area of opportunity.
