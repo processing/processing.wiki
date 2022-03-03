@@ -53,21 +53,21 @@ Priority issues:
 Expected Size of Project: Either 175 or 350 hours
 
 ### + Reference code improvements
-We want to explore how to we can improve the reference code at the [Reference page](https://p5js.org/reference/) on p5.js website, like how we can make the reference code more beginner friendly. We'd love to ask you to propose a focus area of p5.js reference for you project and how you would improve it. p5.js DOM references is a known area of opportunity.
+We want to explore how to we can improve the [Reference page](https://p5js.org/reference/) on p5.js website to make it more beginner friendly. Please propose a focus area of p5.js reference for you project and how you would improve it. p5.js DOM references is a known area of opportunity.
 * Expected Outcomes: Update of p5js.org Reference page
 * Skills Required: JavaScript, HTML, GitHub version control & user testing.
 * Expected Size of Project: Either 175 or 350 hours
 * Difficulty: intermediate, or advanced
 
 ### + Examples code improvements
-We want to explore how to we can improve the [Examples page](https://p5js.org/examples/) on p5.js website. We'd love to ask you to propose a focus area of p5.js Examples for you project and how you would improve it. 
+We want to explore how to we can improve the [Examples page](https://p5js.org/examples/) on p5.js website. Please propose a focus area of p5.js Examples for you project and how you would improve it. 
 * Expected Outcomes: Update of p5js.org Examples page
 * Skills Required: JavaScript, HTML, GitHub version control & user testing.
 * Expected Size of Project: Either 175 or 350 hours
 * Difficulty: intermediate, or advanced
 
 ### + Continued development of p5.js Teach page
-We launched the [Teach page](https://p5js.org/teach/) on the p5.js website in 2020. This project would involve updating and continuing to develop this teaching resource page. This means reaching out to educators for existing teaching syllabus and slides or inviting them to make new ones, adding more materials of teaching p5.js with different skill levels, organizing teaching resources with different themes(like 'First p5.js assignment for beginners'), and adding them to the p5.js website.
+We launched the [Teach page](https://p5js.org/teach/) on the p5.js website in 2020. This project would involve updating and continuing to develop this teaching resource page. This means reaching out to educators for existing teaching syllabus and slides or inviting them to make new ones, adding more materials of teaching p5.js with different skill levels, organizing teaching resources with different themes (like 'First p5.js assignment for beginners'), and adding them to the p5.js website.
 * Expected Outcomes: Update of p5js.org Teach page
 * Possible Mentor: Inhwa Yeom
 * Skills Required: JavaScript, HTML, GitHub version control & user testing.
@@ -82,7 +82,7 @@ Currently the p5.js website supports translations for Spanish and Simplified Chi
 * Difficulty: beginner, intermediate, or advanced
 
 ### + Continued development of p5.js Showcase
-We recently launched a new [curated showcase](https://showcase.p5js.org/) on the p5.js website. This project would involve updating and continuing to develop this gallery. This means identifying and curating an artist list, finding their contact information, reaching out to them for existing examples or inviting them to make new ones, gathering and standardizing the files, and adding them to the p5.js website. It would also involve developing the showcase webpage with consideration for accessibility and interaction. It would be good to start by looking at the [write-up by Katie Chan](https://medium.com/processing-foundation/curating-the-p5-js-2021-showcase-by-theme-e9822b9b431f), [write-up by Ashley Kang](https://medium.com/processing-foundation/p5-js-showcase-4a3756528542) and the [write-up by Connie Liu](https://medium.com/processing-foundation/increasing-the-organization-and-scope-of-the-p5-js-showcase-7193ef558c5a) who worked on this over the past two summers. Think about ways you might extend the project by (1) developing the site and organizing the showcase GitHub workflow and repos, and (2) adding to the curation of examples. What criteria would you use for curating? How would you reach out to people? What is missing?
+We recently launched a new [curated showcase](https://showcase.p5js.org/) on the p5.js website. This project would involve updating and continuing to develop this gallery. This means identifying and curating an artist list, finding their contact information, reaching out to them for existing examples or inviting them to make new ones, gathering and standardizing the files, and adding them to the p5.js website. It would also involve developing the showcase webpage with consideration for accessibility and interaction. It would be good to start by looking at the [write-up by Katie Chan](https://medium.com/processing-foundation/curating-the-p5-js-2021-showcase-by-theme-e9822b9b431f), [write-up by Ashley Kang](https://medium.com/processing-foundation/p5-js-showcase-4a3756528542) and the [write-up by Connie Liu](https://medium.com/processing-foundation/increasing-the-organization-and-scope-of-the-p5-js-showcase-7193ef558c5a), who worked on this over the past few summers. Think about ways you might extend the project by (1) developing the site and organizing the showcase GitHub workflow and repos, and (2) adding to the curation of examples. What criteria would you use for curating? How would you reach out to people? What is missing?
 * Expected Outcomes: Updated set of p5.js examples for p5.js website showcase
 * Skills Required: JavaScript, HTML, CSS, communication skills
 * Possible Mentors: TBD
