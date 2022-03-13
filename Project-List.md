@@ -179,22 +179,6 @@ Is there something you think p5.js should do, but it currently doesn't?  p5.js c
 
 The desktop version of Processing has ~250-300,000 unique users each month. Daily, there are 25-30,000 people who make use of the PDE. We want to improve the experience those people have with the software, and need far more people than just the tiny team of contributors.
 
-### + Finalize P2DX for general use on desktop and Android
-A contributor has created an experimental OpenGL 2D rederer that is significantly faster than P2D, as discussed in this [GitHub issue](https://github.com/processing/processing/issues/5256). This renderer is called P2DX in the Android mode and has been included in recent version of the mode for early testing. It still needs better integration with the existing shader API, as it uses vertex data differently. See [this other issue](https://github.com/processing/processing-android/issues/565) for more details.
-* Expected Outcomes: OpenGL renderer using Vulkan through LWJGL
-* Skills Required: Java and OpenGL Development
-* Possible Mentors: TBD
-* Expected Size of Project: Either 175 or 350 hours
-* Difficulty: advanced
-
-### + Vulkan implementation of the OpenGL renderer
-An experimental [LWJGL-based renderer](https://github.com/codeanticode/processing-openjdk/tree/lwjgl-renderer) has been developed and might be released alongside Processing 4. [LWJGL](https://www.lwjgl.org/) supports [Vulkan](https://en.wikipedia.org/wiki/Vulkan_(API)), the new cross-platform 3D graphics and computing API ([example code](https://github.com/LWJGL/lwjgl3-demos/tree/master/src/org/lwjgl/demo/vulkan)). The LWJGL renderer could be reimplemented using Vulkan, while keeping the same drawing API, for improved performance. 
-* Expected Outcomes: OpenGL renderer using Vulkan through LWJGL
-* Skills Required: Java Development, Vulkan, LWJGL
-* Possible Mentors: TBD
-* Expected Size of Project: Either 175 or 350 hours
-* Difficulty: advanced
-
 ### + Development Environment: Processing Language Server
 The Processing Development Environment (PDE) is currently built in Java, using custom components that make use of Java's “Swing” library, which is even more outdated now than when it was first released. Long-term we are considering moving to a JavaScript-based solution for the UI portions that would **1)** Open up more people to contribute to its further development, **2)** Provide better support for building the UI, **3)** Have more visually consistent cross-platform results, and **4)** Provide other ways to make the PDE available. In order for this to happen, we have created a [Processing Language Server](https://github.com/processing-language-server/LS4P) (Still in Beta) that allows for sophisticated integration with existing code editors like VSCode, Atom, etc. This project primarily focused on taking the code from the [Processing 4 repository](https://github.com/processing/processing4) and reworking the [Java Mode classes](https://github.com/processing/processing4/tree/master/java/src/processing/mode/java) to update the existing [LS4P](https://github.com/processing-language-server/LS4P), this can also involve some performance improvements and architectural changes on LS4P. Currently, LS4P only supports Core Java Mode classes, we would love to see it getting extended to other Modes and contributed libraries as well.
 
@@ -216,44 +200,13 @@ Is there something you think Processing should do, but it currently doesn't?  Pr
 
 ## Processing for Android
 
-### + Support for Kotlin Native and Swift (iOS) for processing-kotlin-native
-Jetbrains is putting a significant amount of energy into this project which allows developers to compile Kotlin not only to the JVM but also to [LLVM-based backends](https://kotlinlang.org/docs/tutorials/native/mpp-ios-android.html). The Android community has already accepted [Kotlin](https://en.wikipedia.org/wiki/Kotlin_(programming_language)) as the de-facto language to develop in and major libraries are being ported to be multiplatform. Processing could be among those early adopters.
-
-A former GSoC student has successfully [migrated the Processing Android library](https://github.com/ranaaditya/processing-android) (including core, mode, AR, VR library)  from Java to Kotlin and has implemented Processing APIs primarily for Android(JVM).
-
-Now the project need to be restructured to a [multiplatform library](https://play.kotlinlang.org/hands-on/Introduction%20to%20Kotlin%20Multiplatform/01_Introduction) with a common Kotlin interface. After that is done, an iOS platform implementation could be added and gradually built out with [Metal](https://developer.apple.com/metal/). This is a big project with risk involved using features that are still considered "experimental". The following code templates can be useful to get started with this project: [Kotlin Multiplatform Project (MPP) Processing library](https://github.com/sarahlensing/kotlin-mpp-processing-lib) and [Kotlin Multiplatform Project (MPP) Processing app](https://github.com/sarahlensing/kotlin-mpp-processing-app).
-
-* Expected Outcomes: Kotlin multiplatform implementation of Processing for iOS with reasonable percentage of the APIs implemented on iOS 
-* Skills Required: [Kotlin Native](https://kotlinlang.org/docs/native-overview.html), iOS development, [Metal](https://developer.apple.com/metal/)
-* Possible Mentors: Sarah Lensing
-* Expected Size of Project: Either 175 or 350 hours	
-* Difficulty: advanced technical
-
-### + Bug Fixes(High Priority Issues!)
-There are number of [open issues on GitHub](https://github.com/processing/processing-android/issues). Any of these could be packaged together as a proposal for a project. We recommend selecting several issues that are either of a similar skill level or in one domain/area of the project. These are some high Priority issues as of now, **if you find any other potential high priority bug you can add that in your proposal**:
-
-* [#470](https://github.com/processing/processing-android/issues/470) **Adding the support of [Foreground Service](https://developer.android.com/guide/components/services) in android-mode**
-* [#496](https://github.com/processing/processing-android/issues/496) **Replacing [deprecated](https://stackoverflow.com/questions/35301409/is-java-8-java-util-base64-a-drop-in-replacement-for-sun-misc-base64) Base64Encoder API**
-* [#571](https://github.com/processing/processing-android/issues/571) **Improving the support of Android Emulators in Linux distributions**
-* [#582](https://github.com/processing/processing-android/issues/582) **Gradle import issues from 4.1+ versions for processing-android artifacts**
-* [#583](https://github.com/processing/processing-android/issues/583) Implementing **_onComputerColor_** API for Wallpaper Engine in android-mode
-* [#594](https://github.com/processing/processing-android/issues/594) Adding support of [AAB](https://developer.android.com/guide/app-bundle) for Google playstore
-* [#598](https://github.com/processing/processing-android/issues/598) Adding support of _**lerpColor()**_ API in android-mode
-* [#599](https://github.com/processing/processing-android/issues/599) Fixing Android NDK support for new versions of Android NDK and Updating the android-mode to latest build tool's version
-* [#609](https://github.com/processing/processing-android/issues/609) Fixing the broken characters support for foreign languages in PDE for android-mode
-* [#623](https://github.com/processing/processing-android/issues/623) Migration of Maven-publish to latest standards
-* [#625](https://github.com/processing/processing-android/issues/625) **Support building Android libs with Java 11 targetting Java 8**
-* [#645](https://github.com/processing/processing-android/issues/645) **updating android-mode with latest permission updates, depreciations**
-* **Improving the support of [net library](https://processing.org/reference/libraries/net/index.html) for android-mode by making wrapper over [android.net](https://developer.android.com/reference/android/net/package-summary)**
-* [Adding support of JDK 9+ in processing-android](https://github.com/processing/processing-android/milestone/11)
-* [Adding the missing test coverage support for processing-android](https://github.com/processing/processing-android/issues/644)
-
-* **Expected Outcome:** Most of the high priority bugs will be fixed and android-mode will be ready for 4.3+ releases
-* **Skills required:** Java, Android development, debugging, OpenGL-ES(optional), GLSL(optional)
-* **Possible Mentors:** [Aditya Rana](mailto:mail2aditya.rana98@gmail.com)
+### + Version of the Android Mode compatible with Processing 4
+Processing 4 introduced several changes that made it incompatible with the Android mode. There is an [alpha version](https://github.com/processing/processing-android/tree/processing4) of the Android mode that can be used with the current betas of Processing 4, but needs [substantial work](https://github.com/processing/processing-android/milestone/11) to be completed, including bugfixing and testing.
+* **Expected Outcome:** A stable version of the Android mode for Processing 4
+* **Skills required:** Java and Android development
+* **Possible Mentors:** [Andres Colubri](mailto:andres.colubri@gmail.com), [Aditya Rana](mailto:mail2aditya.rana98@gmail.com)
 * Expected Size of Project: Either 175 or 350 hours
-* **Difficulty:** intermediate
-
+* **Difficulty:** advanced
 
 ## Processing Python
 
