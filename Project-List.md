@@ -119,7 +119,7 @@ In addition to implementing the code functionality, a successful project would a
 You can learn more about the [current WebGl architecture](https://github.com/processing/p5.js/blob/master/contributor_docs/webgl_mode_architecture.md) and [see all open issues](https://github.com/processing/p5.js/issues?q=is%3Aissue+is%3Aopen+webgl+label%3Aarea%3Awebgl).
 * Expected Outcomes: Implementation of expanded functionality or performance improvement for WebGL mode, updated documentation, and tests
 * Skills Required: JavaScript, experience with WebGL or GL programming, familiarity with Github or version control
-* Possible Mentors: TBD
+* Possible Mentors: Kate Hollenbach
 * Expected Size of Project: Either 175 or 350 hours
 * Difficulty: intermediate, advanced
 
