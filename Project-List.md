@@ -224,12 +224,26 @@ additional progress in 2020.
     [2018](https://p5.readthedocs.io/en/latest/releasenotes/0.5.0.html),
     [2019](https://p5.readthedocs.io/en/latest/releasenotes/0.6.0.html).
 
-
-
 * Skills Required: Python, OpenGL
 * Possible Mentors: Abhik Pal
 * Expected Size of Project: Either 175 or 350 hours
 * Difficulty: advanced
+
+### + py5
+
+[py5](https://py5.ixora.io/) is a new version of Processing for Python 3.8+. It makes the Java Processing jars available to the CPython interpreter using [JPype](https://github.com/jpype-project/jpype). It can do just about everything Processing can do, except with Python instead of Java code.
+
+The goal of py5 is to create a new version of Processing that is integrated into the Python ecosystem. Built into the library are thoughtful choices about how to best get py5 to work with other popular Python libraries such as numpy or Pillow.
+
+#### Beginner Documentation
+
+py5 documentation for folks who are new to Python and/or Processing, or programming in general.
+
+* **Expected Outcomes:** TBD
+* **Skills Required:** TBD
+* **Possible Mentors:** Tristan Bunn (@tabreturn); ...
+* **Expected Size of Project:** TBD
+* **Difficulty:** TBD
 
 ## Swift Processing
 
