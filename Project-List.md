@@ -139,24 +139,6 @@ The Friendly Error System (FES) is a system designed to help new programmers wit
 * Expected Size of Project: Either 175 or 350 hours
 * Difficulty: intermediate or advanced
 
-### + Improve Test Coverage in [p5.Sound](https://github.com/processing/p5.js-sound/) library
-Unit tests can be fun! [Test coverage](https://github.com/processing/p5.js-sound/tree/master/test) in p5.sound could be improved. If we can improve the test coverage, this will make the library much more sustainable. We may also want to make updates to our testing framework to make it more fun and easy to write and run tests.
-* Expected Outcomes:
-  - We have improved [documentation](https://github.com/processing/p5.js-sound/wiki/Contribute#testing) for how to write tests for p5.sound
-  - Test coverage improves by x %
-  - Tests run on every pull request in a headless browser
-* Skills Required: Audio / Digital Signal Processing, JavaScript, unit tests
-* Possible Mentors: Jason Sigal
-* Expected Size of Project: Either 175 or 350 hours
-* Difficulty: intermediate
-
-### + p5.sound: Improve Documentation & API
-- Many p5.sound classes implement the same method, such as `.amp` to modify amplitude, and have shared properties such as an `output` `GainNode`. How might we utilize prototypal inheritance and/or composition to make the p5.sound API more consistent and easier to modify?
-- Currently, we have a separate documentation block for every implementation of the .amp method. This makes it difficult to update our documentation and keep it consistent from one class to the next. How can we simplify our documentation so that when we want to change it, we only need to update it in one place?
-* Skills Required: ES5 and ES6, JSDoc
-* Possible Mentors: Jason Sigal
-* Expected Size of Project: Either 175 or 350 hours
-* Difficulty: intermediate
 
 ### + Code Slang-p5.js library
 Is a library that uses slang to code. This project is in the beginning stages of its development. You would be helping shape the beta version of this library. You can see more about the concept here: http://unoseistres.com/work/talks-and-presentations/    
