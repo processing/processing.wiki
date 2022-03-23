@@ -237,13 +237,13 @@ The goal of py5 is to create a new version of Processing that is integrated into
 
 #### Beginner Documentation
 
-py5 documentation for folks who are new to Python and/or Processing, or programming in general.
+Write py5 tutorials and how-tos documentation to support creative coders new to Python and/or new to the Processing ecosystem.
 
-* **Expected Outcomes:** TBD
-* **Skills Required:** TBD
-* **Possible Mentors:** Tristan Bunn (@tabreturn); ...
-* **Expected Size of Project:** TBD
-* **Difficulty:** TBD
+* **Expected Outcomes:** Collection of tutorials and how-tos on a range of topics, similar to what is available for [processing.py](https://py.processing.org/tutorials/) or [the text tutorials for Processing](https://processing.org/tutorials/)
+* **Skills Required:** Python programming; helpful to be familiar with markdown and Jupyter
+* **Possible Mentors:** Tristan Bunn (@tabreturn); Jim Schmitz (@hx2A)
+* **Expected Size of Project:** Either 175 or 350 hours
+* **Difficulty:** intermediate
 
 ## Swift Processing
 
