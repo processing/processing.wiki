@@ -16,7 +16,7 @@ The Processing Foundation works each summer with students who are interested in 
 * [Google Summer of Code website](https://summerofcode.withgoogle.com/)
 * [Processing Foundation GSoC Page](https://summerofcode.withgoogle.com/organizations/6670663730855936/)
 * [Processing Forum](https://discourse.processing.org/c/summer-of-code) for guidance on developing proposals
-* [Application and Eligibility](https://summerofcode.withgoogle.com/get-started/) - Applications open March 29, 2021 at 14:00 (Eastern Daylight Time).
+* [Application and Eligibility](https://summerofcode.withgoogle.com/get-started/) - Applications open April 4th (Eastern Daylight Time).
 
 _**If you have questions about an idea or need guidance on forming your proposal, please post to the [Processing Forum](https://discourse.processing.org/c/summer-of-code). This is the best way to get feedback and develop your idea. This makes it possible for everyone to learn from your questions and contribute their thoughts.**_
 
