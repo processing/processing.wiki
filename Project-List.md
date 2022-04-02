@@ -21,7 +21,7 @@ The Processing Foundation works each summer with students who are interested in 
 _**If you have questions about an idea or need guidance on forming your proposal, please post to the [Processing Forum](https://discourse.processing.org/c/summer-of-code). This is the best way to get feedback and develop your idea. This makes it possible for everyone to learn from your questions and contribute their thoughts.**_
 
 ### Previous year GSOC reports
-The Processing Foundation participated in GSoC from 2011-2015 and 2017-2020. To get a sense of the kinds of project we work on via GSOC, take a look at these reports.
+The Processing Foundation participated in GSoC from 2011-2015 and 2017-2021. To get a sense of the kinds of project we work on via GSOC, take a look at these reports.
 
 * [All Processing Foundation articles about GSoC](https://medium.com/processing-foundation/pfgsoc/home)
 * [GSOC 2021 wrap-up post](https://medium.com/processing-foundation/wrap-up-post-of-all-2021-google-summer-of-code-projects-d3bcb8713ebb)
