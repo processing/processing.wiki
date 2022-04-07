@@ -198,15 +198,16 @@ Processing](https://github.com/p5py/p5). While it doesn't have the
 advantage of library support that we get from the current Jython-based
 implementation, it opens up other ways to extend Processing with
 Python's syntax, features (numpy, scipy), and considerable base of
-support. This has been developed by Abhik Pal and Arihant Parsoya
-during the Google Summer of Code 2017, 2018, and 2019. We hope to make
-additional progress in 2020.
+support. This has been developed by Abhik Pal, Arihant Parsoya, and Mark Zhang
+during the Google Summer of Code 2017, 2018, 2019, and 2020. We hope to make
+additional progress in 2022.
 
 * Expected Outcomes: Add missing features to bring it on par with
   Processing (Java) API, performance improvements and optimizations
   especially on Mac/Linux, code examples and documentation. In
   particular we would like to focus work on:
  
+  * Implement an additional rendering backend using Skia, which should yield anti-aliasing results better the Processing Language (Java) and be on-par with p5.js.
   * Making syntax consistent with Processing. 
   * Improving OpenGL Rendering (Explore moving tessellation of shapes to
         OpenGL (similar to Processing Java)
@@ -225,7 +226,7 @@ additional progress in 2020.
     [2019](https://p5.readthedocs.io/en/latest/releasenotes/0.6.0.html).
 
 * Skills Required: Python, OpenGL
-* Possible Mentors: Abhik Pal
+* Possible Mentors: Mark Zhang (@ziyaointl), Abhik Pal
 * Expected Size of Project: Either 175 or 350 hours
 * Difficulty: advanced
 
