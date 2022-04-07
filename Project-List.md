@@ -223,7 +223,8 @@ additional progress in 2022.
     * Google Summer of Code work reports:
     [2017](https://abhikpal.github.io/blog/2017/08/27/p5-google-summer-of-code-progress-report),
     [2018](https://p5.readthedocs.io/en/latest/releasenotes/0.5.0.html),
-    [2019](https://p5.readthedocs.io/en/latest/releasenotes/0.6.0.html).
+    [2019](https://p5.readthedocs.io/en/latest/releasenotes/0.6.0.html),
+    [2020](https://p5.readthedocs.io/en/latest/releasenotes/0.7.0-0.7.1.html).
 
 * Skills Required: Python, OpenGL
 * Possible Mentors: Mark Zhang (@ziyaointl), Abhik Pal
