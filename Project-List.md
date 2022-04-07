@@ -207,11 +207,7 @@ additional progress in 2022.
   especially on Mac/Linux, code examples and documentation. In
   particular we would like to focus work on:
  
-  * Implement an additional rendering backend using Skia, which should yield anti-aliasing results better the Processing Language (Java) and be on-par with p5.js.
-  * Making syntax consistent with Processing. 
-  * Improving OpenGL Rendering (Explore moving tessellation of shapes to
-        OpenGL (similar to Processing Java)
-  * Improving 3D support.
+  * Implement an additional rendering backend using Skia, which should yield anti-aliasing results better the Processing Language (Java) and be on-par with p5.js. ([p5py/p5#212](p5py/p5#212))
   * Improving font support.
   * Investigate porting popular Processing libraries to p5py. For
     instance, adding video and audio support.
@@ -227,7 +223,7 @@ additional progress in 2022.
     [2020](https://p5.readthedocs.io/en/latest/releasenotes/0.7.0-0.7.1.html).
 
 * Skills Required: Python, OpenGL
-* Possible Mentors: Mark Zhang (@ziyaointl), Abhik Pal
+* Possible Mentors: Mark Zhang ([@ziyaointl](https://github.com/ziyaointl))
 * Expected Size of Project: Either 175 or 350 hours
 * Difficulty: advanced
 
