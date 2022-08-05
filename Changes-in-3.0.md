@@ -1,4 +1,5 @@
 > This document summarizes major changes in Processing between versions 2.0 and 3.0. If you are updating code from 1.x to 2.x, use [this page](https://github.com/processing/processing/wiki/Changes).
+> The latest release of Processing is 4.0, you can read about changes in 4.0 [here](https://github.com/processing/processing4/wiki/Changes-in-4.0)
 
 
 Changes in Processing 3.0
