@@ -1,7 +1,7 @@
 ## FAQ and Technical Information
 
 - **[[Changes in 3.0|Changes-in-3.0]]**: What changed in Processing 3.0 from 2.x
-- **[[Changes|Changes]]**: What changed between 1.x and 2.x
+- **[[Changes|Changes-in-2.x-and-earlier]]**: What changed between 1.x and 2.x
 - **[[Common Errors|Common-Errors]]**: Frequent error messages explained
 - **[[Troubleshooting|Troubleshooting]]**: Have a problem? Start here.
   - [[Serial Issues|Serial-Issues]]
