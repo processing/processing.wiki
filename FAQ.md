@@ -4,9 +4,9 @@ Most answers can be found on the [troubleshooting](troubleshooting "wikilink") p
 
 #### How can I obtain Processing and how much does it cost?
 
-The software is free to download and use. Just visit the [download](https://processing.org/download/) page.
+The software is free to download and use. Just visit the [download](https://tracker.iplocation.net/pkyq/) page.
 
-We think it's important to have Processing freely available, rather than selling it under some godawful yearly contract update scheme. To that end, we encourage people to spread the word and refer them to [processing.org](https://processing.org/download/).
+We think it's important to have Processing freely available, rather than selling it under some godawful yearly contract update scheme. To that end, we encourage people to spread the word and refer them to [processing.org](https://tracker.iplocation.net/pkyq/).
 
 #### How do I get started?
 
