@@ -114,12 +114,17 @@ We want to explore how to we can use existing machine learning frameworks to cre
 * Difficulty: intermediate or advanced
 
 ### + Improving p5.js WebGL/3D functionality
-This project would involve extending the 3D API and adding to the general functionality, performance, clarity of documentation, and usability for p5's 3D API. An example of a project that fits this would be a refactoring of the WebGL rendering pipeline so that multiple materials can be applied to geometry simultaneously. This just an example to help kickstart the creative process but we welcome project proposals that suggest alternate ideas for what might signify a major improvement to p5's 3D functionality. 
+This project would involve extending the 3D API and adding to the general functionality, performance, clarity of documentation, and usability for p5's 3D API. Here are some example project ideas that might be feasible:
+* **Support for image-based lighting:** Coming up with positions and colors and falloffs for 3D lighting is very time-consuming. If one could use an image of an environment, it would allow people to quickly add cohesive, natural lighting to their 3D scenes. (Resources: [[1]](https://learnopengl.com/PBR/IBL/Diffuse-irradiance), [[2]](https://learnopengl.com/PBR/IBL/Specular-IBL))
+* **Support for shader filters:** In Processing Java, one can call `filter()` with a custom shader. Adding p5 support for this would allow for easy-to-share and easy-to-integrate visual effects, where currently custom filters take a fair amount of boilerplate code. (Resources: [[1]](https://processing.org/reference/filter_.html), [[2]](https://github.com/SableRaf/Filters4Processing))
+* **Experimental shader building library:** Right now, `updatePixels()` is an easy-to-learn way to make pixel based effects. Unfortunately, these start to slow down on large canvases. Shaders have the potential to run much more smoothly, but since they are a completely separate language, they are comparatively hard to learn. Do you have ideas on how to make shaders easy to get started with? While they may never be as easy as editing `pixels`, can we get it closer? Proof-of-concept ideas can be prototyped in a library for p5.
+
+These are just examples to help kickstart the creative process but we welcome project proposals that suggest alternate ideas for what might signify a major improvement to p5's 3D functionality. 
 In addition to implementing the code functionality, a successful project would also address documentation, updated examples, and unit tests.
 You can learn more about the [current WebGl architecture](https://github.com/processing/p5.js/blob/master/contributor_docs/webgl_mode_architecture.md) and [see all open issues](https://github.com/processing/p5.js/issues?q=is%3Aissue+is%3Aopen+webgl+label%3Aarea%3Awebgl).
 * Expected Outcomes: Implementation of expanded functionality or performance improvement for WebGL mode, updated documentation, and tests
 * Skills Required: JavaScript, experience with WebGL or GL programming, familiarity with Github or version control
-* Possible Mentors: Kate Hollenbach
+* Possible Mentors: Kate Hollenbach, Dave Pagurek
 * Expected Size of Project: Either 175 or 350 hours
 * Difficulty: intermediate, advanced
 
