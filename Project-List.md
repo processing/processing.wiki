@@ -52,6 +52,29 @@ Priority issues:
 
 Expected Size of Project: Either 175 or 350 hours
 
+### + Improving p5.js WebGL/3D functionality
+This project would involve extending the 3D API and adding to the general functionality, performance, clarity of documentation, and usability for p5's 3D API. Here are some example project ideas that might be feasible:
+* **Support for image-based lighting:** Coming up with positions and colors and falloffs for 3D lighting is very time-consuming. If one could use an image of an environment, it would allow people to quickly add cohesive, natural lighting to their 3D scenes. (Resources: [[1]](https://learnopengl.com/PBR/IBL/Diffuse-irradiance), [[2]](https://learnopengl.com/PBR/IBL/Specular-IBL))
+* **Support for shader filters:** In Processing Java, one can call `filter()` with a custom shader. Adding p5 support for this would allow for easy-to-share and easy-to-integrate visual effects, where currently custom filters take a fair amount of boilerplate code. (Resources: [[1]](https://processing.org/reference/filter_.html), [[2]](https://github.com/SableRaf/Filters4Processing))
+* **Experimental shader building library:** Right now, `updatePixels()` is an easy-to-learn way to make pixel based effects. Unfortunately, these start to slow down on large canvases. Shaders have the potential to run much more smoothly, but since they are a completely separate language, they are comparatively hard to learn. Do you have ideas on how to make shaders easy to get started with? While they may never be as easy as editing `pixels`, can we get it closer? Proof-of-concept ideas can be prototyped in a library for p5.
+
+These are just examples to help kickstart the creative process but we welcome project proposals that suggest alternate ideas for what might signify a major improvement to p5's 3D functionality. 
+In addition to implementing the code functionality, a successful project would also address documentation, updated examples, and unit tests.
+You can learn more about the [current WebGl architecture](https://github.com/processing/p5.js/blob/master/contributor_docs/webgl_mode_architecture.md) and [see all open issues](https://github.com/processing/p5.js/issues?q=is%3Aissue+is%3Aopen+webgl+label%3Aarea%3Awebgl).
+* Expected Outcomes: Implementation of expanded functionality or performance improvement for WebGL mode, updated documentation, and tests
+* Skills Required: JavaScript, experience with WebGL or GL programming, familiarity with Github or version control
+* Possible Mentors: Dave Pagurek, Kate Hollenbach
+* Expected Size of Project: Either 175 or 350 hours
+* Difficulty: intermediate, advanced
+
+### + Improve Friendly Error System (FES) and documentation
+The Friendly Error System (FES) is a system designed to help new programmers with common user errors as they get started learning. It catches common beginning errors and provides clear language and links to help a user resolve the error. This project would involve improving the FES code and documentation. This might mean things like updating the [FES developer doc](https://github.com/processing/p5.js/blob/master/contributor_docs/friendly_error_system.md), adding comments inline to [the code](https://github.com/processing/p5.js/blob/master/src/core/error_helpers.js), and proposing and implementing new features. Another big goal we have is to [add internationalization/localization to the FES](https://github.com/processing/p5.js/issues/3390) so error messages may be given in different languages.
+* Expected Outcomes: Improvement of p5.js FES and documentation
+* Skills Required: JavaScript, familiarity with Github or version control
+* Possible Mentors: TBD
+* Expected Size of Project: Either 175 or 350 hours
+* Difficulty: intermediate, advanced
+
 ### + Reference code improvements
 We want to explore how to we can improve the [Reference page](https://p5js.org/reference/) on p5.js website to make it more beginner friendly. Please propose a focus area of p5.js reference for you project and how you would improve it. p5.js DOM references is a known area of opportunity.
 * Expected Outcomes: Update of p5js.org Reference page
@@ -113,29 +136,6 @@ We want to explore how to we can use existing machine learning frameworks to cre
 * Expected Size of Project: Either 175 or 350 hours
 * Difficulty: intermediate or advanced
 
-### + Improving p5.js WebGL/3D functionality
-This project would involve extending the 3D API and adding to the general functionality, performance, clarity of documentation, and usability for p5's 3D API. Here are some example project ideas that might be feasible:
-* **Support for image-based lighting:** Coming up with positions and colors and falloffs for 3D lighting is very time-consuming. If one could use an image of an environment, it would allow people to quickly add cohesive, natural lighting to their 3D scenes. (Resources: [[1]](https://learnopengl.com/PBR/IBL/Diffuse-irradiance), [[2]](https://learnopengl.com/PBR/IBL/Specular-IBL))
-* **Support for shader filters:** In Processing Java, one can call `filter()` with a custom shader. Adding p5 support for this would allow for easy-to-share and easy-to-integrate visual effects, where currently custom filters take a fair amount of boilerplate code. (Resources: [[1]](https://processing.org/reference/filter_.html), [[2]](https://github.com/SableRaf/Filters4Processing))
-* **Experimental shader building library:** Right now, `updatePixels()` is an easy-to-learn way to make pixel based effects. Unfortunately, these start to slow down on large canvases. Shaders have the potential to run much more smoothly, but since they are a completely separate language, they are comparatively hard to learn. Do you have ideas on how to make shaders easy to get started with? While they may never be as easy as editing `pixels`, can we get it closer? Proof-of-concept ideas can be prototyped in a library for p5.
-
-These are just examples to help kickstart the creative process but we welcome project proposals that suggest alternate ideas for what might signify a major improvement to p5's 3D functionality. 
-In addition to implementing the code functionality, a successful project would also address documentation, updated examples, and unit tests.
-You can learn more about the [current WebGl architecture](https://github.com/processing/p5.js/blob/master/contributor_docs/webgl_mode_architecture.md) and [see all open issues](https://github.com/processing/p5.js/issues?q=is%3Aissue+is%3Aopen+webgl+label%3Aarea%3Awebgl).
-* Expected Outcomes: Implementation of expanded functionality or performance improvement for WebGL mode, updated documentation, and tests
-* Skills Required: JavaScript, experience with WebGL or GL programming, familiarity with Github or version control
-* Possible Mentors: Kate Hollenbach, Dave Pagurek
-* Expected Size of Project: Either 175 or 350 hours
-* Difficulty: intermediate, advanced
-
-### + Improve Friendly Error System (FES) and documentation
-The Friendly Error System (FES) is a system designed to help new programmers with common user errors as they get started learning. It catches common beginning errors and provides clear language and links to help a user resolve the error. This project would involve improving the FES code and documentation. This might mean things like updating the [FES developer doc](https://github.com/processing/p5.js/blob/master/contributor_docs/friendly_error_system.md), adding comments inline to [the code](https://github.com/processing/p5.js/blob/master/src/core/error_helpers.js), and proposing and implementing new features. Another big goal we have is to [add internationalization/localization to the FES](https://github.com/processing/p5.js/issues/3390) so error messages may be given in different languages.
-* Expected Outcomes: Improvement of p5.js FES and documentation
-* Skills Required: JavaScript, familiarity with Github or version control
-* Possible Mentors: TBD
-* Expected Size of Project: Either 175 or 350 hours
-* Difficulty: intermediate, advanced
-
 ### + Improve p5.xr library
 [p5.xr](https://github.com/stalgiag/p5.xr) is a library that makes it easy to create p5 sketches that use WebXR (AR & VR) functionality. This project is still in an early stage of development so you would be helping shape it in a fundamental way. Some ideas for how you could improve it: adding an anchor API for AR, developing a series of examples & tutorials, expanding the documentation, improving the automated testing, or create a way for people to easily report device support. That list is in no way exhaustive so feel free to propose something that you are personally interested in. One note is that you should have access to a device that supports p5.xr in some capacity. [See device support here.](https://p5xr.org/#/quick-start/device-support)
 * Expected Outcomes: Improvement to the p5.xr library through the implementation of additional features, new documentation, or added examples
@@ -143,16 +143,6 @@ The Friendly Error System (FES) is a system designed to help new programmers wit
 * Possible Mentors: Stalgia Grigg
 * Expected Size of Project: Either 175 or 350 hours
 * Difficulty: intermediate or advanced
-
-
-### + Code Slang-p5.js library
-Is a library that uses slang to code. This project is in the beginning stages of its development. You would be helping shape the beta version of this library. You can see more about the concept here: http://unoseistres.com/work/talks-and-presentations/    
-* Expected Outcomes: Creating the first set of slang functions accompanied with examples. Developing the code logic for the library.
-* Skills Required: JavaScript, familiarity with Github or version control
-* Possible Mentors: Sharon De La Cruz
-* Expected Size of Project: Either 175 or 350 hours
-* Difficulty: intermediate
-
 
 ### + Addon Library Development
 Is there something you think p5.js should do, but it currently doesn't?  p5.js can be extended through [add-ons](https://p5js.org/libraries/) and we're always looking for contributions. Past GSoC library projects include [extending p5 to work with maps](https://github.com/cvalenzuela/Mappa) and [interacting with  other microprocessors from within the browser](https://github.com/sarahgp/p5bots). More information on how to create addon libraries [here](https://github.com/processing/p5.js/blob/master/contributor_docs/creating_libraries.md)
