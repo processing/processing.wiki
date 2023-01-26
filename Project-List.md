@@ -177,13 +177,7 @@ Is there something you think Processing should do, but it currently doesn't?  Pr
 
 ## Processing for Android
 
-### + Version of the Android Mode compatible with Processing 4
-Processing 4 introduced several changes that made it incompatible with the Android mode. There is an [alpha version](https://github.com/processing/processing-android/tree/processing4) of the Android mode that can be used with the current betas of Processing 4, but needs [substantial work](https://github.com/processing/processing-android/milestone/11) to be completed, including bugfixing and testing.
-* **Expected Outcome:** A stable version of the Android mode for Processing 4
-* **Skills required:** Java and Android development
-* **Possible Mentors:** [Andres Colubri](mailto:andres.colubri@gmail.com), [Aditya Rana](mailto:mail2aditya.rana98@gmail.com)
-* Expected Size of Project: Either 175 or 350 hours
-* **Difficulty:** advanced
+[TBD]
 
 ## Processing Python
 
