@@ -177,7 +177,65 @@ Is there something you think Processing should do, but it currently doesn't?  Pr
 
 ## Processing for Android
 
-[TBD]
+### + Kotlin support (Android Mode)
+Many Android developers have moved to the [Kotlin language](https://kotlinlang.org/) since Google actively started promoting Kotlin as an alternative to Java. A GSoC project adapted the Android mode to support Kotlin, and released it as its own [separate mode](https://github.com/processing-for-kotlin). Finding ways to continue supporting this mode or even integrating it back into the Android mode could help bring Android developers who prefer Kotlin into Processing.
+* Expected Outcomes:
+   * A pull request to the Processing for Android repository with code, examples, and documentation.
+* Skills Required: Java/Kotlin Development
+* Possible Mentors: Andres Colubri
+* Expected Size of Project: Either 175 or 350 hours
+* Difficulty: intermediate or advanced
+
+### + Game controller library (Android Mode)
+The Android SDK includes an [API](https://developer.android.com/develop/ui/views/touch-and-input/game-controllers) to support input from game controllers, either bluetooth connected like the [8BitDo Zero 2](https://www.8bitdo.com/zero2/) or built-in such as those found in Android handhelds like the [Anbernic RG353V](https://anbernic.com/products/rg353v-rg353vs) or [Retroid Pocket 3+](https://www.goretroid.com/en-de/products/retroid-pocket-3-handheld-retro-gaming-system-1). It would be convenient to expose this API through a new library for the Android mode that uses Processing conventions for input events.
+* Expected Outcomes:
+   * A GitHub repository with code, examples, and documentation.
+* Skills Required: Java/Kotlin Development
+* Possible Mentors: Andres Colubri
+* Expected Size of Project: Either 175 or 350 hours
+* Difficulty: intermediate or advanced
+
+### + Updated sound/video libraries (Android Mode)
+Work has been done at various points in time to seamlessly support video and sound in the Android mode:
+[Processing-video-android](https://github.com/omerjerk/processing-video-android) library by Mohammad Umair
+[Cassette library](https://github.com/shlomihod/cassette) (sound)
+[Android port of Processing’s sound library](https://github.com/processing/processing-android/tree/sound) (branch in official’s processing-android repo)
+However, none of these projects have been updated recently, so it would be very important if some effort could be put into creating some supported and up-to-date set of libraries for video and sound.
+* Expected Outcomes:
+   * A GitHub repository with code, examples, and documentation.
+* Skills Required: Java/Kotlin Development
+* Possible Mentors: Andres Colubri
+* Expected Size of Project: Either 175 or 350 hours
+* Difficulty: intermediate or advanced
+
++ New VR library (Android Mode)
+As noted in [this issue](https://github.com/processing/processing-android/issues/723), the VR library in the Android mode is currently broken because Google stopped maintaining the original Google VR SDK. Google created a new SDK to support VR but in a much more limited fashion with the [Cardboard SDK for Android NDK](https://developers.google.com/cardboard/develop/c/quickstart), but using this SDK would require a substantial amount of work to make it accessible through the mode so it can replicate the functionality offered by the VR library.
+* Expected Outcomes:
+   * A GitHub repository with code, examples, and documentation.
+* Skills Required: Java/Kotlin Development
+* Possible Mentors: Andres Colubri
+* Expected Size of Project: Either 175 or 350 hours
+* Difficulty: intermediate or advanced
+
++ AR image markers (Android Mode)
+Image markers are an important feature of AR applications, and Google’s ARCore [supports them](https://developers.google.com/ar/develop/augmented-images). It should not be too difficult to add this into the AR library.
+* Expected Outcomes:
+   * A GitHub repository with code, examples, and documentation.
+* Skills Required: Java/Kotlin Development
+* Possible Mentors: Andres Colubri
+* Expected Size of Project: Either 175 or 350 hours
+* Difficulty: beginner or intermediate
+
+### Other Android ideas
+
+### + APDE
+APDE (Android Processing Development Environment) is a quite popular Processing IDE for creating and running sketches on Android devices (more than 100K downloads on [Google Play](https://play.google.com/store/apps/details?id=com.calsignlabs.apde&pli=1)). It would be neat to work with APDE’s author to make sure it remains in sync with the latest version of the mode and core libraries.
+
+### + Processing for Android website translations
+The Processing for Android [website](https://android.processing.org/) is available at this moment in Spanish and English, so translations into other languages are needed. The Android mode's UI is in English, but recent work has been made recently to put all the message strings in a [separate language file](https://github.com/processing/processing-android/blob/master/mode/languages/mode.properties) to facilitate translation of the UI into other languages.
+
+### + New Processing for Android tutorials
+Currently, the website includes a number introductory tutorials on a range of topics (installation, sensors, VR), but we need new tutorials bridging the gap from simple applications to more advanced topics.
 
 ## Processing Python
 
@@ -281,11 +339,3 @@ Additionally, beginner friendly abstractions for native iOS APIs could be create
     
 ### Smaller, Isolated Projects and Fixes
 There are a number of smaller projects that could be handled by someone who doesn't necessarily want to dive all the way in to the code. Often these are isolated things that we've just never had the time to get around to. We track many of these with the [help label](https://github.com/processing/processing/issues?q=is%3Aopen+is%3Aissue+label%3Ahelp). Please help!
-
-## Processing for Android
-
-### Android Ideas
-* Incorporate support for the Kotlin language, which is very popular among Android developers, either as part of the Android mode, or as a new mode.
-* Translations: The Processing for Android [website](https://android.processing.org/) is available at this moment in Spanish and English, so translations into other languages are needed. The Android mode's UI is in English, but recent work has been made recently to put all the message strings in a [separate language file](https://github.com/processing/processing-android/blob/master/mode/languages/mode.properties) to facilitate translation of the UI into other languages.
-* New tutorials: Currently, the website includes a number introductory tutorials on a range of topics (installation, sensors, VR), but we need new tutorials bridging the gap from simple applications to more advanced topics.
-* Video/Media library for Processing Android? This would probably wrap the [media engine](http://developer.android.com/reference/android/media/package-summary.html) and [player](http://developer.android.com/reference/android/media/MediaPlayer.html) already available in Android. A former GSoC student developed a [video library](https://github.com/omerjerk/processing-video-android) for the Android mode, supports video playback and camera capture through OpenGL textures for good performance. Perhaps it can be continued/expanded. 
