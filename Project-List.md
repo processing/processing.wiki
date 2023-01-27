@@ -154,16 +154,31 @@ Is there something you think p5.js should do, but it currently doesn't?  p5.js c
 
 ## 💙 Processing
 
-The desktop version of Processing has ~250-300,000 unique users each month. Daily, there are 25-30,000 people who make use of the PDE. We want to improve the experience those people have with the software, and need far more people than just the tiny team of contributors.
+Processing is a popular tool for people who love to code, learn, teach, and create. It has a extensive community of users, with 250,000 unique users every month and up to 30,000 people using Processing every day, yet our [contribution team](https://github.com/processing/processing4/graphs/contributors) is comparatively tiny! This is to say, by joining the Google Summer of Code program and contributing to Processing, you can make a huge difference in the experience of thousands of users, many of whom are exploring programming for the first time. Your contributions can have a real impact on how people learn, code, and create.
 
 ### + Development Environment: Processing Language Server
 The Processing Development Environment (PDE) is currently built in Java, using custom components that make use of Java's “Swing” library, which is even more outdated now than when it was first released. Long-term we are considering moving to a JavaScript-based solution for the UI portions that would **1)** Open up more people to contribute to its further development, **2)** Provide better support for building the UI, **3)** Have more visually consistent cross-platform results, and **4)** Provide other ways to make the PDE available. In order for this to happen, we have created a [Processing Language Server](https://github.com/processing-language-server/LS4P) (Still in Beta) that allows for sophisticated integration with existing code editors like VSCode, Atom, etc. This project primarily focused on taking the code from the [Processing 4 repository](https://github.com/processing/processing4) and reworking the [Java Mode classes](https://github.com/processing/processing4/tree/master/java/src/processing/mode/java) to update the existing [LS4P](https://github.com/processing-language-server/LS4P), this can also involve some performance improvements and architectural changes on LS4P. Currently, LS4P only supports Core Java Mode classes, we would love to see it getting extended to other Modes and contributed libraries as well.
-
 * **Expected Outcomes:** Improvements on existing Processing Language Server .i.e., [LS4P](https://github.com/processing-language-server/LS4P).
 * Skills Required: Java, TypeScript, Good Debugging skills and some experience with trees (in specific AST (Abstract Syntax Tree)) and Parsers would be most welcome.
 * **Possible Mentors:** Ben Fry, Casey Reas, [Syam Sundar K](mailto:k.syamsundar21@gmail.com).
 * **Expected Size of Project:** Either 175 or 350 hours
 * **Difficulty:** Intermediate / Advanced.
+
+### + Processing VSCode Plugin
+Based on the early Language Server Support [TBD]
+
+### + Custom browser protocol support
+[TBD]
+
+### + Update the Shader mode for Processing4
+* A [mode to code GLSL shaders in the PDE](https://github.com/Izza11/shader-mode) was created by [Izza Tariq](https://github.com/Izza11) but it hasn't been updated to work with Processing4.
+* **Expected Outcomes:**
+   * A Pull Request or github repository with library code, examples, and documentation.
+   * Packaging and release of library via the Processing contributions manager 
+* **Skills Required:** Java Development
+* **Possible Mentors:** Izza Tariq, Andres Colubri
+* **Expected Size of Project:** Either 175 or 350 hours
+* **Difficulty:** intermediate
 
 ### + Library Development
 Is there something you think Processing should do, but it currently doesn't?  Processing can be extended through [libraries](https://processing.org/reference/libraries/) and we're always looking for contributions.  Instructions for building libraries are here on the [GitHub wiki](https://github.com/processing/processing/wiki). Past GSoC library projects include an [Image Processing Library to Ease Differentiation of Colors for People with Colorblindness](https://medium.com/@ProcessingOrg/image-processing-library-to-ease-differentiation-of-colors-for-people-with-colorblindness-cc550f0670e0) and [Kinect v2 Processing library for Windows](http://codigogenerativo.com/kinectpv2/).
@@ -323,9 +338,9 @@ Additionally, beginner friendly abstractions for native iOS APIs could be create
 ## Processing
 
 ### OpenGL Ideas
-* Right now, editing of GLSL shaders is not supported by the PDE. An external tool allowing to code shaders side by side with the sketch code could be very useful and cool.
 * Central repository of shaders, ideally linked with the editor. We could also incorporate support for a shader interoperability spec, such as the [Interactive Shader Format](https://www.interactiveshaderformat.com/), which would allow Processing users to share shaders with other applications for creation of interactive graphics. 
-* An advanced shader tutorial following the introductory one [here](http://processing.org/tutorials/pshader/) is needed.
+* A new shader tutorial. The [original PShader tutorial](http://web.archive.org/web/20210417130804/https://processing.org/tutorials/pshader/) by Andres Colubri was not included on the new website because it wasn't up to date.
+* An advanced shader tutorial following the introductory one is also needed.
 * A library for advanced shaders (lighting, geometry, tessellation), that handles the low-level stuff. Right now it is possible to create geometry or tessellation shaders by using the [GL3/GL4 API](https://github.com/codeanticode/pshader-experiments/blob/master/TerrainTess/GL4Shader.pde), but would be nice if that could be handled automatically by this hypothetical library. Also integration with the repository suggested above would be neat.
 * A library to do calculations on the GPU using the OpenCL API. This library could work in coordination with the OpenGL renderers to allow handling large particles systems, very complex dynamic meshes, etc. A prototype OpenCL library for an early Processing 2.0 alpha release, which implemented traer.physics solvers with OpenCL kernels, is available [here](https://code.google.com/p/clphysics/).
 
