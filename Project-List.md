@@ -208,7 +208,7 @@ However, none of these projects have been updated recently, so it would be very 
 * Expected Size of Project: Either 175 or 350 hours
 * Difficulty: intermediate or advanced
 
-+ New VR library (Android Mode)
+### + New VR library (Android Mode)
 As noted in [this issue](https://github.com/processing/processing-android/issues/723), the VR library in the Android mode is currently broken because Google stopped maintaining the original Google VR SDK. Google created a new SDK to support VR but in a much more limited fashion with the [Cardboard SDK for Android NDK](https://developers.google.com/cardboard/develop/c/quickstart), but using this SDK would require a substantial amount of work to make it accessible through the mode so it can replicate the functionality offered by the VR library.
 * Expected Outcomes:
    * A GitHub repository with code, examples, and documentation.
@@ -217,7 +217,7 @@ As noted in [this issue](https://github.com/processing/processing-android/issues
 * Expected Size of Project: Either 175 or 350 hours
 * Difficulty: intermediate or advanced
 
-+ AR image markers (Android Mode)
+### + AR image markers (Android Mode)
 Image markers are an important feature of AR applications, and Google’s ARCore [supports them](https://developers.google.com/ar/develop/augmented-images). It should not be too difficult to add this into the AR library.
 * Expected Outcomes:
    * A GitHub repository with code, examples, and documentation.
