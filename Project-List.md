@@ -33,7 +33,7 @@ The Processing Foundation participated in GSoC from 2011-2015 and 2017-2021. To 
 * [Archived GSOC 2014](http://shiffman.net/2014/11/01/gsoc-2014/)
 * [Archived GSOC 2013](http://shiffman.net/2013/09/24/gsoc/)
 
-## p5.js
+## 🌸 p5.js
 
 [p5.js](http://p5js.org) is a JavaScript library that starts with the original goal of Processing, to make coding accessible for artists, designers, educators, beginners, and reinterprets this for today's web. Using the original metaphor of a software sketchbook, p5.js has a full set of drawing functionality. However, you’re not limited to your drawing canvas, you can think of your whole browser page as your sketch! p5.js has addon libraries that make it easy to interact with other HTML5 objects, including text, input, video, webcam, and sound. p5.js is a new interpretation of Processing, not an emulation or port, and it is in active development.
 
@@ -152,7 +152,7 @@ Is there something you think p5.js should do, but it currently doesn't?  p5.js c
 * Expected Size of Project: Either 175 or 350 hours
 * Difficulty: intermediate
 
-## Processing
+## 💙 Processing
 
 The desktop version of Processing has ~250-300,000 unique users each month. Daily, there are 25-30,000 people who make use of the PDE. We want to improve the experience those people have with the software, and need far more people than just the tiny team of contributors.
 
@@ -175,7 +175,7 @@ Is there something you think Processing should do, but it currently doesn't?  Pr
 * Expected Size of Project: Either 175 or 350 hours
 * Difficulty: intermediate
 
-## Processing for Android
+## 🤖 Processing for Android
 
 ### + Kotlin support (Android Mode)
 Many Android developers have moved to the [Kotlin language](https://kotlinlang.org/) since Google actively started promoting Kotlin as an alternative to Java. A GSoC project adapted the Android mode to support Kotlin, and released it as its own [separate mode](https://github.com/processing-for-kotlin). Finding ways to continue supporting this mode or even integrating it back into the Android mode could help bring Android developers who prefer Kotlin into Processing.
@@ -237,7 +237,7 @@ The Processing for Android [website](https://android.processing.org/) is availab
 ### + New Processing for Android tutorials
 Currently, the website includes a number introductory tutorials on a range of topics (installation, sensors, VR), but we need new tutorials bridging the gap from simple applications to more advanced topics.
 
-## Processing Python
+## 🐍 Processing Python
 
 ### + Native Python and Processing (Priority)
 We have started work on [a native (C Python) version of
@@ -290,7 +290,7 @@ Write py5 tutorials and how-tos documentation to support creative coders new to 
 * **Expected Size of Project:** Either 175 or 350 hours
 * **Difficulty:** intermediate
 
-## Swift Processing
+## 🦅 Swift Processing
 
 Swift Processing is an iOS Swift Package that brings the joy of Processing into the world of Swift iOS. It aspires to demystify the app development experience and give creative coders the ability to create their own experiences on the iPhone.
 
@@ -318,7 +318,7 @@ Additionally, beginner friendly abstractions for native iOS APIs could be create
 * Difficulty: Beginner / Intermediate 
 
 
-# Ongoing Projects
+# 👷‍♀️ Ongoing Projects
 
 ## Processing
 
