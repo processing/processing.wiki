@@ -52,10 +52,39 @@ Priority issues:
 
 Expected Size of Project: Either 175 or 350 hours
 
+### + Support shader-based filters in p5.js
+
+Currently, p5's filters work by looping through each pixel on the screen. [By using shaders, each pixel can be calculated in parallel, speeding up filters significantly.](https://github.com/processing/p5.js/issues/4820) With more students learning from home on modest hardware, this will help make this functionality more accessible. In Processing Java, [one can call `filter()` with a custom shader.](https://processing.org/reference/filter_.html) Adding p5 support for this would allow for easy-to-share and easy-to-integrate visual effects, and let us replace our current set of filters with [faster, shader-based implementations.](https://github.com/aferriss/p5jsShaderExamples/tree/gh-pages/4_image-effects)
+
+* **Expected Outcomes:** Implementation of `filter(yourShader)`, and time permitting, integration of [existing shader implementations of existing filters](https://github.com/aferriss/p5jsShaderExamples)
+* **Skills Required:** JavaScript, experience with WebGL or GL programming, familiarity with Github or version control
+* **Possible Mentors:** Dave Pagurek
+* **Expected Size of Project:** 350 hours
+* **Difficulty:** advanced
+
+### + Add the ability to create `p5.Geometry` using existing drawing commands
+When you draw shapes in p5 using `beginShape`/`endShape`, all the shape data is processed every frame. Unfortunately, this can slow down sketches on mobile and on other more modest hardware. Builtin shapes and imported 3D models create and reuse `p5.Geometry` for efficiency, and using it can speed up sketches significantly (e.g. from [4fps](https://editor.p5js.org/davepagurek/sketches/Pi1MOzCFR) to [60fps](https://editor.p5js.org/davepagurek/sketches/yhw5_lUsM).) [If we provide a way to create these that is as easy to use as `beginShape`](https://github.com/processing/p5.js/issues/5393), sketches will be able to run on more people's computers and more people will be able to access them. [We have a proof-of-concept library to test this idea out](https://github.com/davepagurek/p5.buildGeometry) which could be integrated into p5.
+
+* **Expected Outcomes:** Implementation of methods to create
+* **Skills Required:** JavaScript, experience with WebGL or GL programming, familiarity with Github or version control
+* **Possible Mentors:** Dave Pagurek
+* **Expected Size of Project:** 350 hours
+* **Difficulty:** intermediate/advanced
+
+### + Support `beginContour`/`endContour` in p5.js WebGL mode
+
+In p5's 2D mode, one can use `begin`/`endContour()` to draw shapes with holes in them, such as the glyphs of fonts. [This currently is not implemented in WebGL mode.](https://github.com/processing/p5.js/issues/5946) Inside the WebGL rendering system, libtess is already used to turn complex shapes into triangles for rendering in `beginShape(TESS)` mode, but p5 does not yet provide users with a way to give libtess shapes with inner contours.
+
+* **Expected Outcomes:** Implementation of `beginContour` and `endContour` that works with WebGL's `beginShape` modes
+* **Skills Required:** JavaScript, experience with WebGL or GL programming, familiarity with Github or version control
+* **Possible Mentors:** Dave Pagurek
+* **Expected Size of Project:** 175 hours
+* **Difficulty:** intermediate
+
+
 ### + Improving p5.js WebGL/3D functionality
 This project would involve extending the 3D API and adding to the general functionality, performance, clarity of documentation, and usability for p5's 3D API. Here are some example project ideas that might be feasible:
 * **Support for image-based lighting:** Coming up with positions and colors and falloffs for 3D lighting is very time-consuming. If one could use an image of an environment, it would allow people to quickly add cohesive, natural lighting to their 3D scenes. (Resources: [[1]](https://learnopengl.com/PBR/IBL/Diffuse-irradiance), [[2]](https://learnopengl.com/PBR/IBL/Specular-IBL))
-* **Support for shader filters:** In Processing Java, one can call `filter()` with a custom shader. Adding p5 support for this would allow for easy-to-share and easy-to-integrate visual effects, where currently custom filters take a fair amount of boilerplate code. (Resources: [[1]](https://processing.org/reference/filter_.html), [[2]](https://github.com/SableRaf/Filters4Processing))
 * **Experimental shader building library:** Right now, `updatePixels()` is an easy-to-learn way to make pixel based effects. Unfortunately, these start to slow down on large canvases. Shaders have the potential to run much more smoothly, but since they are a completely separate language, they are comparatively hard to learn. Do you have ideas on how to make shaders easy to get started with? While they may never be as easy as editing `pixels`, can we get it closer? Proof-of-concept ideas can be prototyped in a library for p5.
 
 These are just examples to help kickstart the creative process but we welcome project proposals that suggest alternate ideas for what might signify a major improvement to p5's 3D functionality. 
