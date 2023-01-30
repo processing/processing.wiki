@@ -16,7 +16,8 @@ The Processing Foundation works each summer with students who are interested in 
 * [Google Summer of Code website](https://summerofcode.withgoogle.com/)
 * [Processing Foundation GSoC Page](https://summerofcode.withgoogle.com/organizations/6670663730855936/)
 * [Processing Forum](https://discourse.processing.org/c/summer-of-code) for guidance on developing proposals
-* [Application and Eligibility](https://summerofcode.withgoogle.com/get-started/) - ~~Applications open April 4th 2022, 18:00 UTC~~ (TBD)
+* [Application and Eligibility](https://summerofcode.withgoogle.com/get-started/) - Applications for GSoC contributors
+open March 20 to April 4 2023
 
 _**If you have questions about an idea or need guidance on forming your proposal, please post to the [Processing Forum](https://discourse.processing.org/c/summer-of-code). This is the best way to get feedback and develop your idea. This makes it possible for everyone to learn from your questions and contribute their thoughts.**_
 
