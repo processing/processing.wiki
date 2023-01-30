@@ -59,6 +59,7 @@ The Processing Foundation participated in GSoC from 2011-2015 and 2017-2021. To 
     + [+ Processing VSCode Plugin](#-processing-vscode-plugin)
     + [+ Custom browser protocol support](#-custom-browser-protocol-support)
     + [+ Export from PDE to native Java project](#-export-from-pde-to-native-java-project)
+    + [+ Processing Unity Library](#-unity-processing-library)
     + [+ Cross-platform mobile dev in Dart (Flutter mode)](#-cross-platform-mobile-dev-in-dart-flutter-mode)
     + [+ Update the Shader mode for Processing4](#-update-the-shader-mode-for-processing4)
     + [+ Library Development](#-library-development)
@@ -258,6 +259,14 @@ Based on the early Language Server Support [TBD]
 
 ### + Export from PDE to native Java project
 [TBD]
+
+### + Unity Processing Library
+This project aims to create a library/package in Unity that allows users to create scripts in a Processing-like language. This should be achieved by creating a new implementation of the Processing API in C#.
+* **Expected Outcomes:** Upon completion of the project, users will be able to write Processing scripts in Unity and utilize the functionality offered by the Processing API.
+* **Skills Required:** Strong understanding of C#, experience with Unity, and knowledge of the Processing language and API.
+* **Possible Mentors:** TBD
+* **Expected Size of Project:** 160 hours
+* **Difficulty:** Advanced
 
 ### + Cross-platform mobile dev in Dart (Flutter mode)
 This could build upon the [proof-of-concept Dart package](https://github.com/codeanticode/p5.dart) by Andres Colubri that implements a few functions from the Processing API.
