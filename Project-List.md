@@ -253,6 +253,16 @@ Based on the early Language Server Support [TBD]
 ### + Export from PDE to native Java project
 [TBD]
 
+### + Cross-platform mobile dev in Dart (Flutter mode)
+This could build upon the [proof-of-concept Dart package](https://github.com/codeanticode/p5.dart) by Andres Colubri that implements a few functions from the Processing API.
+* **Expected Outcomes:**
+   * A github repository with code, examples, and documentation.
+   * Packaging and release of mode via the Processing contributions manager 
+* **Skills Required:** Dart Development
+* **Possible Mentors:** Andres Colubri
+* **Expected Size of Project:** Either 175 or 350 hours
+* **Difficulty:** advanced
+
 ### + Update the Shader mode for Processing4
 * A [mode to code GLSL shaders in the PDE](https://github.com/Izza11/shader-mode) was created by [Izza Tariq](https://github.com/Izza11) but it hasn't been updated to work with Processing4.
 * **Expected Outcomes:**
