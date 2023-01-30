@@ -10,6 +10,58 @@ In addition to this list, we track specific bugs and enhancements via github iss
 
 In particular, you might take a look through all of the issues tagged "enhancement" or "help wanted" in the [Processing4](https://github.com/processing/processing4/issues?q=is%3Aissue+is%3Aopen+label%3A%22Help+Wanted%22%2C%22Enhancement%22+), and [p5.js](https://github.com/processing/p5.js/issues?q=is%3Aissue+is%3Aopen+label%3A%22Help+Wanted%22%2C%22Enhancement%22+) repos.
 
+# Table of Contents
+
+  * [🌸 p5.js](#---p5js)
+    + [+ Bug Fixes (High Priority!)](#--bug-fixes--high-priority--)
+    + [+ Support shader-based filters in p5.js](#--support-shader-based-filters-in-p5js)
+    + [+ Add the ability to create `p5.Geometry` using existing drawing commands](#--add-the-ability-to-create--p5geometry--using-existing-drawing-commands)
+    + [+ Support `beginContour`/`endContour` in p5.js WebGL mode](#--support--begincontour---endcontour--in-p5js-webgl-mode)
+    + [+ Improving p5.js WebGL/3D functionality](#--improving-p5js-webgl-3d-functionality)
+    + [+ Improve Friendly Error System (FES) and documentation](#--improve-friendly-error-system--fes--and-documentation)
+    + [+ Reference code improvements](#--reference-code-improvements)
+    + [+ Examples code improvements](#--examples-code-improvements)
+    + [+ Continued development of p5.js Teach page](#--continued-development-of-p5js-teach-page)
+    + [+ Internationalization improvements](#--internationalization-improvements)
+    + [+ Continued development of p5.js Showcase](#--continued-development-of-p5js-showcase)
+    + [+ Expanding p5.js accessible outputs:](#--expanding-p5js-accessible-outputs-)
+    + [+ Web Accessibility on p5js.org and documentation:](#--web-accessibility-on-p5jsorg-and-documentation-)
+    + [+ Imagining new screen-reader accessible p5.js canvas descriptions using machine learning](#--imagining-new-screen-reader-accessible-p5js-canvas-descriptions-using-machine-learning)
+    + [+ Improve p5.xr library](#--improve-p5xr-library)
+    + [+ Addon Library Development](#--addon-library-development)
+  * [💙 Processing](#---processing)
+    + [+ Development Environment: Processing Language Server](#--development-environment--processing-language-server)
+    + [+ Processing VSCode Plugin](#--processing-vscode-plugin)
+    + [+ Custom browser protocol support](#--custom-browser-protocol-support)
+    + [+ Export from PDE to native Java project](#--export-from-pde-to-native-java-project)
+    + [+ Update the Shader mode for Processing4](#--update-the-shader-mode-for-processing4)
+    + [+ Library Development](#--library-development)
+  * [🤖 Processing for Android](#---processing-for-android)
+    + [+ Kotlin support (Android Mode)](#--kotlin-support--android-mode-)
+    + [+ Game controller library (Android Mode)](#--game-controller-library--android-mode-)
+    + [+ Updated sound/video libraries (Android Mode)](#--updated-sound-video-libraries--android-mode-)
+    + [+ New VR library (Android Mode)](#--new-vr-library--android-mode-)
+    + [+ AR image markers (Android Mode)](#--ar-image-markers--android-mode-)
+    + [Other Android ideas](#other-android-ideas)
+      - [+ APDE updates](#--apde)
+      - [+ Processing for Android website translations](#--processing-for-android-website-translations)
+      - [+ New Processing for Android tutorials](#--new-processing-for-android-tutorials)
+  * [🐍 Processing Python](#---processing-python)
+    + [+ Native Python and Processing (Priority)](#--native-python-and-processing--priority-)
+    + [+ py5](#--py5)
+      - [Beginner Documentation](#beginner-documentation)
+  * [🦅 Swift Processing](#---swift-processing)
+    + [Tutorial / Example Content](#tutorial---example-content)
+    + [Library Development](#library-development)
+- [👷‍♀️ Ongoing Projects](#------ongoing-projects)
+  * [Processing](#processing)
+    + [OpenGL Ideas](#opengl-ideas)
+    + [Libraries](#libraries)
+    + [Tools for the Processing Development Environment (PDE)](#tools-for-the-processing-development-environment--pde-)
+    + [Smaller, Isolated Projects and Fixes](#smaller--isolated-projects-and-fixes)
+
+_Table of contents generated with [markdown-toc](http://ecotrust-canada.github.io/markdown-toc/)_
+
 ## Summer 2022
 
 The Processing Foundation works each summer with students who are interested in contributing to open source. Processing is participating again in [Google Summer of Code](https://summerofcode.withgoogle.com/) for 2022. Here is how to apply.
@@ -274,13 +326,13 @@ Image markers are an important feature of AR applications, and Google’s ARCore
 
 ### Other Android ideas
 
-### + APDE
+#### + APDE updates
 APDE (Android Processing Development Environment) is a quite popular Processing IDE for creating and running sketches on Android devices (more than 100K downloads on [Google Play](https://play.google.com/store/apps/details?id=com.calsignlabs.apde&pli=1)). It would be neat to work with APDE’s author to make sure it remains in sync with the latest version of the mode and core libraries.
 
-### + Processing for Android website translations
+#### + Processing for Android website translations
 The Processing for Android [website](https://android.processing.org/) is available at this moment in Spanish and English, so translations into other languages are needed. The Android mode's UI is in English, but recent work has been made recently to put all the message strings in a [separate language file](https://github.com/processing/processing-android/blob/master/mode/languages/mode.properties) to facilitate translation of the UI into other languages.
 
-### + New Processing for Android tutorials
+#### + New Processing for Android tutorials
 Currently, the website includes a number introductory tutorials on a range of topics (installation, sensors, VR), but we need new tutorials bridging the gap from simple applications to more advanced topics.
 
 ## 🐍 Processing Python
