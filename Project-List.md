@@ -62,13 +62,13 @@ In particular, you might take a look through all of the issues tagged "enhanceme
 
 _Table of contents generated with [markdown-toc](http://ecotrust-canada.github.io/markdown-toc/)_
 
-## Summer 2022
+## Summer ~~2022~~ (2023 WIP)
 
-The Processing Foundation works each summer with students who are interested in contributing to open source. Processing is participating again in [Google Summer of Code](https://summerofcode.withgoogle.com/) for 2022. Here is how to apply.
+The Processing Foundation works each summer with students who are interested in contributing to open source. Processing is participating again in [Google Summer of Code](https://summerofcode.withgoogle.com/) for ~~2022~~ (2023). Here is how to apply.
 * [Google Summer of Code website](https://summerofcode.withgoogle.com/)
 * [Processing Foundation GSoC Page](https://summerofcode.withgoogle.com/organizations/6670663730855936/)
 * [Processing Forum](https://discourse.processing.org/c/summer-of-code) for guidance on developing proposals
-* [Application and Eligibility](https://summerofcode.withgoogle.com/get-started/) - Applications open April 4th 2022, 18:00 UTC
+* [Application and Eligibility](https://summerofcode.withgoogle.com/get-started/) - ~~Applications open April 4th 2022, 18:00 UTC~~ (TBD)
 
 _**If you have questions about an idea or need guidance on forming your proposal, please post to the [Processing Forum](https://discourse.processing.org/c/summer-of-code). This is the best way to get feedback and develop your idea. This makes it possible for everyone to learn from your questions and contribute their thoughts.**_
 
@@ -76,6 +76,7 @@ _**If you have questions about an idea or need guidance on forming your proposal
 The Processing Foundation participated in GSoC from 2011-2015 and 2017-2021. To get a sense of the kinds of project we work on via GSOC, take a look at these reports.
 
 * [All Processing Foundation articles about GSoC](https://medium.com/processing-foundation/pfgsoc/home)
+* [GSOC 2022 wrap-up post](https://medium.com/@ProcessingOrg/google-summer-of-code-2022-wrap-up-post-cb64caa840f0?source=rss------programming-5)
 * [GSOC 2021 wrap-up post](https://medium.com/processing-foundation/wrap-up-post-of-all-2021-google-summer-of-code-projects-d3bcb8713ebb)
 * [GSOC 2020 wrap-up post](https://medium.com/processing-foundation/google-summer-of-code-2020-wrap-up-post-14dd16d4e9be)
 * [GSOC 2019 wrap-up post](https://medium.com/processing-foundation/google-summer-of-code-2019-wrap-up-post-3478323bb0ea)
