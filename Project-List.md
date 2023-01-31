@@ -141,6 +141,7 @@ This project would involve extending the 3D API and adding to the general functi
 * **Support for image-based lighting:** Coming up with positions and colors and falloffs for 3D lighting is very time-consuming. If one could use an image of an environment, it would allow people to quickly add cohesive, natural lighting to their 3D scenes. (Resources: [[1]](https://learnopengl.com/PBR/IBL/Diffuse-irradiance), [[2]](https://learnopengl.com/PBR/IBL/Specular-IBL))
 * **Experimental shader building library:** Right now, `updatePixels()` is an easy-to-learn way to make pixel based effects. Unfortunately, these start to slow down on large canvases. Shaders have the potential to run much more smoothly, but since they are a completely separate language, they are comparatively hard to learn. Do you have ideas on how to make shaders easy to get started with? While they may never be as easy as editing `pixels`, can we get it closer? Proof-of-concept ideas can be prototyped in a library for p5.
 
+
 These are just examples to help kickstart the creative process but we welcome project proposals that suggest alternate ideas for what might signify a major improvement to p5's 3D functionality. 
 In addition to implementing the code functionality, a successful project would also address documentation, updated examples, and unit tests.
 You can learn more about the [current WebGl architecture](https://github.com/processing/p5.js/blob/master/contributor_docs/webgl_mode_architecture.md) and [see all open issues](https://github.com/processing/p5.js/issues?q=is%3Aissue+is%3Aopen+webgl+label%3Aarea%3Awebgl).
@@ -220,12 +221,12 @@ We want to explore how to we can use existing machine learning frameworks to cre
 * Difficulty: intermediate or advanced
 
 ### + Improve p5.xr library
-[p5.xr](https://github.com/stalgiag/p5.xr) is a library that makes it easy to create p5 sketches that use WebXR (AR & VR) functionality. This project is still in an early stage of development so you would be helping shape it in a fundamental way. Some ideas for how you could improve it: adding an anchor API for AR, developing a series of examples & tutorials, expanding the documentation, improving the automated testing, or create a way for people to easily report device support. That list is in no way exhaustive so feel free to propose something that you are personally interested in. One note is that you should have access to a device that supports p5.xr in some capacity. [See device support here.](https://p5xr.org/#/quick-start/device-support)
-* **Expected Outcomes:** Improvement to the p5.xr library through the implementation of additional features, new documentation, or added examples
-* **Skills Required:** JavaScript, familiarity with Github or version control
+[p5.xr](https://github.com/stalgiag/p5.xr) is a library that makes it easy to create p5 sketches that use WebXR (AR & VR) functionality. This project is still in an early stage of development so you would be helping shape it in a fundamental way. The WebXR API and device/browser support is always changing with the promise of iOS support finally arriving in 2023. Currently, the project only supports VR on Android and VR Devices (Quest, Vive, etc). AR is limited to Android/Chrome devices. The project would benefit from new core features. Some examples: adding an anchor feature for AR, adding a tensorflow-based cross-browser image tracking feature, developing a new interaction feature for VR controllers, adding OVR Multiview support to VR mode, creating a 3D sound engine, or adding A11y features for XR. This list is in no way exhaustive so feel free to propose something that you are personally interested in even if you don't see it here. One note is that you should have access to a device that supports p5.xr in some capacity. [See device support here.](https://p5xr.org/#/quick-start/device-support)
+* **Expected Outcomes:** Improvement to the p5.xr library through the implementation of additional features and/or performance enhancements.
+* **Skills Required:** JavaScript, Github, Node, WebGL, GLSL
 * **Possible Mentors:** Stalgia Grigg
 * **Expected Size of Project:** Either 175 or 350 hours
-* **Difficulty:** intermediate or advanced
+* **Difficulty:** advanced
 
 ### + Addon Library Development
 Is there something you think p5.js should do, but it currently doesn't?  p5.js can be extended through [add-ons](https://p5js.org/libraries/) and we're always looking for contributions. Past GSoC library projects include [extending p5 to work with maps](https://github.com/cvalenzuela/Mappa) and [interacting with  other microprocessors from within the browser](https://github.com/sarahgp/p5bots). More information on how to create addon libraries [here](https://github.com/processing/p5.js/blob/master/contributor_docs/creating_libraries.md)
