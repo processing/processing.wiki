@@ -263,7 +263,7 @@ Based on the early Language Server Support [TBD]
 
 ### + Unity Processing Library
 This project aims to create a library/package in Unity that allows users to create scripts in a Processing-like language. This should be achieved by creating a new implementation of the Processing API in C#.
-* **Expected Outcomes:** Upon completion of the project, users will be able to write Processing scripts in Unity and utilize the functionality offered by the Processing API.
+* **Expected Outcomes:** Upon completion of the project, users will be able to write Processing scripts in Unity and utilize the functionality offered by the Processing API in combination with Unity's scripting API.
 * **Skills Required:** Strong understanding of C#, experience with Unity, and knowledge of the Processing language and API.
 * **Possible Mentors:** TBD
 * **Expected Size of Project:** 160 hours
