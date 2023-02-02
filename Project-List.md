@@ -74,7 +74,7 @@ The Processing Foundation participated in GSoC from 2011-2015 and 2017-2021. To 
       - [+ Processing for Android website translations](#-processing-for-android-website-translations)
       - [+ New Processing for Android tutorials](#-new-processing-for-android-tutorials)
   * [🐍 Processing Python](#-processing-python)
-    + [+ Native Python and Processing (Priority)](#-native-python-and-processing-priority)
+    + [+ Native Python and Processing](#-native-python-and-processing-priority)
     + [+ py5](#-py5)
       - [Beginner Documentation](#beginner-documentation)
   * [🦅 Swift Processing](#-swift-processing)
@@ -363,7 +363,7 @@ Currently, the website includes a number introductory tutorials on a range of to
 
 ## 🐍 Processing Python
 
-### + Native Python and Processing (Priority)
+### + Native Python and Processing
 We have started work on [a native (C Python) version of
 Processing](https://github.com/p5py/p5). While it doesn't have the
 advantage of library support that we get from the current Jython-based
