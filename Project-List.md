@@ -424,7 +424,7 @@ Swift Processing is in its early stages of development and would benefit from mo
 
 * **Requirements:** Access to Mac hardware suitable for iOS development
 * **Skills Required:** Swift
-* **Possible Mentors:** Masood Kamandy-Milne
+* **Possible Mentors:** [TBD]
 * **Expected Size of Project:** Either 175 or 350 hours
 * **Difficulty:** Beginner / Intermediate 
 
@@ -437,7 +437,7 @@ Additionally, beginner friendly abstractions for native iOS APIs could be create
 
 * **Requirements:** Access to Mac hardware suitable for iOS development
 * **Skills Required:** iOS Development 
-* **Possible Mentors:** Masood Kamandy-Milne
+* **Possible Mentors:** [TBD]
 * **Expected Size of Project:** Either 175 or 350 hours
 * **Difficulty:** Beginner / Intermediate 
 
