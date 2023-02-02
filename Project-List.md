@@ -266,7 +266,7 @@ This project aims to create a library/package in Unity that allows users to crea
 * **Expected Outcomes:** Upon completion of the project, users will be able to write Processing scripts in Unity and utilize the functionality offered by the Processing API in combination with Unity's scripting API.
 * **Skills Required:** Strong understanding of C#, experience with Unity, and knowledge of the Processing language and API.
 * **Possible Mentors:** TBD
-* **Expected Size of Project:** 160 hours
+* **Expected Size of Project:** 175 hours
 * **Difficulty:** Advanced
 
 ### + Cross-platform mobile dev in Dart (Flutter mode)
