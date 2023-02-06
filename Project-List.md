@@ -64,6 +64,7 @@ The Processing Foundation participated in GSoC from 2011-2015 and 2017-2021. To 
     + [+ Accessibility](#-accessibility)
     + [+ Integrated Reference](#-integrated-reference)
     + [+ Code Refactoring](#-code-refactoring)
+    + [+ Contributor Experience Improvements](#-contributor-experience-improvements)
   * [💙 Processing](#-processing)
     + [+ Development Environment: Processing Language Server](#-development-environment-processing-language-server)
     + [+ Processing VSCode Plugin](#-processing-vscode-plugin)
@@ -314,6 +315,12 @@ One of the oldest tickets, [p5.js-web-editor#4](https://github.com/processing/p5
 * Break apart large components
 * Figure out what should be in Redux and what should not be in Redux
 * Fix deeply nested callbacks in server-side controllers.
+
+### + Contributor Experience Improvements
+* Design principles document, as reference [p5.js design principles](https://github.com/processing/p5.js/edit/master/developer_docs/design_principles.md)
+* Issue label management, and an actual system
+* Developer/Designer Outreach
+* File Structure Documentation
 
 
 
