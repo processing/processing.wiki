@@ -54,7 +54,7 @@ The Processing Foundation participated in GSoC from 2011-2015 and 2017-2021. To 
     + [+ Imagining new screen-reader accessible p5.js canvas descriptions using machine learning](#-imagining-new-screen-reader-accessible-p5js-canvas-descriptions-using-machine-learning)
     + [+ Improve p5.xr library](#-improve-p5xr-library)
     + [+ Addon Library Development](#-addon-library-development)
-  * [💕 p5.js Web Editor](#-p5.js-web-editor)
+  * [💕 p5.js Web Editor](#-p5js-web-editor)
     + [+ Add ability to make sketches private](#-add-ability-to-make-sketches-private)
     + [+ Internationalization and Localization](#-internationlization-and-localization)
     + [+ Mobile/Responsive Design Implementation](#-mobile/response-design-implementation)
