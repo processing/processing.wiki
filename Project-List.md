@@ -170,21 +170,21 @@ The Friendly Error System (FES) is a system designed to help new programmers wit
 * **Expected Size of Project:** Either 175 or 350 hours
 * **Difficulty:** intermediate, advanced
 
-### + Reference code improvements
+### + Reference code improvements (TBD)
 We want to explore how to we can improve the [Reference page](https://p5js.org/reference/) on p5.js website to make it more beginner friendly. Please propose a focus area of p5.js reference for you project and how you would improve it. p5.js DOM references is a known area of opportunity.
 * **Expected Outcomes:** Update of p5js.org Reference page
 * **Skills Required:** JavaScript, HTML, GitHub version control & user testing.
 * **Expected Size of Project:** Either 175 or 350 hours
 * **Difficulty:** intermediate, or advanced
 
-### + Examples code improvements
+### + Examples code improvements (TBD)
 We want to explore how to we can improve the [Examples page](https://p5js.org/examples/) on p5.js website. Please propose a focus area of p5.js Examples for you project and how you would improve it. 
 * **Expected Outcomes:** Update of p5js.org Examples page
 * **Skills Required:** JavaScript, HTML, GitHub version control & user testing.
 * **Expected Size of Project:** Either 175 or 350 hours
 * **Difficulty:** intermediate, or advanced
 
-### + Continued development of p5.js Teach page
+### + Continued development of p5.js Teach page (TBD)
 We launched the [Teach page](https://p5js.org/teach/) on the p5.js website in 2020. This project would involve updating and continuing to develop this teaching resource page. This means reaching out to educators for existing teaching syllabus and slides or inviting them to make new ones, adding more materials of teaching p5.js with different skill levels, organizing teaching resources with different themes (like 'First p5.js assignment for beginners'), and adding them to the p5.js website.
 * **Expected Outcomes:** Update of p5js.org Teach page
 * **Possible Mentor:** Inhwa Yeom
@@ -192,14 +192,14 @@ We launched the [Teach page](https://p5js.org/teach/) on the p5.js website in 20
 * **Expected Size of Project:** Either 175 or 350 hours
 * **Difficulty:** intermediate, or advanced
 
-### + Internationalization improvements
+### + Internationalization improvements (TBD)
 Currently the p5.js website supports translations for Spanish and Simplified Chinese. We are also in the process of adding [Korean](https://github.com/processing/p5.js-website/tree/korean) and [Hindi](https://github.com/processing/p5.js-website/tree/hindi). Any of these could use updated translations for sections of the text. [This page gives an overview of the translation process.](https://github.com/processing/p5.js-website/blob/master/contributor_docs/i18n_contribution.md) Alternatively, a student might propose adding another language that is not currently supported. We are more likely to accept proposals that develop currently supported languages because we'd like to get these to full implementation before adding others. Please note: GSOC requires that projects involve code development, so proposals should not be for text translation only. For example, you might propose improvements to the i18n engine or website, editor, or documentation build process.
 * **Expected Outcomes:** Update of p5js.org translations, or addition of a new language
 * **Skills Required:** Fluency in a second language besides English, JavaScript, familiarity with Github or version control
 * **Expected Size of Project:** Either 175 or 350 hours
 * **Difficulty:** beginner, intermediate, or advanced
 
-### + Continued development of p5.js Showcase
+### + Continued development of p5.js Showcase (TBD)
 We recently launched a new [curated showcase](https://showcase.p5js.org/) on the p5.js website. This project would involve updating and continuing to develop this gallery. This means identifying and curating an artist list, finding their contact information, reaching out to them for existing examples or inviting them to make new ones, gathering and standardizing the files, and adding them to the p5.js website. It would also involve developing the showcase webpage with consideration for accessibility and interaction. It would be good to start by looking at the [write-up by Katie Chan](https://medium.com/processing-foundation/curating-the-p5-js-2021-showcase-by-theme-e9822b9b431f), [write-up by Ashley Kang](https://medium.com/processing-foundation/p5-js-showcase-4a3756528542) and the [write-up by Connie Liu](https://medium.com/processing-foundation/increasing-the-organization-and-scope-of-the-p5-js-showcase-7193ef558c5a), who worked on this over the past few summers. Think about ways you might extend the project by (1) developing the site and organizing the showcase GitHub workflow and repos, and (2) adding to the curation of examples. What criteria would you use for curating? How would you reach out to people? What is missing?
 * **Expected Outcomes:** Updated set of p5.js examples for p5.js website showcase
 * **Skills Required:** JavaScript, HTML, CSS, communication skills
