@@ -261,6 +261,14 @@ Based on the early Language Server Support [TBD]
 ### + Export from PDE to native Java project
 [TBD]
 
+### + Improving the Library Contribution Workflow for Processing
+This project aims to improve the library contribution workflow for Processing by automating the deployment of documentation and making it more accessible for contributors. The new library contribution process will be based on the [Gradle-based library template](https://github.com/codeanticode/processing-library-template-gradle) contributed by Andres Colubri.
+* **Expected Outcomes:** Upon completion of the project, the library contribution process will be streamlined and modernized, with automated deployment of library documentation to GitHub Pages and a more accessible process for submitting libraries for review. The [library contribution documentation](https://github.com/processing/processing/wiki/Library-Overview) should be updated to reflect those changes.
+* **Skills Required:** Knowledge of GitHub Workflows, and GitHub Pages. Familiarity with JavaDoc and Gradle are a plus.
+* **Possible Mentors:** Elie Zananiri
+* **Expected Size of Project:** 175 hours
+* **Difficulty:** Intermediate
+
 ### + Unity Processing Library
 This project aims to create a library/package in Unity that allows users to create scripts in a Processing-like language. This should be achieved by creating a new implementation of the Processing API in C#.
 * **Expected Outcomes:** Upon completion of the project, users will be able to write Processing scripts in Unity and utilize the functionality offered by the Processing API in combination with Unity's scripting API.
