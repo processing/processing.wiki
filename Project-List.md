@@ -38,22 +38,22 @@ The Processing Foundation participated in GSoC from 2011-2015 and 2017-2021. To 
 # Projects Table of Contents
 
   * [🌸 p5.js](#-p5js)
-    + [+ Bug Fixes (High Priority!)](#-bug-fixes-high-priority)
-    + [+ Support shader-based filters in p5.js](#-support-shader-based-filters-in-p5js)
-    + [+ Add the ability to create `p5.Geometry` using existing drawing commands](#-add-the-ability-to-create-p5geometry-using-existing-drawing-commands)
-    + [+ Support `beginContour`/`endContour` in p5.js WebGL mode](#-support-begincontour-endcontour-in-p5js-webgl-mode)
-    + [+ Improving p5.js WebGL/3D functionality](#-improving-p5js-webgl-3d-functionality)
-    + [+ Improve Friendly Error System (FES) and documentation](#-improve-friendly-error-system-fes-and-documentation)
-    + [+ Reference code improvements](#-reference-code-improvements)
-    + [+ Examples code improvements](#-examples-code-improvements)
-    + [+ Continued development of p5.js Teach page](#-continued-development-of-p5js-teach-page)
-    + [+ Internationalization improvements](#-internationalization-improvements)
-    + [+ Continued development of p5.js Showcase](#-continued-development-of-p5js-showcase)
-    + [+ Expanding p5.js accessible outputs:](#-expanding-p5js-accessible-outputs)
-    + [+ Web Accessibility on p5js.org and documentation:](#-web-accessibility-on-p5jsorg-and-documentation)
-    + [+ Imagining new screen-reader accessible p5.js canvas descriptions using machine learning](#-imagining-new-screen-reader-accessible-p5js-canvas-descriptions-using-machine-learning)
-    + [+ Improve p5.xr library](#-improve-p5xr-library)
-    + [+ Addon Library Development](#-addon-library-development)
+    + [+ Resolve Issues / Fix Bugs  (High Priority!)](#--resolve-issues---fix-bugs---high-priority--)
+    + [+ Support shader-based filters in p5.js](#--support-shader-based-filters-in-p5js)
+    + [+ Add the ability to create `p5.Geometry` using existing drawing commands](#--add-the-ability-to-create--p5geometry--using-existing-drawing-commands)
+    + [+ Support `beginContour`/`endContour` in p5.js WebGL mode](#--support--begincontour---endcontour--in-p5js-webgl-mode)
+    + [+ Improving p5.js WebGL/3D functionality](#--improving-p5js-webgl-3d-functionality)
+    + [+ Improve Friendly Error System (FES) and documentation](#--improve-friendly-error-system--fes--and-documentation)
+    + [+ Reference code improvements (TBD)](#--reference-code-improvements--tbd-)
+    + [+ Examples code improvements (TBD)](#--examples-code-improvements--tbd-)
+    + [+ Continued development of p5.js Teach page (TBD)](#--continued-development-of-p5js-teach-page--tbd-)
+    + [+ Internationalization improvements (TBD)](#--internationalization-improvements--tbd-)
+    + [+ Continued development of p5.js Showcase (TBD)](#--continued-development-of-p5js-showcase--tbd-)
+    + [+ Expanding p5.js accessible outputs: (TBD)](#--expanding-p5js-accessible-outputs---tbd-)
+    + [+ Web Accessibility on p5js.org and documentation: (TBD)](#--web-accessibility-on-p5jsorg-and-documentation---tbd-)
+    + [+ Imagining new screen-reader accessible p5.js canvas descriptions using machine learning (TBD)](#--imagining-new-screen-reader-accessible-p5js-canvas-descriptions-using-machine-learning--tbd-)
+    + [+ Improve p5.xr library](#--improve-p5xr-library)
+    + [+ Addon Library Development](#--addon-library-development)
   * [💕 p5.js Web Editor](#-p5js-web-editor)
     + [+ Add ability to make sketches private](#-add-ability-to-make-sketches-private)
     + [+ Internationalization and Localization](#-internationlization-and-localization)
@@ -107,13 +107,16 @@ _Table of contents generated with [markdown-toc](http://ecotrust-canada.github.i
 
 _**When proposing p5.js projects, please read through our [access statement](https://github.com/processing/p5.js/blob/main/contributor_docs/access.md) and be sure to include in your proposal an explanation of how your project will expand access.**_
 
-### + Bug Fixes (High Priority!)
-There are a number of [open issues on GitHub](https://github.com/processing/p5.js/issues). Any of these could be packaged together as a proposal for a project. We recommend selecting several issues that are either of a similar skill level or in one domain/area of the project.
+### + Resolve Issues / Fix Bugs  (High Priority!)
+There are a number of [open issues on GitHub](https://github.com/processing/p5.js/issues). Any of these could be packaged together as a GSoC proposal for a project. We recommend selecting several issues that are in one area/domain of the project. GSoC p5.js proposals addressing the existing issues will be given high priority.
 Priority issues:
 
-* [WebGL issues](https://github.com/processing/p5.js/issues?q=is%3Aissue+is%3Aopen+label%3Aarea%3Awebgl)
-* Capture starts with wrong dimensions + get() on demand pauses it [#4535](https://github.com/processing/p5.js/issues/4535)
-* Confusion between .elt and .canvas [#3156](https://github.com/processing/p5.js/issues/3156)
+* Issues tagged with "[Area:WebGL](https://github.com/processing/p5.js/issues?q=is%3Aissue+is%3Aopen+label%3Aarea%3Awebgl)" (High priority)
+* Issues tagged with "[Area:Core](https://github.com/processing/p5.js/issues?q=is%3Aopen+is%3Aissue+label%3AArea%3ACore)" (High priority)
+    * eg. Confusion between .elt and .canvas [#3156](https://github.com/processing/p5.js/issues/3156)
+* Issues tagged with "[Area:Image](https://github.com/processing/p5.js/issues?q=is%3Aopen+is%3Aissue+label%3AArea%3AImage)" (High priority)
+    * eg. Capture starts with wrong dimensions + get() on demand pauses it [#4535](https://github.com/processing/p5.js/issues/4535)
+* Issues tagged with "[Area:Typography](https://github.com/processing/p5.js/issues?q=is%3Aopen+is%3Aissue+label%3AArea%3ATypography)" (High priority)
 
 Expected Size of Project: Either 175 or 350 hours
 
@@ -207,7 +210,7 @@ We recently launched a new [curated showcase](https://showcase.p5js.org/) on the
 * **Expected Size of Project:** Either 175 or 350 hours
 * **Difficulty:** intermediate, or advanced
 
-### + Expanding p5.js accessible outputs:
+### + Expanding p5.js accessible outputs: (TBD)
 We would like to build on current [accessibility infrastructure](https://p5js.org/contributor-docs/#/web_accessibility) and expand the accessible outputs in any of the following directions: support whole canvas meaning-making in library generated-descriptions by describing relationships between shapes (improve library generated grid output to better represent shape areas and shape overlapping), add feature to library to easily download canvas graphics as SVG files, extend library generated descriptions to 3D graphics. This is an exciting learning opportunity as we expect that regardless of interest all participants will write unit tests and document accessibility functions in contributor docs, test accessibility functions and make decisions based on user experiences.
 * **Expected Outcomes:** Updated p5.js accessibility functions & well documented new accessibility functions
 * **Skills Required:** JavaScript, HTML, GitHub version control & user testing. If interested in 3D graphics and accessibility, WebGL experience is required. 
@@ -215,7 +218,7 @@ We would like to build on current [accessibility infrastructure](https://p5js.or
 * **Expected Size of Project:** Either 175 or 350 hours
 * **Difficulty:** intermediate or advanced
 
-### + Web Accessibility on p5js.org and documentation:
+### + Web Accessibility on p5js.org and documentation: (TBD)
 We would like to continue the push for accessibility within the p5.js project and community. The most promising approaches are to continue to adapt documentation to use p5.js core accessibility functions, revising accessibility of tutorials and learn examples of p5 website to use accessibility functions, write tutorials, and test, refine and document the new alt-text features
 * **Expected Outcomes:** Updated p5js.org tutorials, documentation, and learn examples. Accessibility audit of site.
 * **Skills Required:** JavaScript, HTML, CSS, communication skills
@@ -223,7 +226,7 @@ We would like to continue the push for accessibility within the p5.js project an
 * **Expected Size of Project:** Either 175 or 350 hours
 * **Difficulty:** beginner or intermediate
 
-### + Imagining new screen-reader accessible p5.js canvas descriptions using machine learning
+### + Imagining new screen-reader accessible p5.js canvas descriptions using machine learning (TBD)
 We want to explore how to we can use existing machine learning frameworks to create a prototype or add-on to p5.js with functions that generate screen-reader accessible descriptions of canvas graphics.  This will be a more experimental project where we explore the accuracy and limitations of current ML frameworks to create screen-reader accessible library generated descriptions. 
 * Expected Outcomes: A prototype of p5.js accessibility functions that create screen-reader accessible descriptions of the canvas
 * Skills Required: JavaScript, HTML, GitHub version control & user testing.
