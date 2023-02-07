@@ -166,10 +166,16 @@ You can learn more about the [current WebGl architecture](https://github.com/pro
 * **Difficulty:** intermediate, advanced
 
 ### + Improve Friendly Error System (FES) and documentation
-The Friendly Error System (FES) is a system designed to help new programmers with common user errors as they get started learning. It catches common beginning errors and provides clear language and links to help a user resolve the error. This project would involve improving the FES code and documentation. This might mean things like updating the [FES developer doc](https://github.com/processing/p5.js/blob/master/contributor_docs/friendly_error_system.md), adding comments inline to [the code](https://github.com/processing/p5.js/blob/master/src/core/error_helpers.js), and proposing and implementing new features. Another big goal we have is to [add internationalization/localization to the FES](https://github.com/processing/p5.js/issues/3390) so error messages may be given in different languages.
+The Friendly Error System (FES) aims to lower barriers to debugging, especially for people new to p5js. It generates helper messages that explain common errors in simple English and provide a link that guides users to an appropriate reference. 
+
+This project would involve improving the FES code and documentation. This might mean things like:
+
+1. Working on [open issues](https://github.com/processing/p5.js/issues?q=is%3Aopen+is%3Aissue+label%3A%22Friendly+Errors%22) tagged with "Friendly Errors." (High priority)
+2. Proposing and implementing new features, including adding [a new language translation](https://github.com/processing/p5.js/issues/3390) to the FES.
+
 * **Expected Outcomes:** Improvement of p5.js FES and documentation
 * **Skills Required:** JavaScript, familiarity with Github or version control
-* **Possible Mentors:** TBD
+* **Possible Mentors:** alm chung
 * **Expected Size of Project:** Either 175 or 350 hours
 * **Difficulty:** intermediate, advanced
 
