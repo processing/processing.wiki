@@ -411,7 +411,7 @@ Many Android developers have moved to the [Kotlin language](https://kotlinlang.o
 * **Expected Outcomes:**
    * A pull request to the Processing for Android repository with code, examples, and documentation.
 * **Skills Required:** Java/Kotlin Development
-* **Possible Mentors:** Andres Colubri
+* **Possible Mentors:** Aditya Rana
 * **Expected Size of Project:** Either 175 or 350 hours
 * **Difficulty:** intermediate or advanced
 
