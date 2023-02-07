@@ -175,7 +175,7 @@ This project would involve improving the FES code and documentation. This might 
 
 * **Expected Outcomes:** Improvement of p5.js FES and documentation
 * **Skills Required:** JavaScript, familiarity with Github or version control
-* **Possible Mentors:** alm chung
+* **Possible Mentors:** Alm Chung
 * **Expected Size of Project:** Either 175 or 350 hours
 * **Difficulty:** intermediate, advanced
 
