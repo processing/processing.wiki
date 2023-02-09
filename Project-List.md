@@ -502,7 +502,7 @@ additional progress in 2023.
 
 
 * **Skills Required:** Python, OpenGL
-* **Possible Mentors:** Mark Zhang ([@ziyaointl](https://github.com/ziyaointl)), Tushar Gupta ([@tushar5526](https://github.com/tushar5526))
+* **Possible Mentors:** Tushar Gupta ([@tushar5526](https://github.com/tushar5526))
 * **Expected Size of Project:** Either 175 or 350 hours
 * **Difficulty:** advanced
 
