@@ -474,19 +474,20 @@ Processing](https://github.com/p5py/p5). While it doesn't have the
 advantage of library support that we get from the current Jython-based
 implementation, it opens up other ways to extend Processing with
 Python's syntax, features (numpy, scipy), and considerable base of
-support. This has been developed by Abhik Pal, Arihant Parsoya, and Mark Zhang
-during the Google Summer of Code 2017, 2018, 2019, and 2020. We hope to make
-additional progress in 2022.
+support. This has been developed by Abhik Pal, Arihant Parsoya, Mark Zhang and Tushar Gupta
+during the Google Summer of Code 2017, 2018, 2019, 2020 and 2022. We hope to make
+additional progress in 2023.
 
 * **Expected Outcomes:** Add missing features to bring it on par with
   Processing (Java) API, performance improvements and optimizations
   especially on Mac/Linux, code examples and documentation. In
-  particular we would like to focus work on:
+  particular, we would like to focus work on:
  
-  * Implement an additional rendering backend using Skia, which should yield anti-aliasing results better the Processing Language (Java) and be on-par with p5.js. ([p5py/p5#212](p5py/p5#212))
+  * Skia was integrated as an experimental backend renderer [(Work Report)](https://github.com/p5py/p5/blob/master/project-wrapups/summer-fellow-2022-wrapup/tushar-processing-summer-fellow-2022-product-work-report.md) which can now be used to implement the missing APIs for 2D sketches.
+  * Refactor whole docs to update examples for new API changes and missing doc examples for Skia Renderer. [(Integrating Skia milestone)](https://github.com/p5py/p5/milestone/4)
   * Improving font support.
   * Investigate porting popular Processing libraries to p5py. For
-    instance, adding video and audio support.
+    instance, adding video and audio support, GUI support using tkinter, etc. You can refer to p5.js ecosystem for ideas.
   * Fixing existing [issues](https://github.com/p5py/p5/issues)
   * Any other ideas are also welcome!
 
@@ -496,10 +497,12 @@ additional progress in 2022.
     [2017](https://abhikpal.github.io/blog/2017/08/27/p5-google-summer-of-code-progress-report),
     [2018](https://p5.readthedocs.io/en/latest/releasenotes/0.5.0.html),
     [2019](https://p5.readthedocs.io/en/latest/releasenotes/0.6.0.html),
-    [2020](https://p5.readthedocs.io/en/latest/releasenotes/0.7.0-0.7.1.html).
+    [2020](https://p5.readthedocs.io/en/latest/releasenotes/0.7.0-0.7.1.html),
+    [2022](https://p5.readthedocs.io/en/latest/releasenotes/0.8.x.html)
+
 
 * **Skills Required:** Python, OpenGL
-* **Possible Mentors:** Mark Zhang ([@ziyaointl](https://github.com/ziyaointl))
+* **Possible Mentors:** Mark Zhang ([@ziyaointl](https://github.com/ziyaointl)), Tushar Gupta ([@tushar5526](https://github.com/tushar5526))
 * **Expected Size of Project:** Either 175 or 350 hours
 * **Difficulty:** advanced
 
