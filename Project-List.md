@@ -10,9 +10,11 @@ In addition to this list, we track specific bugs and enhancements via github iss
 
 In particular, you might take a look through all of the issues tagged "enhancement" or "help wanted" in the [Processing4](https://github.com/processing/processing4/issues?q=is%3Aissue+is%3Aopen+label%3A%22Help+Wanted%22%2C%22Enhancement%22+), and [p5.js](https://github.com/processing/p5.js/issues?q=is%3Aissue+is%3Aopen+label%3A%22Help+Wanted%22%2C%22Enhancement%22+) repos.
 
-## Summer ~~2022~~ (2023 WIP)
+## Summer 2023 (WIP)
 
-The Processing Foundation works each summer with students who are interested in contributing to open source. Processing is participating again in [Google Summer of Code](https://summerofcode.withgoogle.com/) for ~~2022~~ (2023). Here is how to apply.
+The Processing Foundation works each summer with students who are interested in contributing to open source. 
+
+Processing is participating again in [Google Summer of Code](https://summerofcode.withgoogle.com/) for 2023 (Pending announcement on February 22nd). Here is how to apply.
 * [Google Summer of Code website](https://summerofcode.withgoogle.com/)
 * [Processing Foundation GSoC Page](https://summerofcode.withgoogle.com/organizations/6670663730855936/)
 * [Processing Forum](https://discourse.processing.org/c/summer-of-code) for guidance on developing proposals
