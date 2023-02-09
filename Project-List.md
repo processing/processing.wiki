@@ -358,7 +358,7 @@ Based on the early Language Server Support [TBD]
 ### + Export from PDE to native Java project
 [TBD]
 
-## Friendlier Error Messages for Processing
+### Friendlier Error Messages for Processing
 The goal of this project is to improve the error messages for Processing, making it more user-friendly, similar to the p5.js Friendly Error System (FES). The current system for catching and rewriting error messages in Processing could be more expansive and this project aims to address that.
 * **Expected Outcomes:** An improved error messaging system in Processing that is more user-friendly and provides more informative error messages.
 * **Skills Required:** Knowledge of Java and some technical writing ability.
