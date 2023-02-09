@@ -476,7 +476,7 @@ Currently, the website includes a number introductory tutorials on a range of to
 
 ## 🐍 Processing Python
 
-### + Native Python and Processing
+### + Native Python and Processing (p5py)
 We have started work on [a native (C Python) version of
 Processing](https://github.com/p5py/p5). While it doesn't have the
 advantage of library support that we get from the current Jython-based
@@ -514,7 +514,7 @@ additional progress in 2023.
 * **Expected Size of Project:** Either 175 or 350 hours
 * **Difficulty:** advanced
 
-### + py5
+### + Processing for Python 3.8+ with JPype (py5)
 
 [py5](https://py5.ixora.io/) is a new version of Processing for Python 3.8+. It makes the Java Processing jars available to the CPython interpreter using [JPype](https://github.com/jpype-project/jpype). It can do just about everything Processing can do, except with Python instead of Java code.
 
