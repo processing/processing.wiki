@@ -520,15 +520,7 @@ additional progress in 2023.
 
 The goal of py5 is to create a new version of Processing that is integrated into the Python ecosystem. Built into the library are thoughtful choices about how to best get py5 to work with other popular Python libraries such as numpy or Pillow.
 
-#### Beginner Documentation
-
-Write py5 tutorials and how-tos documentation to support creative coders new to Python and/or new to the Processing ecosystem.
-
-* **Expected Outcomes:** Collection of tutorials and how-tos on a range of topics, similar to what is available for [processing.py](https://py.processing.org/tutorials/) or [the text tutorials for Processing](https://processing.org/tutorials/)
-* **Skills Required:** Python programming; helpful to be familiar with markdown and Jupyter
-* **Possible Mentors:** Tristan Bunn (@tabreturn); Jim Schmitz (@hx2A)
-* **Expected Size of Project:** Either 175 or 350 hours
-* **Difficulty:** intermediate
+[TBD]
 
 ## 🦅 Swift Processing
 
