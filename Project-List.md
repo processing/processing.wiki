@@ -264,10 +264,10 @@ Currently, there exists [designs](https://scene.zeplin.io/project/55f746c54a02e1
 * What does a simplified version of the editor look like that works on mobile?
 * What are iterative steps to get here?
 * Offline mode could help with this.
-* Expected Outcomes: Improved functionality of web editor on tablets and phones
-* Skills Required: UX/UI Design, Javascript, HTML, React, Github
-* Possible Mentors: Shuju Lin, TBD
-* Difficulty: Intermediate
+* **Expected Outcomes**: Improved functionality of web editor on tablets and phones
+* **Skills Required**: UX/UI Design, Javascript, HTML, React, Github
+* **Possible Mentors**: Shuju Lin, TBD
+* **Difficulty**: Intermediate
 
 ### + Asset Uploading Improvements
 The web editor supports the usage of images, videos, and other assets. There are a few open tickets to improve this workflow:
@@ -275,47 +275,46 @@ The web editor supports the usage of images, videos, and other assets. There are
 * [p5.js-web-editor#673](https://github.com/processing/p5.js-web-editor/issues/673) - upload a folder of assets
 * [p5.js-web-editor#387](https://github.com/processing/p5.js-web-editor/issues/387) - upload files by entering a url
 * bugfixes, including [p5.js-web-editor#377](https://github.com/processing/p5.js-web-editor/issues/377), [p5.js-web-editor#403](https://github.com/processing/p5.js-web-editor/issues/403), [p5.js-web-editor#496](https://github.com/processing/p5.js-web-editor/issues/496), [p5.js-web-editor#645](https://github.com/processing/p5.js-web-editor/issues/645)
-* Expected Outcomes: Improved asset uploading workflow
-* Skills Required: JavaScript, HTML, React, CSS, Github
-* Possible Mentors: Rachel Lim
-* Difficulty: Intermediate
+* **Expected Outcomes**: Improved asset uploading workflow
+* **Skills Required**: JavaScript, HTML, React, CSS, Github
+* **Possible Mentors**: Rachel Lim
+* **Difficulty**: Intermediate
 
 ### + Internationalization and Localization 
 Currently the p5.js website supports translations for Spanish and Simplified Chinese; however, the web editor includes no translations. This project would add the framework for adding internationalization, and add the mostly finished translations for Spanish.
-* Expected Outcomes: Integration of a React internationalization library, and addition of one translation
-* Skills Required: JavaScript, HTML, React, Github
-* Possible Mentors: Rachel Lim
-* Difficulty: Intermediate
+* **Expected Outcomes**: Integration of a React internationalization library, and addition of one translation
+* **Skills Required**: JavaScript, HTML, React, Github
+* **Possible Mentors**: Rachel Lim
+* **Difficulty**: Intermediate
 
 ### + Add Ability to Make Sketches Private
 Captured as [processing/p5.js-web-editor#91](https://github.com/processing/p5.js-web-editor/issues/91). Currently, all projects are public. This project would allow users to make sketches private if they chose. A possible advanced feature could authorize certain users to see a sketch.
-* Expected Outcomes: a public/private switch for all sketches
-* Skills Required: JavaScript, HTML, CSS, Github
-* Possible Mentors: Rachel Lim
-* Difficulty: Intermediate
+* **Expected Outcomes**: a public/private switch for all sketches
+* **Skills Required**: JavaScript, HTML, CSS, Github
+* **Possible Mentors**: Rachel Lim
+* **Difficulty**: Intermediate
 
 ### + Accessibility
-* Reviewing current state of app for keyboard users
+* Reviewing current state of application for keyboard users
 * Reviewing functionality with p5.accessibility library
 * Color contrast review (there are some open issues)
-* Possible Mentors: TBD
-* Difficulty: Intermediate
+* **Possible Mentors**: TBD
+* **Difficulty**: Intermediate
 
 
 ### + Contributor Experience Improvements
 * Design principles document, as reference [p5.js design principles](https://github.com/processing/p5.js/edit/master/developer_docs/design_principles.md)
-* Issue label management, and an actual system
+* Issue label management
 * Developer/Designer Outreach
 * File Structure Documentation
-* Possible Mentors: Rachel Lim
-* Difficulty: Easy to Intermediate
+* **Difficulty**: Easy to Intermediate
 
 ### + Adding Test Coverage
 Currently the framework exists for adding tests, using [Enzyme](https://airbnb.io/enzyme/) and [Jest](https://jestjs.io/). This is a great project as it would make contributing to the web editor easier, and is self-contained and modular, which makes it easy for a variety of skill levels to work on it.
-* Expected Outcomes: Testing files added to web editor repository
-* Skills Required: JavaScript, HTML, CSS, Github
-* Possible Mentors: Rachel Lim
-* Difficulty: Intermediate
+* **Expected Outcomes**: Testing files added to web editor repository
+* **Skills Required**: JavaScript, HTML, CSS, Github
+* **Possible Mentors**: Rachel Lim
+* **Difficulty**: Intermediate
 
 
 
