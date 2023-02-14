@@ -292,7 +292,7 @@ Captured as [processing/p5.js-web-editor#91](https://github.com/processing/p5.js
 * Expected Outcomes: a public/private switch for all sketches
 * Skills Required: JavaScript, HTML, CSS, Github
 * Possible Mentors: Rachel Lim
-* Difficulty: Easy
+* Difficulty: Intermediate
 
 ### + Accessibility
 * Reviewing current state of app for keyboard users
