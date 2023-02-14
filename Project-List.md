@@ -58,9 +58,9 @@ The Processing Foundation participated in GSoC from 2011-2015 and 2017-2021. To 
     + [+ Addon Library Development](#--addon-library-development)
   * [💕 p5.js Web Editor](#-p5js-web-editor)
     + [+ Mobile/Responsive Design Implementation](#-mobileresponsive-design-implementation)
-    + [+ Internationalization and Localization](#-internationalization-and-localization)
-    + [+ Add ability to make sketches private](#-add-ability-to-make-sketches-private)
     + [+ Asset Loading Improvements](#-asset-loading-improvements)
+    + [+ Internationalization and Localization](#-internationalization-and-localization)
+    + [+ Add Ability to Make Sketches Private](#-add-ability-to-make-sketches-private)
     + [+ Accessibility](#-accessibility)
     + [+ Contributor Experience Improvements](#-contributor-experience-improvements)
     + [+ Adding Test Coverage](#-adding-test-coverage)
@@ -287,7 +287,7 @@ Currently the p5.js website supports translations for Spanish and Simplified Chi
 * Possible Mentors: Rachel Lim
 * Difficulty: Intermediate
 
-### + Add ability to make sketches private
+### + Add Ability to Make Sketches Orivate
 Captured as [processing/p5.js-web-editor#91](https://github.com/processing/p5.js-web-editor/issues/91). Currently, all projects are public. This project would allow users to make sketches private if they chose. A possible advanced feature could authorize certain users to see a sketch.
 * Expected Outcomes: a public/private switch for all sketches
 * Skills Required: JavaScript, HTML, CSS, Github
