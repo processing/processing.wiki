@@ -1,4 +1,4 @@
-Welcome! This page contains a list of ideas and how you can help contribute to the [Processing Foundation's](https://processingfoundation.org/) work on [Processing](https://processing.org), [p5.js](http://p5js.org), [Processing for Android](http://android.processing.org/), [processing.py](http://py.processing.org) (and other Python implementations, [p5py](https://p5.readthedocs.io) and [py5](https://py5.ixora.io/)), and/or [Processing for ARM](https://pi.processing.org).
+Welcome! This page contains a list of ideas and how you can help contribute to the [Processing Foundation's](https://processingfoundation.org/) work on [Processing](https://processing.org), [p5.js](http://p5js.org), [Processing for Android](http://android.processing.org/), [processing.py](http://py.processing.org) (and other Python implementations, [p5py](https://p5.readthedocs.io) and [py5](https://py5coding.org/)), and/or [Processing for ARM](https://pi.processing.org).
 
 For all of our projects, it's incredibly important that things are kept as simple and user-friendly as possible. Our work is not for developers, it's for people who are less familiar with code, and/or just want to get things done. We're far less interested in features to make the environments more powerful for advanced users than we are in features that make it easier to handle tasks that are common for a wide range of our audience.
 
@@ -508,7 +508,16 @@ additional progress in 2023.
 
 The goal of py5 is to create a new version of Processing that is integrated into the Python ecosystem. Built into the library are thoughtful choices about how to best get py5 to work with other popular Python libraries such as numpy or Pillow.
 
-[TBD]
+#### Develop and Organize py5 Example Code
+
+* Expected Outcomes:
+  * Provide py5 example code to users through the py5 Thonny Extension plugin. This project idea has two parts:
+    * Add an interface to the Thonny extension plugin that has similar functionality as the Processing PDE’s example code interface
+    * Organize and expand upon the existing py5 example code to create a comprehensive collection of example code for coders of all skill levels
+* Skills Required: Python coding & basic knowledge of py5
+* Possible Mentors: [@villares](http://github.com/villares) & [@hx2A](http://github.com/hx2A)
+* Expected Size of Project: Either 175 or 350 hours
+* Difficulty: Intermediate
 
 ## 🦅 Swift Processing
 
