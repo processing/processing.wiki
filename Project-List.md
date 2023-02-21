@@ -504,7 +504,7 @@ additional progress in 2023.
 
 ### + Processing for Python 3.8+ with JPype (py5)
 
-[py5](https://py5.ixora.io/) is a new version of Processing for Python 3.8+. It makes the Java Processing jars available to the CPython interpreter using [JPype](https://github.com/jpype-project/jpype). It can do just about everything Processing can do, except with Python instead of Java code.
+[py5](https://py5coding.org/) is a new version of Processing for Python 3.8+. It makes the Java Processing jars available to the CPython interpreter using [JPype](https://github.com/jpype-project/jpype). It can do just about everything Processing can do, except with Python instead of Java code.
 
 The goal of py5 is to create a new version of Processing that is integrated into the Python ecosystem. Built into the library are thoughtful choices about how to best get py5 to work with other popular Python libraries such as numpy or Pillow.
 
@@ -518,6 +518,10 @@ The goal of py5 is to create a new version of Processing that is integrated into
 * Possible Mentors: [@villares](http://github.com/villares) & [@hx2A](http://github.com/hx2A)
 * Expected Size of Project: Either 175 or 350 hours
 * Difficulty: Intermediate
+
+* **References:**
+  * [py5 official documentation](https://py5coding.org/)
+  * [Large collection of Processing Python mode examples being converted to py5](https://github.com/villares/py5examples/tree/processing-python-mode-examples/examples-from-Processing-Python-mode)
 
 ## 🦅 Swift Processing
 
