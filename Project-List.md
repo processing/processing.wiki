@@ -103,6 +103,13 @@ The Processing Foundation participated in GSoC from 2011-2015 and 2017-2021. To 
 
 # Project ideas
 
+
+> ⚠ IMPORTANT ⚠ Please note that some of the projects below are listed as **TBD** (to be done). This means they are not yet finalized and may not have an available mentor. 
+> 
+> As an applicant, you are encouraged to focus on the projects that have an attached mentor and reach out to them for clarification or guidance. 
+> 
+> If you are still interested in proposing a project marked as TBD, please make sure to reach out on [the Processing Foundation forum](https://discourse.processing.org/c/summer-of-code/26) to check if a mentor will be available for that project before submitting a proposal. This will increase your chances of success and ensure that you have the support you need during the program.
+
 ## 🌸 p5.js
 
 [p5.js](http://p5js.org) is a JavaScript library that starts with the original goal of Processing, to make coding accessible for artists, designers, educators, beginners, and reinterprets this for today's web. Using the original metaphor of a software sketchbook, p5.js has a full set of drawing functionality. However, you’re not limited to your drawing canvas, you can think of your whole browser page as your sketch! p5.js has addon libraries that make it easy to interact with other HTML5 objects, including text, input, video, webcam, and sound. p5.js is a new interpretation of Processing, not an emulation or port, and it is in active development.
