@@ -66,17 +66,17 @@ The Processing Foundation participated in GSoC from 2011-2015 and 2017-2021. To 
     - [Contributor Experience Improvements](#contributor-experience-improvements)
     - [Adding Test Coverage](#adding-test-coverage)
   - [💙 Processing](#-processing)
-    - [Development Environment: Processing Language Server](#development-environment-processing-language-server)
-    - [Processing VSCode Plugin](#processing-vscode-plugin)
-    - [Custom browser protocol support](#custom-browser-protocol-support)
-    - [Export from PDE to native Java project](#export-from-pde-to-native-java-project)
-    - [Improve accessibility of the Processing.org website](#improve-accessibility-of-the-processingorg-website)
     - [Friendlier Error Messages for Processing](#friendlier-error-messages-for-processing)
-    - [Improving the Library Contribution Workflow for Processing](#improving-the-library-contribution-workflow-for-processing)
-    - [Unity Processing Library](#unity-processing-library)
     - [Cross-platform mobile dev in Dart (Flutter mode)](#cross-platform-mobile-dev-in-dart-flutter-mode)
     - [Update the Shader mode for Processing4](#update-the-shader-mode-for-processing4)
-    - [Library Development](#library-development)
+    - [Processing VSCode Plugin (TBD)](#processing-vscode-plugin-tbd)
+    - [Custom browser protocol support (TBD)](#custom-browser-protocol-support-tbd)
+    - [Export from PDE to native Java project (TBD)](#export-from-pde-to-native-java-project-tbd)
+    - [Improve accessibility of the Processing.org website (TBD)](#improve-accessibility-of-the-processingorg-website-tbd)
+    - [Development Environment: Processing Language Server (TBD)](#development-environment-processing-language-server-tbd)
+    - [Improving the Library Contribution Workflow for Processing (TBD)](#improving-the-library-contribution-workflow-for-processing-tbd)
+    - [Unity Processing Library (TBD)](#unity-processing-library-tbd)
+    - [Library Development (TBD)](#library-development-tbd)
   - [🤖 Processing for Android](#-processing-for-android)
     - [Kotlin support (Android Mode)](#kotlin-support-android-mode)
     - [Game controller library (Android Mode)](#game-controller-library-android-mode)
@@ -93,7 +93,7 @@ The Processing Foundation participated in GSoC from 2011-2015 and 2017-2021. To 
       - [Develop and Organize py5 Example Code](#develop-and-organize-py5-example-code)
   - [🦅 Swift Processing](#-swift-processing)
     - [Tutorial / Example Content](#tutorial--example-content)
-    - [Library Development](#library-development-1)
+    - [Library Development](#library-development)
 - [👷‍♀️ Ongoing Projects](#️-ongoing-projects)
   - [Processing](#processing)
     - [OpenGL Ideas](#opengl-ideas)
@@ -102,7 +102,6 @@ The Processing Foundation participated in GSoC from 2011-2015 and 2017-2021. To 
     - [Smaller, Isolated Projects and Fixes](#smaller-isolated-projects-and-fixes)
 
 # Project ideas
-
 
 > ⚠ IMPORTANT ⚠ Please note that some of the projects below are listed as **TBD** (to be done). This means they are not yet finalized and may not have an available mentor. 
 > 
@@ -336,26 +335,6 @@ Processing has a extensive community of users, with 250,000 unique users every m
 
 For more information on how to contribute to the Processing project, read our [Contribution guidelines](https://github.com/processing/processing4/blob/main/CONTRIBUTING.md).
 
-### Development Environment: Processing Language Server
-The Processing Development Environment (PDE) is currently built in Java, using custom components that make use of Java's “Swing” library, which is even more outdated now than when it was first released. Long-term we are considering moving to a JavaScript-based solution for the UI portions that would **1)** Open up more people to contribute to its further development, **2)** Provide better support for building the UI, **3)** Have more visually consistent cross-platform results, and **4)** Provide other ways to make the PDE available. In order for this to happen, we have created a [Processing Language Server](https://github.com/processing-language-server/LS4P) (Still in Beta) that allows for sophisticated integration with existing code editors like VSCode, Atom, etc. This project primarily focused on taking the code from the [Processing 4 repository](https://github.com/processing/processing4) and reworking the [Java Mode classes](https://github.com/processing/processing4/tree/master/java/src/processing/mode/java) to update the existing [LS4P](https://github.com/processing-language-server/LS4P), this can also involve some performance improvements and architectural changes on LS4P. Currently, LS4P only supports Core Java Mode classes, we would love to see it getting extended to other Modes and contributed libraries as well.
-* **Expected Outcomes:** Improvements on existing Processing Language Server .i.e., [LS4P](https://github.com/processing-language-server/LS4P).
-* Skills Required: Java, TypeScript, Good Debugging skills and some experience with trees (in specific AST (Abstract Syntax Tree)) and Parsers would be most welcome.
-* **Possible Mentors:** Ben Fry, Casey Reas, [Syam Sundar K](mailto:k.syamsundar21@gmail.com).
-* **Expected Size of Project:** Either 175 or 350 hours
-* **Difficulty:** Intermediate / Advanced.
-
-### Processing VSCode Plugin
-Based on the early Language Server Support [TBD]
-
-### Custom browser protocol support
-[TBD]
-
-### Export from PDE to native Java project
-[TBD]
-
-### Improve accessibility of the Processing.org website
-[TBD]
-
 ### Friendlier Error Messages for Processing
 The goal of this project is to improve the error messages for Processing, making it more user-friendly, similar to the p5.js Friendly Error System (FES). The [current system for catching and rewriting error messages](https://github.com/processing/processing4/blob/main/java/src/processing/mode/java/preproc/PreprocessIssueMessageSimplifier.java) in Processing could be more expansive and this project aims to address that.
 * **Expected Outcomes:** An improved error messaging system in Processing that is more user-friendly and provides more informative error messages.
@@ -363,22 +342,6 @@ The goal of this project is to improve the error messages for Processing, making
 * **Possible Mentor:** Sam Pottinger
 * **Expected Size of Project:** 175 hours
 * **Difficulty:** Intermediate
-
-### Improving the Library Contribution Workflow for Processing
-This project aims to improve the library contribution workflow for Processing by automating the deployment of documentation and making it more accessible for contributors. The new library contribution process will be based on the [Gradle-based library template](https://github.com/codeanticode/processing-library-template-gradle) contributed by Andres Colubri.
-* **Expected Outcomes:** Upon completion of the project, the library contribution process will be streamlined and modernized, with automated deployment of library documentation to GitHub Pages and a more accessible process for submitting libraries for review. The [library contribution documentation](https://github.com/processing/processing/wiki/Library-Overview) should be updated to reflect those changes, including a migration guide to help library creators move from the old [Ant-based template](https://github.com/processing/processing-library-template).
-* **Skills Required:** Knowledge of GitHub Workflows, and GitHub Pages. Familiarity with JavaDoc and Gradle are a plus.
-* **Possible Mentors:** Elie Zananiri
-* **Expected Size of Project:** 175 hours
-* **Difficulty:** Intermediate
-
-### Unity Processing Library
-This project aims to create a library/package in Unity that allows users to create scripts in a Processing-like language. This should be achieved by creating a new implementation of the Processing API in C#.
-* **Expected Outcomes:** Upon completion of the project, users will be able to write Processing scripts in Unity and utilize the functionality offered by the Processing API in combination with Unity's scripting API.
-* **Skills Required:** Strong understanding of C#, experience with Unity, and knowledge of the Processing language and API.
-* **Possible Mentors:** TBD
-* **Expected Size of Project:** 175 hours
-* **Difficulty:** Advanced
 
 ### Cross-platform mobile dev in Dart (Flutter mode)
 This could build upon the [proof-of-concept Dart package](https://github.com/codeanticode/p5.dart) by Andres Colubri that implements a few functions from the Processing API.
@@ -400,13 +363,47 @@ This could build upon the [proof-of-concept Dart package](https://github.com/cod
 * **Expected Size of Project:** Either 175 or 350 hours
 * **Difficulty:** intermediate
 
-### Library Development
+### Processing VSCode Plugin (TBD)
+Based on the early Language Server Support
+
+### Custom browser protocol support (TBD)
+
+### Export from PDE to native Java project (TBD)
+
+### Improve accessibility of the Processing.org website (TBD)
+
+
+### Development Environment: Processing Language Server (TBD)
+The Processing Development Environment (PDE) is currently built in Java, using custom components that make use of Java's “Swing” library, which is even more outdated now than when it was first released. Long-term we are considering moving to a JavaScript-based solution for the UI portions that would **1)** Open up more people to contribute to its further development, **2)** Provide better support for building the UI, **3)** Have more visually consistent cross-platform results, and **4)** Provide other ways to make the PDE available. In order for this to happen, we have created a [Processing Language Server](https://github.com/processing-language-server/LS4P) (Still in Beta) that allows for sophisticated integration with existing code editors like VSCode, Atom, etc. This project primarily focused on taking the code from the [Processing 4 repository](https://github.com/processing/processing4) and reworking the [Java Mode classes](https://github.com/processing/processing4/tree/master/java/src/processing/mode/java) to update the existing [LS4P](https://github.com/processing-language-server/LS4P), this can also involve some performance improvements and architectural changes on LS4P. Currently, LS4P only supports Core Java Mode classes, we would love to see it getting extended to other Modes and contributed libraries as well.
+* **Expected Outcomes:** Improvements on existing Processing Language Server .i.e., [LS4P](https://github.com/processing-language-server/LS4P).
+* Skills Required: Java, TypeScript, Good Debugging skills and some experience with trees (in specific AST (Abstract Syntax Tree)) and Parsers would be most welcome.
+* **Possible Mentors:** Ben Fry, Casey Reas
+* **Expected Size of Project:** Either 175 or 350 hours
+* **Difficulty:** Intermediate / Advanced.
+
+### Improving the Library Contribution Workflow for Processing (TBD)
+This project aims to improve the library contribution workflow for Processing by automating the deployment of documentation and making it more accessible for contributors. The new library contribution process will be based on the [Gradle-based library template](https://github.com/codeanticode/processing-library-template-gradle) contributed by Andres Colubri.
+* **Expected Outcomes:** Upon completion of the project, the library contribution process will be streamlined and modernized, with automated deployment of library documentation to GitHub Pages and a more accessible process for submitting libraries for review. The [library contribution documentation](https://github.com/processing/processing/wiki/Library-Overview) should be updated to reflect those changes, including a migration guide to help library creators move from the old [Ant-based template](https://github.com/processing/processing-library-template).
+* **Skills Required:** Knowledge of GitHub Workflows, and GitHub Pages. Familiarity with JavaDoc and Gradle are a plus.
+* **Possible Mentors:** Elie Zananiri
+* **Expected Size of Project:** 175 hours
+* **Difficulty:** Intermediate
+
+### Unity Processing Library (TBD)
+This project aims to create a library/package in Unity that allows users to create scripts in a Processing-like language. This should be achieved by creating a new implementation of the Processing API in C#.
+* **Expected Outcomes:** Upon completion of the project, users will be able to write Processing scripts in Unity and utilize the functionality offered by the Processing API in combination with Unity's scripting API.
+* **Skills Required:** Strong understanding of C#, experience with Unity, and knowledge of the Processing language and API.
+* **Possible Mentors:** TBD
+* **Expected Size of Project:** 175 hours
+* **Difficulty:** Advanced
+
+### Library Development (TBD)
 Is there something you think Processing should do, but it currently doesn't?  Processing can be extended through [libraries](https://processing.org/reference/libraries/) and we're always looking for contributions.  Instructions for building libraries are here on the [GitHub wiki](https://github.com/processing/processing/wiki). Past GSoC library projects include an [Image Processing Library to Ease Differentiation of Colors for People with Colorblindness](https://medium.com/@ProcessingOrg/image-processing-library-to-ease-differentiation-of-colors-for-people-with-colorblindness-cc550f0670e0) and [Kinect v2 Processing library for Windows](http://codigogenerativo.com/kinectpv2/).
 * **Expected Outcomes:**
    * A github repository with library code, examples, and documentation.
    * Packaging and release of library via the Processing contributions manager 
 * **Skills Required:** Java Development
-* **Possible Mentors:** Daniel Shiffman
+* **Possible Mentors:** 
 * **Expected Size of Project:** Either 175 or 350 hours
 * **Difficulty:** intermediate
 
