@@ -40,7 +40,7 @@ The Processing Foundation participated in GSoC from 2011-2015 and 2017-2021. To 
 # Projects Table of Contents
 
 - [Project ideas](#project-ideas)
-  - [🌸 p5.js](#p5js)
+  - [🌸 p5.js](#-p5js)
     - [Resolve Issues / Fix Bugs  (High Priority!)](#resolve-issues--fix-bugs--high-priority)
     - [Support shader-based filters in p5.js](#support-shader-based-filters-in-p5js)
     - [Add the ability to create `p5.Geometry` using existing drawing commands](#add-the-ability-to-create-p5geometry-using-existing-drawing-commands)
