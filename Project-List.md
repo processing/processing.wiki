@@ -67,6 +67,7 @@ The Processing Foundation participated in GSoC from 2011-2015 and 2017-2021. To 
     - [Adding Test Coverage](#adding-test-coverage)
   - [💙 Processing](#-processing)
     - [Friendlier Error Messages for Processing](#friendlier-error-messages-for-processing)
+    - [Improving the Library Contribution Workflow for Processing](#improving-the-library-contribution-workflow-for-processing)
     - [Cross-platform mobile dev in Dart (Flutter mode)](#cross-platform-mobile-dev-in-dart-flutter-mode)
     - [Update the Shader mode for Processing4](#update-the-shader-mode-for-processing4)
     - [Processing VSCode Plugin (TBD)](#processing-vscode-plugin-tbd)
@@ -74,7 +75,6 @@ The Processing Foundation participated in GSoC from 2011-2015 and 2017-2021. To 
     - [Export from PDE to native Java project (TBD)](#export-from-pde-to-native-java-project-tbd)
     - [Improve accessibility of the Processing.org website (TBD)](#improve-accessibility-of-the-processingorg-website-tbd)
     - [Development Environment: Processing Language Server (TBD)](#development-environment-processing-language-server-tbd)
-    - [Improving the Library Contribution Workflow for Processing (TBD)](#improving-the-library-contribution-workflow-for-processing-tbd)
     - [Unity Processing Library (TBD)](#unity-processing-library-tbd)
     - [Library Development (TBD)](#library-development-tbd)
   - [🤖 Processing for Android](#-processing-for-android)
@@ -343,6 +343,14 @@ The goal of this project is to improve the error messages for Processing, making
 * **Expected Size of Project:** 175 hours
 * **Difficulty:** Intermediate
 
+### Improving the Library Contribution Workflow for Processing
+This project aims to improve the library contribution workflow for Processing by automating the deployment of documentation and making it more accessible for contributors. The new library contribution process will be based on the [Gradle-based library template](https://github.com/codeanticode/processing-library-template-gradle) contributed by Andres Colubri.
+* **Expected Outcomes:** Upon completion of the project, the library contribution process will be streamlined and modernized, with automated deployment of library documentation to GitHub Pages and a more accessible process for submitting libraries for review. The [library contribution documentation](https://github.com/processing/processing/wiki/Library-Overview) should be updated to reflect those changes, including a migration guide to help library creators move from the old [Ant-based template](https://github.com/processing/processing-library-template).
+* **Skills Required:** Knowledge of GitHub Workflows, and GitHub Pages. Familiarity with JavaDoc and Gradle are a plus.
+* **Possible Mentors:** Elie Zananiri
+* **Expected Size of Project:** 175 hours
+* **Difficulty:** Intermediate
+
 ### Cross-platform mobile dev in Dart (Flutter mode)
 This could build upon the [proof-of-concept Dart package](https://github.com/codeanticode/p5.dart) by Andres Colubri that implements a few functions from the Processing API.
 * **Expected Outcomes:**
@@ -380,14 +388,6 @@ The Processing Development Environment (PDE) is currently built in Java, using c
 * **Possible Mentors:** Ben Fry, Casey Reas
 * **Expected Size of Project:** Either 175 or 350 hours
 * **Difficulty:** Intermediate / Advanced.
-
-### Improving the Library Contribution Workflow for Processing (TBD)
-This project aims to improve the library contribution workflow for Processing by automating the deployment of documentation and making it more accessible for contributors. The new library contribution process will be based on the [Gradle-based library template](https://github.com/codeanticode/processing-library-template-gradle) contributed by Andres Colubri.
-* **Expected Outcomes:** Upon completion of the project, the library contribution process will be streamlined and modernized, with automated deployment of library documentation to GitHub Pages and a more accessible process for submitting libraries for review. The [library contribution documentation](https://github.com/processing/processing/wiki/Library-Overview) should be updated to reflect those changes, including a migration guide to help library creators move from the old [Ant-based template](https://github.com/processing/processing-library-template).
-* **Skills Required:** Knowledge of GitHub Workflows, and GitHub Pages. Familiarity with JavaDoc and Gradle are a plus.
-* **Possible Mentors:** Elie Zananiri
-* **Expected Size of Project:** 175 hours
-* **Difficulty:** Intermediate
 
 ### Unity Processing Library (TBD)
 This project aims to create a library/package in Unity that allows users to create scripts in a Processing-like language. This should be achieved by creating a new implementation of the Processing API in C#.
