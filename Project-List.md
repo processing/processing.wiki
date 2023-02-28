@@ -128,7 +128,7 @@ We highly recommend selecting several open issues tagged with "[`Area:Image`](ht
 
 * **Expected Outcomes:** Improvement of p5.js `Area:Image` code and documentation
 * **Skills Required:** JavaScript, familiarity with Github or version control
-* **Possible Mentors:** TBD
+* **Possible Mentors:** Caleb Foss
 * **Expected Size of Project:** Either 175 or 350 hours
 * **Difficulty:** intermediate, advanced
 
@@ -137,7 +137,7 @@ We highly recommend selecting several open issues tagged with "[`Area:Typography
 
 * **Expected Outcomes:** Improvement of p5.js `Area:Typography` code and documentation
 * **Skills Required:** JavaScript, familiarity with Github or version control
-* **Possible Mentors:** TBD
+* **Possible Mentors:** Caleb Foss
 * **Expected Size of Project:** Either 175 or 350 hours
 * **Difficulty:** intermediate, advanced
 
@@ -201,7 +201,7 @@ When you draw shapes in p5 using `beginShape`/`endShape`, all the shape data is 
 We would like to build on current [accessibility infrastructure](https://p5js.org/contributor-docs/#/web_accessibility) and expand the accessible outputs in any of the following directions: support whole canvas meaning-making in library generated-descriptions by describing relationships between shapes (improve library generated grid output to better represent shape areas and shape overlapping), add feature to library to easily download canvas graphics as SVG files, extend library generated descriptions to 3D graphics. This is an exciting learning opportunity as we expect that regardless of interest all participants will write unit tests and document accessibility functions in contributor docs, test accessibility functions and make decisions based on user experiences.
 * **Expected Outcomes:** Updated p5.js accessibility functions & well documented new accessibility functions
 * **Skills Required:** JavaScript, HTML, GitHub version control & user testing. If interested in 3D graphics and accessibility, WebGL experience is required. 
-* **Possible Mentors:** Claire Kearney-Volpe, and TBD
+* **Possible Mentors:** Claire Kearney-Volpe, Caleb Foss, and TBD
 * **Expected Size of Project:** Either 175 or 350 hours
 * **Difficulty:** intermediate or advanced
 
@@ -209,7 +209,7 @@ We would like to build on current [accessibility infrastructure](https://p5js.or
 We would like to continue the push for accessibility within the p5.js project and community. The most promising approaches are to continue to adapt documentation to use p5.js core accessibility functions, revising accessibility of tutorials and learn examples of p5 website to use accessibility functions, write tutorials, and test, refine and document the new alt-text features
 * **Expected Outcomes:** Updated p5js.org tutorials, documentation, and learn examples. Accessibility audit of site.
 * **Skills Required:** JavaScript, HTML, CSS, communication skills
-* **Possible Mentors:** Claire Kearney-Volpe, and TBD
+* **Possible Mentors:** Claire Kearney-Volpe, Caleb Foss, and TBD
 * **Expected Size of Project:** Either 175 or 350 hours
 * **Difficulty:** beginner or intermediate
 
