@@ -163,7 +163,7 @@ These are just examples to help kickstart the creative process but we welcome pr
 
 * **Expected Outcomes:** Implementation of expanded functionality or performance improvement for WebGL mode, updated documentation, and tests
 * **Skills Required:** JavaScript, experience with WebGL or GL programming, familiarity with Github or version control
-* **Possible Mentors:** Dave Pagurek, Adam Ferriss
+* **Possible Mentors:** Dave Pagurek, Adam Ferriss, Austin Slominski
 * **Expected Size of Project:** Either 175 or 350 hours
 * **Difficulty:** intermediate, advanced
 
@@ -183,7 +183,7 @@ Currently, p5's filters work by looping through each pixel on the screen. [By us
 
 * **Expected Outcomes:** Implementation of `filter(yourShader)`, and time permitting, integration of [existing shader implementations of existing filters](https://github.com/aferriss/p5jsShaderExamples)
 * **Skills Required:** JavaScript, experience with WebGL or GL programming, familiarity with Github or version control
-* **Possible Mentors:** Dave Pagurek, Adam Ferriss
+* **Possible Mentors:** Dave Pagurek, Adam Ferriss, Austin Slominski
 * **Expected Size of Project:** 350 hours
 * **Difficulty:** advanced
 
@@ -192,7 +192,7 @@ When you draw shapes in p5 using `beginShape`/`endShape`, all the shape data is 
 
 * **Expected Outcomes:** Implementation of methods to create
 * **Skills Required:** JavaScript, experience with WebGL or GL programming, familiarity with Github or version control
-* **Possible Mentors:** Dave Pagurek, Adam Ferriss
+* **Possible Mentors:** Dave Pagurek, Adam Ferriss, Austin Slominski
 * **Expected Size of Project:** 350 hours
 * **Difficulty:** intermediate/advanced
 
@@ -265,7 +265,7 @@ Currently, there exists [designs](https://scene.zeplin.io/project/55f746c54a02e1
 * Offline mode could help with this.
 * **Expected Outcomes**: Improved functionality of web editor on tablets and phones
 * **Skills Required**: UX/UI Design, Javascript, HTML, React, Github
-* **Possible Mentors**: Shuju Lin, TBD
+* **Possible Mentors**: Shuju Lin, TBD, Austin Slominski
 * **Difficulty**: Intermediate
 
 ### Asset Uploading Improvements
@@ -276,7 +276,7 @@ The web editor supports the usage of images, videos, and other assets. There are
 * bugfixes, including [p5.js-web-editor#377](https://github.com/processing/p5.js-web-editor/issues/377), [p5.js-web-editor#403](https://github.com/processing/p5.js-web-editor/issues/403), [p5.js-web-editor#496](https://github.com/processing/p5.js-web-editor/issues/496), [p5.js-web-editor#645](https://github.com/processing/p5.js-web-editor/issues/645)
 * **Expected Outcomes**: Improved asset uploading workflow
 * **Skills Required**: JavaScript, HTML, React, CSS, Github
-* **Possible Mentors**: Rachel Lim
+* **Possible Mentors**: Rachel Lim, Austin Slominski
 * **Difficulty**: Intermediate
 
 ### Internationalization and Localization 
