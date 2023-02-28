@@ -113,22 +113,74 @@ The Processing Foundation participated in GSoC from 2011-2015 and 2017-2021. To 
 
 [p5.js](http://p5js.org) is a JavaScript library that starts with the original goal of Processing, to make coding accessible for artists, designers, educators, beginners, and reinterprets this for today's web. Using the original metaphor of a software sketchbook, p5.js has a full set of drawing functionality. However, you’re not limited to your drawing canvas, you can think of your whole browser page as your sketch! p5.js has addon libraries that make it easy to interact with other HTML5 objects, including text, input, video, webcam, and sound. p5.js is a new interpretation of Processing, not an emulation or port, and it is in active development.
 
-_**When proposing p5.js projects, please read through our [access statement](https://github.com/processing/p5.js/blob/main/contributor_docs/access.md) and be sure to include in your proposal an explanation of how your project will expand access.**_
+_**When proposing p5.js projects, please read through our [access statement](https://github.com/processing/p5.js/blob/main/contributor_docs/access.md) and be sure to include in your proposal an explanation of how your project will expand access. There are a number of [open issues on GitHub](https://github.com/processing/p5.js/issues). Any of these could be packaged together as a GSoC proposal for a project. We recommend selecting several issues that are in one area of the project. ⚠️ GSoC p5.js proposals addressing the existing issues will be given high priority.⚠️ **_
 
-### Resolve Issues / Fix Bugs  (High Priority!)
-There are a number of [open issues on GitHub](https://github.com/processing/p5.js/issues). Any of these could be packaged together as a GSoC proposal for a project. We recommend selecting several issues that are in one area/domain of the project. GSoC p5.js proposals addressing the existing issues will be given high priority.
-Priority issues:
+### Resolve Issues / Fix Bugs on `Area:Core` Issues  (High Priority!)
+Working on several open issues tagged with "[Area:Core](https://github.com/processing/p5.js/issues?q=is%3Aopen+is%3Aissue+label%3AArea%3ACore)" , eg. Confusion between .elt and .canvas [#3156](https://github.com/processing/p5.js/issues/3156)
 
-* Issues tagged with "[Area:WebGL](https://github.com/processing/p5.js/issues?q=is%3Aissue+is%3Aopen+label%3Aarea%3Awebgl)" (High priority)
-* Issues tagged with "[Area:Core](https://github.com/processing/p5.js/issues?q=is%3Aopen+is%3Aissue+label%3AArea%3ACore)" (High priority)
-    * eg. Confusion between .elt and .canvas [#3156](https://github.com/processing/p5.js/issues/3156)
-* Issues tagged with "[Area:Image](https://github.com/processing/p5.js/issues?q=is%3Aopen+is%3Aissue+label%3AArea%3AImage)" (High priority)
-    * eg. Capture starts with wrong dimensions + get() on demand pauses it [#4535](https://github.com/processing/p5.js/issues/4535)
-* Issues tagged with "[Area:Typography](https://github.com/processing/p5.js/issues?q=is%3Aopen+is%3Aissue+label%3AArea%3ATypography)" (High priority)
+* **Expected Outcomes:** Improvement of p5.js `Area:Core` code and documentation
+* **Skills Required:** JavaScript, familiarity with Github or version control
+* **Possible Mentors:** Kenneth Lim, TBD
+* **Expected Size of Project:** Either 175 or 350 hours
+* **Difficulty:** intermediate, advanced
 
-Expected Size of Project: Either 175 or 350 hours
+### Resolve Issues / Fix Bugs on `Area:Image` Issues  (High Priority!)(TBD)
+Working on several open issues tagged with "[Area:Image](https://github.com/processing/p5.js/issues?q=is%3Aopen+is%3Aissue+label%3AArea%3AImage)", eg. Capture starts with wrong dimensions + get() on demand pauses it [#4535](https://github.com/processing/p5.js/issues/4535)
 
-### Support shader-based filters in p5.js
+* **Expected Outcomes:** Improvement of p5.js `Area:Image` code and documentation
+* **Skills Required:** JavaScript, familiarity with Github or version control
+* **Possible Mentors:** TBD
+* **Expected Size of Project:** Either 175 or 350 hours
+* **Difficulty:** intermediate, advanced
+
+### Resolve Issues / Fix Bugs on `Area:Typography` Issues  (High Priority!)(TBD)
+Working on several open issues tagged with "[Area:Typography](https://github.com/processing/p5.js/issues?q=is%3Aopen+is%3Aissue+label%3AArea%3ATypography)"
+
+* **Expected Outcomes:** Improvement of p5.js `Area:Typography` code and documentation
+* **Skills Required:** JavaScript, familiarity with Github or version control
+* **Possible Mentors:** TBD
+* **Expected Size of Project:** Either 175 or 350 hours
+* **Difficulty:** intermediate, advanced
+
+### Improve Friendly Error System (FES) and documentation (High Priority!)
+The Friendly Error System (FES) aims to lower barriers to debugging, especially for people new to p5js. It generates helper messages that explain common errors in simple English and provide a link that guides users to an appropriate reference. 
+
+This project would involve improving the FES code and documentation. This might mean things like:
+
+1. Working on [open issues](https://github.com/processing/p5.js/issues?q=is%3Aopen+is%3Aissue+label%3A%22Friendly+Errors%22) tagged with "Friendly Errors." (High priority)
+2. Proposing and implementing new features, including adding [a new language translation](https://github.com/processing/p5.js/issues/3390) to the FES. (Low priority)
+
+* **Expected Outcomes:** Improvement of p5.js FES and documentation
+* **Skills Required:** JavaScript, familiarity with Github or version control
+* **Possible Mentors:** Alm Chung
+* **Expected Size of Project:** Either 175 or 350 hours
+* **Difficulty:** intermediate, advanced
+
+### Improving p5.js WebGL/3D functionality (High Priority!)
+This project would involve extending the 3D API and adding to the general functionality, performance, clarity of documentation, and usability for p5's 3D API. Here are some example project ideas that might be feasible:
+* **Support for image-based lighting:** Coming up with positions and colors and falloffs for 3D lighting is very time-consuming. If one could use an image of an environment, it would allow people to quickly add cohesive, natural lighting to their 3D scenes. (Resources: [[1]](https://learnopengl.com/PBR/IBL/Diffuse-irradiance), [[2]](https://learnopengl.com/PBR/IBL/Specular-IBL))
+* **Experimental shader building library:** Right now, `updatePixels()` is an easy-to-learn way to make pixel based effects. Unfortunately, these start to slow down on large canvases. Shaders have the potential to run much more smoothly, but since they are a completely separate language, they are comparatively hard to learn. Do you have ideas on how to make shaders easy to get started with? While they may never be as easy as editing `pixels`, can we get it closer? Proof-of-concept ideas can be prototyped in a library for p5.
+
+These are just examples to help kickstart the creative process but we welcome project proposals that suggest alternate ideas for what might signify a major improvement to p5's 3D functionality. 
+In addition to implementing the code functionality, a successful project would also address documentation, updated examples, and unit tests.
+You can learn more about the [current WebGl architecture](https://github.com/processing/p5.js/blob/master/contributor_docs/webgl_mode_architecture.md) and [see all open issues](https://github.com/processing/p5.js/issues?q=is%3Aissue+is%3Aopen+webgl+label%3Aarea%3Awebgl).
+* **Expected Outcomes:** Implementation of expanded functionality or performance improvement for WebGL mode, updated documentation, and tests
+* **Skills Required:** JavaScript, experience with WebGL or GL programming, familiarity with Github or version control
+* **Possible Mentors:** Dave Pagurek, Adam Ferriss
+* **Expected Size of Project:** Either 175 or 350 hours
+* **Difficulty:** intermediate, advanced
+
+### Support `beginContour`/`endContour` in p5.js WebGL mode (High Priority!)
+
+In p5's 2D mode, one can use `begin`/`endContour()` to draw shapes with holes in them, such as the glyphs of fonts. [This currently is not implemented in WebGL mode.](https://github.com/processing/p5.js/issues/5946) Inside the WebGL rendering system, libtess is already used to turn complex shapes into triangles for rendering in `beginShape(TESS)` mode, but p5 does not yet provide users with a way to give libtess shapes with inner contours.
+
+* **Expected Outcomes:** Implementation of `beginContour` and `endContour` that works with WebGL's `beginShape` modes
+* **Skills Required:** JavaScript, experience with WebGL or GL programming, familiarity with Github or version control
+* **Possible Mentors:** Dave Pagurek
+* **Expected Size of Project:** 175 hours
+* **Difficulty:** intermediate
+
+### Support shader-based filters in p5.js (High Priority!)
 
 Currently, p5's filters work by looping through each pixel on the screen. [By using shaders, each pixel can be calculated in parallel, speeding up filters significantly.](https://github.com/processing/p5.js/issues/4820) With more students learning from home on modest hardware, this will help make this functionality more accessible. In Processing Java, [one can call `filter()` with a custom shader.](https://processing.org/reference/filter_.html) Adding p5 support for this would allow for easy-to-share and easy-to-integrate visual effects, and let us replace our current set of filters with [faster, shader-based implementations.](https://github.com/aferriss/p5jsShaderExamples/tree/gh-pages/4_image-effects)
 
@@ -147,45 +199,10 @@ When you draw shapes in p5 using `beginShape`/`endShape`, all the shape data is 
 * **Expected Size of Project:** 350 hours
 * **Difficulty:** intermediate/advanced
 
-### Support `beginContour`/`endContour` in p5.js WebGL mode
-
-In p5's 2D mode, one can use `begin`/`endContour()` to draw shapes with holes in them, such as the glyphs of fonts. [This currently is not implemented in WebGL mode.](https://github.com/processing/p5.js/issues/5946) Inside the WebGL rendering system, libtess is already used to turn complex shapes into triangles for rendering in `beginShape(TESS)` mode, but p5 does not yet provide users with a way to give libtess shapes with inner contours.
-
-* **Expected Outcomes:** Implementation of `beginContour` and `endContour` that works with WebGL's `beginShape` modes
-* **Skills Required:** JavaScript, experience with WebGL or GL programming, familiarity with Github or version control
-* **Possible Mentors:** Dave Pagurek
-* **Expected Size of Project:** 175 hours
-* **Difficulty:** intermediate
 
 
-### Improving p5.js WebGL/3D functionality
-This project would involve extending the 3D API and adding to the general functionality, performance, clarity of documentation, and usability for p5's 3D API. Here are some example project ideas that might be feasible:
-* **Support for image-based lighting:** Coming up with positions and colors and falloffs for 3D lighting is very time-consuming. If one could use an image of an environment, it would allow people to quickly add cohesive, natural lighting to their 3D scenes. (Resources: [[1]](https://learnopengl.com/PBR/IBL/Diffuse-irradiance), [[2]](https://learnopengl.com/PBR/IBL/Specular-IBL))
-* **Experimental shader building library:** Right now, `updatePixels()` is an easy-to-learn way to make pixel based effects. Unfortunately, these start to slow down on large canvases. Shaders have the potential to run much more smoothly, but since they are a completely separate language, they are comparatively hard to learn. Do you have ideas on how to make shaders easy to get started with? While they may never be as easy as editing `pixels`, can we get it closer? Proof-of-concept ideas can be prototyped in a library for p5.
 
 
-These are just examples to help kickstart the creative process but we welcome project proposals that suggest alternate ideas for what might signify a major improvement to p5's 3D functionality. 
-In addition to implementing the code functionality, a successful project would also address documentation, updated examples, and unit tests.
-You can learn more about the [current WebGl architecture](https://github.com/processing/p5.js/blob/master/contributor_docs/webgl_mode_architecture.md) and [see all open issues](https://github.com/processing/p5.js/issues?q=is%3Aissue+is%3Aopen+webgl+label%3Aarea%3Awebgl).
-* **Expected Outcomes:** Implementation of expanded functionality or performance improvement for WebGL mode, updated documentation, and tests
-* **Skills Required:** JavaScript, experience with WebGL or GL programming, familiarity with Github or version control
-* **Possible Mentors:** Dave Pagurek, Kate Hollenbach, Adam Ferriss
-* **Expected Size of Project:** Either 175 or 350 hours
-* **Difficulty:** intermediate, advanced
-
-### Improve Friendly Error System (FES) and documentation
-The Friendly Error System (FES) aims to lower barriers to debugging, especially for people new to p5js. It generates helper messages that explain common errors in simple English and provide a link that guides users to an appropriate reference. 
-
-This project would involve improving the FES code and documentation. This might mean things like:
-
-1. Working on [open issues](https://github.com/processing/p5.js/issues?q=is%3Aopen+is%3Aissue+label%3A%22Friendly+Errors%22) tagged with "Friendly Errors." (High priority)
-2. Proposing and implementing new features, including adding [a new language translation](https://github.com/processing/p5.js/issues/3390) to the FES.
-
-* **Expected Outcomes:** Improvement of p5.js FES and documentation
-* **Skills Required:** JavaScript, familiarity with Github or version control
-* **Possible Mentors:** Alm Chung
-* **Expected Size of Project:** Either 175 or 350 hours
-* **Difficulty:** intermediate, advanced
 
 ### Reference code improvements (TBD)
 We want to explore how to we can improve the [Reference page](https://p5js.org/reference/) on p5.js website to make it more beginner friendly. Please propose a focus area of p5.js reference for you project and how you would improve it. p5.js DOM references is a known area of opportunity.
