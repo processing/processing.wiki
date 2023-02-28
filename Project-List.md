@@ -40,23 +40,22 @@ The Processing Foundation participated in GSoC from 2011-2015 and 2017-2021. To 
 # Projects Table of Contents
 
 - [Project ideas](#project-ideas)
-  - [🌸 p5.js](#-p5js)
-    - [Resolve Issues / Fix Bugs  (High Priority!)](#resolve-issues--fix-bugs--high-priority)
-    - [Support shader-based filters in p5.js](#support-shader-based-filters-in-p5js)
-    - [Add the ability to create `p5.Geometry` using existing drawing commands](#add-the-ability-to-create-p5geometry-using-existing-drawing-commands)
-    - [Support `beginContour`/`endContour` in p5.js WebGL mode](#support-begincontourendcontour-in-p5js-webgl-mode)
-    - [Improving p5.js WebGL/3D functionality](#improving-p5js-webgl3d-functionality)
-    - [Improve Friendly Error System (FES) and documentation](#improve-friendly-error-system-fes-and-documentation)
-    - [Reference code improvements (TBD)](#reference-code-improvements-tbd)
-    - [Examples code improvements (TBD)](#examples-code-improvements-tbd)
-    - [Continued development of p5.js Teach page (TBD)](#continued-development-of-p5js-teach-page-tbd)
-    - [Internationalization improvements (TBD)](#internationalization-improvements-tbd)
-    - [Continued development of p5.js Showcase (TBD)](#continued-development-of-p5js-showcase-tbd)
-    - [Expanding p5.js accessible outputs: (TBD)](#expanding-p5js-accessible-outputs-tbd)
-    - [Web Accessibility on p5js.org and documentation: (TBD)](#web-accessibility-on-p5jsorg-and-documentation-tbd)
-    - [Imagining new screen-reader accessible p5.js canvas descriptions using machine learning (TBD)](#imagining-new-screen-reader-accessible-p5js-canvas-descriptions-using-machine-learning-tbd)
+  - [🌸 p5.js](#---p5js)
+    - [Resolve Issues / Fix Bugs on `Area:Core` Issues  (High Priority!)](#resolve-issues---fix-bugs-on--area-core--issues---high-priority--)
+    - [Resolve Issues / Fix Bugs on `Area:Image` Issues  (High Priority!)](#resolve-issues---fix-bugs-on--area-image--issues---high-priority--)
+    - [Resolve Issues / Fix Bugs on `Area:Typography` Issues  (High Priority!)](#resolve-issues---fix-bugs-on--area-typography--issues---high-priority--)
+    - [Improve Friendly Error System (FES) and documentation (High Priority!)](#improve-friendly-error-system--fes--and-documentation--high-priority--)
+    - [Improving p5.js WebGL/3D functionality (High Priority!)](#improving-p5js-webgl-3d-functionality--high-priority--)
+    - [Support `beginContour`/`endContour` in p5.js WebGL mode (High Priority!)](#support--begincontour---endcontour--in-p5js-webgl-mode--high-priority--)
+    - [Support shader-based filters in p5.js (High Priority!)](#support-shader-based-filters-in-p5js--high-priority--)
+    - [Add the ability to create `p5.Geometry` using existing drawing commands](#add-the-ability-to-create--p5geometry--using-existing-drawing-commands)
+    - [Expanding p5.js accessible outputs: (TBD)](#expanding-p5js-accessible-outputs---tbd-)
+    - [Web Accessibility on p5js.org and documentation: (TBD)](#web-accessibility-on-p5jsorg-and-documentation---tbd-)
+    - [Imagining new screen-reader accessible p5.js canvas descriptions using machine learning (TBD)](#imagining-new-screen-reader-accessible-p5js-canvas-descriptions-using-machine-learning--tbd-)
+    - [Continued development of p5.js Teach page (TBD)](#continued-development-of-p5js-teach-page--tbd-)
+    - [Continued development of p5.js Showcase (TBD)](#continued-development-of-p5js-showcase--tbd-)
     - [Improve p5.xr library](#improve-p5xr-library)
-    - [Addon Library Development](#addon-library-development)
+    - [Addon Library Development (Low Priority!)](#addon-library-development--low-priority--)
   - [💕 p5.js Web Editor](#-p5js-web-editor)
     - [Mobile/Responsive Design Implementation](#mobileresponsive-design-implementation)
     - [Asset Uploading Improvements](#asset-uploading-improvements)
@@ -113,10 +112,10 @@ The Processing Foundation participated in GSoC from 2011-2015 and 2017-2021. To 
 
 [p5.js](http://p5js.org) is a JavaScript library that starts with the original goal of Processing, to make coding accessible for artists, designers, educators, beginners, and reinterprets this for today's web. Using the original metaphor of a software sketchbook, p5.js has a full set of drawing functionality. However, you’re not limited to your drawing canvas, you can think of your whole browser page as your sketch! p5.js has addon libraries that make it easy to interact with other HTML5 objects, including text, input, video, webcam, and sound. p5.js is a new interpretation of Processing, not an emulation or port, and it is in active development.
 
-_**When proposing p5.js projects, please read through our [access statement](https://github.com/processing/p5.js/blob/main/contributor_docs/access.md) and be sure to include in your proposal an explanation of how your project will expand access. There are a number of [open issues on GitHub](https://github.com/processing/p5.js/issues). Any of these could be packaged together as a GSoC proposal for a project. We recommend selecting several issues that are in one area of the project. ⚠️ GSoC p5.js proposals addressing the existing issues will be given high priority.⚠️ **_
+_**When proposing p5.js projects, please read through our [access statement](https://github.com/processing/p5.js/blob/main/contributor_docs/access.md) and be sure to include in your proposal an explanation of how your project will expand access. There are a number of [open issues on GitHub](https://github.com/processing/p5.js/issues). Any of these could be packaged together as a GSoC proposal for a project. We recommend selecting several issues that are in one area of the project. ⚠️GSoC p5.js proposals addressing the existing issues will be given high priority.⚠️**_
 
 ### Resolve Issues / Fix Bugs on `Area:Core` Issues  (High Priority!)
-Working on several open issues tagged with "[Area:Core](https://github.com/processing/p5.js/issues?q=is%3Aopen+is%3Aissue+label%3AArea%3ACore)" , eg. Confusion between .elt and .canvas [#3156](https://github.com/processing/p5.js/issues/3156)
+We highly recommend selecting several open issues tagged with "[`Area:Core`](https://github.com/processing/p5.js/issues?q=is%3Aopen+is%3Aissue+label%3AArea%3ACore)" and packaging them together as a GSoC proposal, eg. [Issue #3156](https://github.com/processing/p5.js/issues/3156): Confusion between .elt and .canvas.
 
 * **Expected Outcomes:** Improvement of p5.js `Area:Core` code and documentation
 * **Skills Required:** JavaScript, familiarity with Github or version control
@@ -124,8 +123,8 @@ Working on several open issues tagged with "[Area:Core](https://github.com/proce
 * **Expected Size of Project:** Either 175 or 350 hours
 * **Difficulty:** intermediate, advanced
 
-### Resolve Issues / Fix Bugs on `Area:Image` Issues  (High Priority!)(TBD)
-Working on several open issues tagged with "[Area:Image](https://github.com/processing/p5.js/issues?q=is%3Aopen+is%3Aissue+label%3AArea%3AImage)", eg. Capture starts with wrong dimensions + get() on demand pauses it [#4535](https://github.com/processing/p5.js/issues/4535)
+### Resolve Issues / Fix Bugs on `Area:Image` Issues  (High Priority!)
+We highly recommend selecting several open issues tagged with "[`Area:Image`](https://github.com/processing/p5.js/issues?q=is%3Aopen+is%3Aissue+label%3AArea%3AImage)" and packaging them together as a GSoC proposal, eg. [Issue #4535](https://github.com/processing/p5.js/issues/4535): Capture starts with wrong dimensions + get() on demand pauses it.
 
 * **Expected Outcomes:** Improvement of p5.js `Area:Image` code and documentation
 * **Skills Required:** JavaScript, familiarity with Github or version control
@@ -133,8 +132,8 @@ Working on several open issues tagged with "[Area:Image](https://github.com/proc
 * **Expected Size of Project:** Either 175 or 350 hours
 * **Difficulty:** intermediate, advanced
 
-### Resolve Issues / Fix Bugs on `Area:Typography` Issues  (High Priority!)(TBD)
-Working on several open issues tagged with "[Area:Typography](https://github.com/processing/p5.js/issues?q=is%3Aopen+is%3Aissue+label%3AArea%3ATypography)"
+### Resolve Issues / Fix Bugs on `Area:Typography` Issues  (High Priority!)
+We highly recommend selecting several open issues tagged with "[`Area:Typography`](https://github.com/processing/p5.js/issues?q=is%3Aopen+is%3Aissue+label%3AArea%3ATypography)" and packaging them together as a GSoC proposal, eg. [Issue #3354](https://github.com/processing/p5.js/issues/3354): Support 'justified' alignment as an option for textAlign.
 
 * **Expected Outcomes:** Improvement of p5.js `Area:Typography` code and documentation
 * **Skills Required:** JavaScript, familiarity with Github or version control
@@ -143,12 +142,10 @@ Working on several open issues tagged with "[Area:Typography](https://github.com
 * **Difficulty:** intermediate, advanced
 
 ### Improve Friendly Error System (FES) and documentation (High Priority!)
-The Friendly Error System (FES) aims to lower barriers to debugging, especially for people new to p5js. It generates helper messages that explain common errors in simple English and provide a link that guides users to an appropriate reference. 
+The Friendly Error System (FES) aims to lower barriers to debugging, especially for people new to p5js. It generates helper messages that explain common errors in simple English and provide a link that guides users to an appropriate reference. This project would involve improving the FES code and documentation. This might mean things like:
 
-This project would involve improving the FES code and documentation. This might mean things like:
-
-1. Working on [open issues](https://github.com/processing/p5.js/issues?q=is%3Aopen+is%3Aissue+label%3A%22Friendly+Errors%22) tagged with "Friendly Errors." (High priority)
-2. Proposing and implementing new features, including adding [a new language translation](https://github.com/processing/p5.js/issues/3390) to the FES. (Low priority)
+1. Resolve Issues / Fix Bugs on [`Friendly Errors`](https://github.com/processing/p5.js/issues?q=is%3Aopen+is%3Aissue+label%3A%22Friendly+Errors%22) Issues  (High Priority!): We highly recommend selecting several open issues tagged with "[`Friendly Errors`](https://github.com/processing/p5.js/issues?q=is%3Aopen+is%3Aissue+label%3A%22Friendly+Errors%22)" and packaging them together as a GSoC proposal
+2. New FES features (Low priority!): Proposing and implementing new features, including adding [a new language translation](https://github.com/processing/p5.js/issues/3390) to the FES. 
 
 * **Expected Outcomes:** Improvement of p5.js FES and documentation
 * **Skills Required:** JavaScript, familiarity with Github or version control
@@ -158,12 +155,12 @@ This project would involve improving the FES code and documentation. This might 
 
 ### Improving p5.js WebGL/3D functionality (High Priority!)
 This project would involve extending the 3D API and adding to the general functionality, performance, clarity of documentation, and usability for p5's 3D API. Here are some example project ideas that might be feasible:
+* **Resolve Issues / Fix Bugs on [`Area:WebGL`](https://github.com/processing/p5.js/issues?q=is%3Aissue+is%3Aopen+webgl+label%3Aarea%3Awebgl) Issues  (High Priority!)**: We highly recommend selecting several open issues tagged with "[`Area:WebGL`](https://github.com/processing/p5.js/issues?q=is%3Aissue+is%3Aopen+webgl+label%3Aarea%3Awebgl)" and packaging them together as a GSoC proposal
 * **Support for image-based lighting:** Coming up with positions and colors and falloffs for 3D lighting is very time-consuming. If one could use an image of an environment, it would allow people to quickly add cohesive, natural lighting to their 3D scenes. (Resources: [[1]](https://learnopengl.com/PBR/IBL/Diffuse-irradiance), [[2]](https://learnopengl.com/PBR/IBL/Specular-IBL))
 * **Experimental shader building library:** Right now, `updatePixels()` is an easy-to-learn way to make pixel based effects. Unfortunately, these start to slow down on large canvases. Shaders have the potential to run much more smoothly, but since they are a completely separate language, they are comparatively hard to learn. Do you have ideas on how to make shaders easy to get started with? While they may never be as easy as editing `pixels`, can we get it closer? Proof-of-concept ideas can be prototyped in a library for p5.
 
-These are just examples to help kickstart the creative process but we welcome project proposals that suggest alternate ideas for what might signify a major improvement to p5's 3D functionality. 
-In addition to implementing the code functionality, a successful project would also address documentation, updated examples, and unit tests.
-You can learn more about the [current WebGl architecture](https://github.com/processing/p5.js/blob/master/contributor_docs/webgl_mode_architecture.md) and [see all open issues](https://github.com/processing/p5.js/issues?q=is%3Aissue+is%3Aopen+webgl+label%3Aarea%3Awebgl).
+These are just examples to help kickstart the creative process but we welcome project proposals that suggest alternate ideas for what might signify a major improvement to p5's 3D functionality. In addition to implementing the code functionality, a successful project would also address documentation, updated examples, and unit tests. You can learn more about the [current WebGl architecture](https://github.com/processing/p5.js/blob/master/contributor_docs/webgl_mode_architecture.md).
+
 * **Expected Outcomes:** Implementation of expanded functionality or performance improvement for WebGL mode, updated documentation, and tests
 * **Skills Required:** JavaScript, experience with WebGL or GL programming, familiarity with Github or version control
 * **Possible Mentors:** Dave Pagurek, Adam Ferriss
@@ -200,47 +197,6 @@ When you draw shapes in p5 using `beginShape`/`endShape`, all the shape data is 
 * **Difficulty:** intermediate/advanced
 
 
-
-
-
-
-### Reference code improvements (TBD)
-We want to explore how to we can improve the [Reference page](https://p5js.org/reference/) on p5.js website to make it more beginner friendly. Please propose a focus area of p5.js reference for you project and how you would improve it. p5.js DOM references is a known area of opportunity.
-* **Expected Outcomes:** Update of p5js.org Reference page
-* **Skills Required:** JavaScript, HTML, GitHub version control & user testing.
-* **Expected Size of Project:** Either 175 or 350 hours
-* **Difficulty:** intermediate, or advanced
-
-### Examples code improvements (TBD)
-We want to explore how to we can improve the [Examples page](https://p5js.org/examples/) on p5.js website. Please propose a focus area of p5.js Examples for you project and how you would improve it. 
-* **Expected Outcomes:** Update of p5js.org Examples page
-* **Skills Required:** JavaScript, HTML, GitHub version control & user testing.
-* **Expected Size of Project:** Either 175 or 350 hours
-* **Difficulty:** intermediate, or advanced
-
-### Continued development of p5.js Teach page (TBD)
-We launched the [Teach page](https://p5js.org/teach/) on the p5.js website in 2020. This project would involve updating and continuing to develop this teaching resource page. This means reaching out to educators for existing teaching syllabus and slides or inviting them to make new ones, adding more materials of teaching p5.js with different skill levels, organizing teaching resources with different themes (like 'First p5.js assignment for beginners'), and adding them to the p5.js website.
-* **Expected Outcomes:** Update of p5js.org Teach page
-* **Possible Mentor:** Inhwa Yeom
-* **Skills Required:** JavaScript, HTML, GitHub version control & user testing.
-* **Expected Size of Project:** Either 175 or 350 hours
-* **Difficulty:** intermediate, or advanced
-
-### Internationalization improvements (TBD)
-Currently the p5.js website supports translations for Spanish and Simplified Chinese. We are also in the process of adding [Korean](https://github.com/processing/p5.js-website/tree/korean) and [Hindi](https://github.com/processing/p5.js-website/tree/hindi). Any of these could use updated translations for sections of the text. [This page gives an overview of the translation process.](https://github.com/processing/p5.js-website/blob/master/contributor_docs/i18n_contribution.md) Alternatively, a student might propose adding another language that is not currently supported. We are more likely to accept proposals that develop currently supported languages because we'd like to get these to full implementation before adding others. Please note: GSOC requires that projects involve code development, so proposals should not be for text translation only. For example, you might propose improvements to the i18n engine or website, editor, or documentation build process.
-* **Expected Outcomes:** Update of p5js.org translations, or addition of a new language
-* **Skills Required:** Fluency in a second language besides English, JavaScript, familiarity with Github or version control
-* **Expected Size of Project:** Either 175 or 350 hours
-* **Difficulty:** beginner, intermediate, or advanced
-
-### Continued development of p5.js Showcase (TBD)
-We recently launched a new [curated showcase](https://showcase.p5js.org/) on the p5.js website. This project would involve updating and continuing to develop this gallery. This means identifying and curating an artist list, finding their contact information, reaching out to them for existing examples or inviting them to make new ones, gathering and standardizing the files, and adding them to the p5.js website. It would also involve developing the showcase webpage with consideration for accessibility and interaction. It would be good to start by looking at the [write-up by Katie Chan](https://medium.com/processing-foundation/curating-the-p5-js-2021-showcase-by-theme-e9822b9b431f), [write-up by Ashley Kang](https://medium.com/processing-foundation/p5-js-showcase-4a3756528542) and the [write-up by Connie Liu](https://medium.com/processing-foundation/increasing-the-organization-and-scope-of-the-p5-js-showcase-7193ef558c5a), who worked on this over the past few summers. Think about ways you might extend the project by (1) developing the site and organizing the showcase GitHub workflow and repos, and (2) adding to the curation of examples. What criteria would you use for curating? How would you reach out to people? What is missing?
-* **Expected Outcomes:** Updated set of p5.js examples for p5.js website showcase
-* **Skills Required:** JavaScript, HTML, CSS, communication skills
-* **Possible Mentors:** TBD
-* **Expected Size of Project:** Either 175 or 350 hours
-* **Difficulty:** intermediate, or advanced
-
 ### Expanding p5.js accessible outputs: (TBD)
 We would like to build on current [accessibility infrastructure](https://p5js.org/contributor-docs/#/web_accessibility) and expand the accessible outputs in any of the following directions: support whole canvas meaning-making in library generated-descriptions by describing relationships between shapes (improve library generated grid output to better represent shape areas and shape overlapping), add feature to library to easily download canvas graphics as SVG files, extend library generated descriptions to 3D graphics. This is an exciting learning opportunity as we expect that regardless of interest all participants will write unit tests and document accessibility functions in contributor docs, test accessibility functions and make decisions based on user experiences.
 * **Expected Outcomes:** Updated p5.js accessibility functions & well documented new accessibility functions
@@ -265,6 +221,23 @@ We want to explore how to we can use existing machine learning frameworks to cre
 * Expected Size of Project: Either 175 or 350 hours
 * Difficulty: intermediate or advanced
 
+### Continued development of p5.js Teach page (TBD)
+We launched the [Teach page](https://p5js.org/teach/) on the p5.js website in 2020. This project would involve updating and continuing to develop this teaching resource page. This means reaching out to educators for existing teaching syllabus and slides or inviting them to make new ones, adding more materials of teaching p5.js with different skill levels, organizing teaching resources with different themes (like 'First p5.js assignment for beginners'), and adding them to the p5.js website.
+* **Expected Outcomes:** Update of p5js.org Teach page
+* **Possible Mentor:** Inhwa Yeom
+* **Skills Required:** JavaScript, HTML, GitHub version control & user testing.
+* **Expected Size of Project:** Either 175 or 350 hours
+* **Difficulty:** intermediate, or advanced
+
+
+### Continued development of p5.js Showcase (TBD)
+We recently launched a new [curated showcase](https://showcase.p5js.org/) on the p5.js website. This project would involve updating and continuing to develop this gallery. This means identifying and curating an artist list, finding their contact information, reaching out to them for existing examples or inviting them to make new ones, gathering and standardizing the files, and adding them to the p5.js website. It would also involve developing the showcase webpage with consideration for accessibility and interaction. It would be good to start by looking at the [write-up by Katie Chan](https://medium.com/processing-foundation/curating-the-p5-js-2021-showcase-by-theme-e9822b9b431f), [write-up by Ashley Kang](https://medium.com/processing-foundation/p5-js-showcase-4a3756528542) and the [write-up by Connie Liu](https://medium.com/processing-foundation/increasing-the-organization-and-scope-of-the-p5-js-showcase-7193ef558c5a), who worked on this over the past few summers. Think about ways you might extend the project by (1) developing the site and organizing the showcase GitHub workflow and repos, and (2) adding to the curation of examples. What criteria would you use for curating? How would you reach out to people? What is missing?
+* **Expected Outcomes:** Updated set of p5.js examples for p5.js website showcase
+* **Skills Required:** JavaScript, HTML, CSS, communication skills
+* **Possible Mentors:** TBD
+* **Expected Size of Project:** Either 175 or 350 hours
+* **Difficulty:** intermediate, or advanced
+
 ### Improve p5.xr library
 [p5.xr](https://github.com/stalgiag/p5.xr) is a library that makes it easy to create p5 sketches that use WebXR (AR & VR) functionality. This project is still in an early stage of development so you would be helping shape it in a fundamental way. The WebXR API and device/browser support is always changing with the promise of iOS support finally arriving in 2023. Currently, the project only supports VR on Android and VR Devices (Quest, Vive, etc). AR is limited to Android/Chrome devices. The project would benefit from new core features. Some examples: adding an anchor feature for AR, adding a tensorflow-based cross-browser image tracking feature, developing a new interaction feature for VR controllers, adding OVR Multiview support to VR mode, creating a 3D sound engine, or adding A11y features for XR. This list is in no way exhaustive so feel free to propose something that you are personally interested in even if you don't see it here. One note is that you should have access to a device that supports p5.xr in some capacity. [See device support here.](https://p5xr.org/#/quick-start/device-support)
 * **Expected Outcomes:** Improvement to the p5.xr library through the implementation of additional features and/or performance enhancements.
@@ -273,7 +246,7 @@ We want to explore how to we can use existing machine learning frameworks to cre
 * **Expected Size of Project:** Either 175 or 350 hours
 * **Difficulty:** advanced
 
-### Addon Library Development
+### Addon Library Development (Low Priority!)
 Is there something you think p5.js should do, but it currently doesn't?  p5.js can be extended through [add-ons](https://p5js.org/libraries/) and we're always looking for contributions. Past GSoC library projects include [extending p5 to work with maps](https://github.com/cvalenzuela/Mappa) and [interacting with  other microprocessors from within the browser](https://github.com/sarahgp/p5bots). More information on how to create addon libraries [here](https://github.com/processing/p5.js/blob/master/contributor_docs/creating_libraries.md)
 * **Expected Outcomes:** A github repository with library code, examples, and documentation. 
 * **Skills Required:** JavaScript, HTML, CSS, Github
