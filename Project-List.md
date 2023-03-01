@@ -500,6 +500,8 @@ additional progress in 2023.
   * Investigate porting popular Processing libraries to p5py. For
     instance, adding video and audio support, GUI support using tkinter, etc. You can refer to p5.js ecosystem for ideas.
   * Fixing existing [issues](https://github.com/p5py/p5/issues)
+  * Adding type-hints for the library
+  * Adding a unit testing suite for each module
   * Any other ideas are also welcome!
 
 * **References:**
