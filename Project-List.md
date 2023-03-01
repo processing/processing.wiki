@@ -128,7 +128,7 @@ We highly recommend selecting several open issues tagged with "[`Area:Image`](ht
 
 * **Expected Outcomes:** Improvement of p5.js `Area:Image` code and documentation
 * **Skills Required:** JavaScript, familiarity with Github or version control
-* **Possible Mentors:** Caleb Foss
+* **Possible Mentors:** Caleb Foss, TBD
 * **Expected Size of Project:** Either 175 or 350 hours
 * **Difficulty:** intermediate, advanced
 
@@ -137,7 +137,7 @@ We highly recommend selecting several open issues tagged with "[`Area:Typography
 
 * **Expected Outcomes:** Improvement of p5.js `Area:Typography` code and documentation
 * **Skills Required:** JavaScript, familiarity with Github or version control
-* **Possible Mentors:** Caleb Foss
+* **Possible Mentors:** Kevin Yeh, TBD
 * **Expected Size of Project:** Either 175 or 350 hours
 * **Difficulty:** intermediate, advanced
 
