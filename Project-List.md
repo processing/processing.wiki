@@ -106,8 +106,6 @@ The Processing Foundation participated in GSoC from 2011-2015 and 2017-2021. To 
 
 > ⚠ IMPORTANT ⚠ Please note that some of the projects below are listed as **TBD** (to be done). This means they are not yet finalized and may not have an available mentor. 
 > 
-> As an applicant, you are encouraged to focus on the projects that have an attached mentor and reach out to them for clarification or guidance. 
-> 
 > If you are still interested in proposing a project marked as TBD, please make sure to reach out on [the Processing Foundation forum](https://discourse.processing.org/c/summer-of-code/26) to check if a mentor will be available for that project before submitting a proposal. This will increase your chances of success and ensure that you have the support you need during the program.
 
 ## 🌸 p5.js
