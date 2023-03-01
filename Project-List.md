@@ -44,17 +44,19 @@ The Processing Foundation participated in GSoC from 2011-2015 and 2017-2021. To 
     - [Resolve Issues / Fix Bugs on `Area:Core` Issues  (High Priority!)](#resolve-issues--fix-bugs-on-areacore-issues--high-priority)
     - [Resolve Issues / Fix Bugs on `Area:Image` Issues  (High Priority!)](#resolve-issues--fix-bugs-on-areaimage-issues--high-priority)
     - [Resolve Issues / Fix Bugs on `Area:Typography` Issues  (High Priority!)](#resolve-issues--fix-bugs-on-areatypography-issues--high-priority)
+    - [Resolve Issues / Fix Bugs on `Area:Events` Issues  (High Priority!)](#resolve-issues--fix-bugs-on-areaevents-issues--high-priority)
+    - [Resolve Issues / Fix Bugs on `Area:Color` Issues  (High Priority!)](#resolve-issues--fix-bugs-on-areacolor-issues--high-priority)
     - [Improve Friendly Error System (FES) and documentation (High Priority!)](#improve-friendly-error-system-fes-and-documentation-high-priority)
     - [Improving p5.js WebGL/3D functionality (High Priority!)](#improving-p5js-webgl3d-functionality-high-priority)
     - [Support `beginContour`/`endContour` in p5.js WebGL mode (High Priority!)](#support-begincontourendcontour-in-p5js-webgl-mode-high-priority)
     - [Support shader-based filters in p5.js (High Priority!)](#support-shader-based-filters-in-p5js-high-priority)
-    - [Add the ability to create `p5.Geometry` using existing drawing commands](#add-the-ability-to-create-p5geometry-using-existing-drawing-commands)
-    - [Expanding p5.js accessible outputs: (TBD)](#expanding-p5js-accessible-outputs-tbd)
-    - [Web Accessibility on p5js.org and documentation: (TBD)](#web-accessibility-on-p5jsorg-and-documentation-tbd)
+    - [Add the ability to create `p5.Geometry` using existing drawing commands (High Priority!)](#add-the-ability-to-create-p5geometry-using-existing-drawing-commands-high-priority)
+    - [Expanding p5.js accessible outputs (High Priority!)](#expanding-p5js-accessible-outputs-high-priority)
+    - [Web Accessibility on p5js.org and documentation (High Priority!)](#web-accessibility-on-p5jsorg-and-documentation-high-priority)
     - [Imagining new screen-reader accessible p5.js canvas descriptions using machine learning (TBD)](#imagining-new-screen-reader-accessible-p5js-canvas-descriptions-using-machine-learning-tbd)
     - [Continued development of p5.js Teach page (TBD)](#continued-development-of-p5js-teach-page-tbd)
     - [Continued development of p5.js Showcase (TBD)](#continued-development-of-p5js-showcase-tbd)
-    - [Improve p5.xr library](#improve-p5xr-library)
+    - [Improve p5.xr library (Low Priority!)](#improve-p5xr-library-low-priority)
     - [Addon Library Development (Low Priority!)](#addon-library-development-low-priority)
   - [💕 p5.js Web Editor](#-p5js-web-editor)
     - [Mobile/Responsive Design Implementation](#mobileresponsive-design-implementation)
@@ -141,6 +143,24 @@ We highly recommend selecting several open issues tagged with "[`Area:Typography
 * **Expected Size of Project:** Either 175 or 350 hours
 * **Difficulty:** intermediate, advanced
 
+### Resolve Issues / Fix Bugs on `Area:Events` Issues  (High Priority!)
+We highly recommend selecting several open issues tagged with "[`Area:Events`](https://github.com/processing/p5.js/issues?q=is%3Aopen+is%3Aissue+label%3AArea%3AEvents)" and packaging them together as a GSoC proposal, eg. [Issue #4223](https://github.com/processing/p5.js/issues/4223): Mouse/touch event handling bug.
+
+* **Expected Outcomes:** Improvement of p5.js `Area:Events` code and documentation
+* **Skills Required:** JavaScript, familiarity with Github or version control
+* **Possible Mentors:** TBD
+* **Expected Size of Project:** Either 175 or 350 hours
+* **Difficulty:** intermediate, advanced
+
+### Resolve Issues / Fix Bugs on `Area:Color` Issues  (High Priority!)
+We highly recommend selecting several open issues tagged with "[`Area:Events`](https://github.com/processing/p5.js/issues?q=is%3Aopen+is%3Aissue+label%3AArea%3AColor)" and packaging them together as a GSoC proposal, eg. [Issue #5654](https://github.com/processing/p5.js/issues/5654): Issue with color blending when there is alpha involved.
+
+* **Expected Outcomes:** Improvement of p5.js `Area:Color` code and documentation
+* **Skills Required:** JavaScript, familiarity with Github or version control
+* **Possible Mentors:** TBD
+* **Expected Size of Project:** Either 175 or 350 hours
+* **Difficulty:** intermediate, advanced
+
 ### Improve Friendly Error System (FES) and documentation (High Priority!)
 The Friendly Error System (FES) aims to lower barriers to debugging, especially for people new to p5js. It generates helper messages that explain common errors in simple English and provide a link that guides users to an appropriate reference. This project would involve improving the FES code and documentation. This might mean things like:
 
@@ -187,7 +207,7 @@ Currently, p5's filters work by looping through each pixel on the screen. [By us
 * **Expected Size of Project:** 350 hours
 * **Difficulty:** advanced
 
-### Add the ability to create `p5.Geometry` using existing drawing commands
+### Add the ability to create `p5.Geometry` using existing drawing commands (High Priority!)
 When you draw shapes in p5 using `beginShape`/`endShape`, all the shape data is processed every frame. Unfortunately, this can slow down sketches on mobile and on other more modest hardware. Builtin shapes and imported 3D models create and reuse `p5.Geometry` for efficiency, and using it can speed up sketches significantly (e.g. from [4fps](https://editor.p5js.org/davepagurek/sketches/Pi1MOzCFR) to [60fps](https://editor.p5js.org/davepagurek/sketches/yhw5_lUsM).) [If we provide a way to create these that is as easy to use as `beginShape`](https://github.com/processing/p5.js/issues/5393), sketches will be able to run on more people's computers and more people will be able to access them. [We have a proof-of-concept library to test this idea out](https://github.com/davepagurek/p5.buildGeometry) which could be integrated into p5.
 
 * **Expected Outcomes:** Implementation of methods to create
@@ -197,15 +217,15 @@ When you draw shapes in p5 using `beginShape`/`endShape`, all the shape data is 
 * **Difficulty:** intermediate/advanced
 
 
-### Expanding p5.js accessible outputs: (TBD)
-We would like to build on current [accessibility infrastructure](https://p5js.org/contributor-docs/#/web_accessibility) and expand the accessible outputs in any of the following directions: support whole canvas meaning-making in library generated-descriptions by describing relationships between shapes (improve library generated grid output to better represent shape areas and shape overlapping), add feature to library to easily download canvas graphics as SVG files, extend library generated descriptions to 3D graphics. This is an exciting learning opportunity as we expect that regardless of interest all participants will write unit tests and document accessibility functions in contributor docs, test accessibility functions and make decisions based on user experiences.
+### Expanding p5.js accessible outputs (High Priority!)
+We would like to build on current [accessibility infrastructure](https://p5js.org/contributor-docs/#/web_accessibility) and expand the accessible outputs in any of the following directions: support whole canvas meaning-making in library generated-descriptions by describing relationships between shapes (improve library generated grid output to better represent shape areas and shape overlapping), add feature to library to easily download canvas graphics as SVG files, extend library generated descriptions to 3D graphics. This is an exciting learning opportunity as we expect that regardless of interest all participants will write unit tests and document accessibility functions in contributor docs, test accessibility functions and make decisions based on user experiences. We highly recommend selecting several open issues tagged with "[`Area:Accessibility`](https://github.com/processing/p5.js/issues?q=is%3Aopen+is%3Aissue+label%3AArea%3AAccessibility)" and packaging them together as a GSoC proposal.(High Priority!)
 * **Expected Outcomes:** Updated p5.js accessibility functions & well documented new accessibility functions
 * **Skills Required:** JavaScript, HTML, GitHub version control & user testing. If interested in 3D graphics and accessibility, WebGL experience is required. 
 * **Possible Mentors:** Claire Kearney-Volpe, Caleb Foss, and TBD
 * **Expected Size of Project:** Either 175 or 350 hours
 * **Difficulty:** intermediate or advanced
 
-### Web Accessibility on p5js.org and documentation: (TBD)
+### Web Accessibility on p5js.org and documentation (High Priority!)
 We would like to continue the push for accessibility within the p5.js project and community. The most promising approaches are to continue to adapt documentation to use p5.js core accessibility functions, revising accessibility of tutorials and learn examples of p5 website to use accessibility functions, write tutorials, and test, refine and document the new alt-text features
 * **Expected Outcomes:** Updated p5js.org tutorials, documentation, and learn examples. Accessibility audit of site.
 * **Skills Required:** JavaScript, HTML, CSS, communication skills
@@ -238,7 +258,7 @@ We recently launched a new [curated showcase](https://showcase.p5js.org/) on the
 * **Expected Size of Project:** Either 175 or 350 hours
 * **Difficulty:** intermediate, or advanced
 
-### Improve p5.xr library
+### Improve p5.xr library (Low Priority!)
 [p5.xr](https://github.com/stalgiag/p5.xr) is a library that makes it easy to create p5 sketches that use WebXR (AR & VR) functionality. This project is still in an early stage of development so you would be helping shape it in a fundamental way. The WebXR API and device/browser support is always changing with the promise of iOS support finally arriving in 2023. Currently, the project only supports VR on Android and VR Devices (Quest, Vive, etc). AR is limited to Android/Chrome devices. The project would benefit from new core features. Some examples: adding an anchor feature for AR, adding a tensorflow-based cross-browser image tracking feature, developing a new interaction feature for VR controllers, adding OVR Multiview support to VR mode, creating a 3D sound engine, or adding A11y features for XR. This list is in no way exhaustive so feel free to propose something that you are personally interested in even if you don't see it here. One note is that you should have access to a device that supports p5.xr in some capacity. [See device support here.](https://p5xr.org/#/quick-start/device-support)
 * **Expected Outcomes:** Improvement to the p5.xr library through the implementation of additional features and/or performance enhancements.
 * **Skills Required:** JavaScript, Github, Node, WebGL, GLSL
