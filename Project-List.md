@@ -153,7 +153,7 @@ We highly recommend selecting several open issues tagged with "[`Area:Events`](h
 * **Difficulty:** intermediate, advanced
 
 ### Resolve Issues / Fix Bugs on `Area:Color` Issues  (High Priority!)
-We highly recommend selecting several open issues tagged with "[`Area:Events`](https://github.com/processing/p5.js/issues?q=is%3Aopen+is%3Aissue+label%3AArea%3AColor)" and packaging them together as a GSoC proposal, eg. [Issue #5654](https://github.com/processing/p5.js/issues/5654): Issue with color blending when there is alpha involved.
+We highly recommend selecting several open issues tagged with "[`Area:Color`](https://github.com/processing/p5.js/issues?q=is%3Aopen+is%3Aissue+label%3AArea%3AColor)" and packaging them together as a GSoC proposal, eg. [Issue #5654](https://github.com/processing/p5.js/issues/5654): Issue with color blending when there is alpha involved.
 
 * **Expected Outcomes:** Improvement of p5.js `Area:Color` code and documentation
 * **Skills Required:** JavaScript, familiarity with Github or version control
