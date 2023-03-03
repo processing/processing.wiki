@@ -53,7 +53,7 @@ The Processing Foundation participated in GSoC from 2011-2015 and 2017-2021. To 
     - [Add the ability to create `p5.Geometry` using existing drawing commands (High Priority!)](#add-the-ability-to-create-p5geometry-using-existing-drawing-commands-high-priority)
     - [Expanding p5.js accessible outputs (High Priority!)](#expanding-p5js-accessible-outputs-high-priority)
     - [Web Accessibility on p5js.org and documentation (High Priority!)](#web-accessibility-on-p5jsorg-and-documentation-high-priority)
-    - [Imagining new screen-reader accessible p5.js canvas descriptions using machine learning (TBD)](#imagining-new-screen-reader-accessible-p5js-canvas-descriptions-using-machine-learning-tbd)
+    - [Imagining new screen-reader accessible p5.js canvas descriptions using machine learning (Medium Priority!)](#imagining-new-screen-reader-accessible-p5js-canvas-descriptions-using-machine-learning-medium-priority)
     - [Continued development of p5.js Teach page (Low Priority!)](#continued-development-of-p5js-teach-page-low-priority)
     - [Continued development of p5.js Showcase (Low Priority!)](#continued-development-of-p5js-showcase-low-priority)
     - [Improve p5.xr library (Low Priority!)](#improve-p5xr-library-low-priority)
@@ -160,7 +160,7 @@ We highly recommend selecting several open issues tagged with "[`Area:Color`](ht
 * **Difficulty:** intermediate, advanced
 
 ### Improve Friendly Error System (FES) and documentation (High Priority!)
-The Friendly Error System (FES) aims to lower barriers to debugging, especially for people new to p5js. It generates helper messages that explain common errors in simple English and provide a link that guides users to an appropriate reference. This project would involve improving the FES code and documentation. This might mean things like:
+The Friendly Error System (FES) aims to lower barriers to debugging, especially for people new to p5js. It generates helper messages that explain common errors in simple English and provide a link that guides users to an appropriate reference. You can read more about p5.js Friendly Error System in this [contributor doc](https://github.com/processing/p5.js/blob/main/contributor_docs/friendly_error_system.md).This project would involve improving the FES code and documentation. This might mean things like:
 
 1. Resolve Issues / Fix Bugs on [`Friendly Errors`](https://github.com/processing/p5.js/issues?q=is%3Aopen+is%3Aissue+label%3A%22Friendly+Errors%22) Issues  (High Priority!): We highly recommend selecting several open issues tagged with "[`Friendly Errors`](https://github.com/processing/p5.js/issues?q=is%3Aopen+is%3Aissue+label%3A%22Friendly+Errors%22)" and packaging them together as a GSoC proposal
 2. New FES features (Low priority!): Proposing and implementing new features, including adding [a new language translation](https://github.com/processing/p5.js/issues/3390) to the FES. 
@@ -231,7 +231,7 @@ We would like to continue the push for accessibility within the p5.js project an
 * **Expected Size of Project:** Either 175 or 350 hours
 * **Difficulty:** beginner or intermediate
 
-### Imagining new screen-reader accessible p5.js canvas descriptions using machine learning (TBD)
+### Imagining new screen-reader accessible p5.js canvas descriptions using machine learning (Medium Priority!)
 We want to explore how to we can use existing machine learning frameworks to create a prototype or add-on to p5.js with functions that generate screen-reader accessible descriptions of canvas graphics.  This will be a more experimental project where we explore the accuracy and limitations of current ML frameworks to create screen-reader accessible library generated descriptions. 
 * Expected Outcomes: A prototype of p5.js accessibility functions that create screen-reader accessible descriptions of the canvas
 * Skills Required: JavaScript, HTML, GitHub version control & user testing.
