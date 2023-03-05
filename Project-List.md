@@ -241,9 +241,9 @@ We want to explore how to we can use existing machine learning frameworks to cre
 
 ### Continued development of p5.js Teach page (Low Priority!)
 We launched the [Teach page](https://p5js.org/teach/) on the p5.js website in 2020. This project would involve updating and continuing to develop this teaching resource page. This means reaching out to educators for existing teaching syllabus and slides or inviting them to make new ones, adding more materials of teaching p5.js with different skill levels, organizing teaching resources with different themes (like 'First p5.js assignment for beginners'), and adding them to the p5.js website.
-* **Expected Outcomes:** Update of p5js.org Teach page
+* **Expected Outcomes:** Update of p5js.org Teach page, including but not limited to: 1) resources that enhance accessibility to teaching p5.js (e.g. toolkits for teaching), 2) teach cases, 3) suggestions for enhancing the workflow for maintenance among stewards ([@Gracia-zhang](https://github.com/Gracia-zhang), [@SarveshLimaye](https://github.com/SarveshLimaye))
 * **Possible Mentor:** Inhwa Yeom, and TBD
-* **Skills Required:** JavaScript, HTML, GitHub version control & user testing.
+* **Skills Required:** JavaScript, HTML, CSS, GitHub version control & user testing.
 * **Expected Size of Project:** Either 175 or 350 hours
 * **Difficulty:** intermediate, or advanced
 
