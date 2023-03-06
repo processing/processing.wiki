@@ -216,7 +216,7 @@ When you draw shapes in p5 using `beginShape`/`endShape`, all the shape data is 
 
 
 ### Expanding p5.js accessible outputs (High Priority!)
-We would like to build on current [accessibility infrastructure](https://p5js.org/contributor-docs/#/web_accessibility) and expand the accessible outputs in any of the following directions: support whole canvas meaning-making in library generated-descriptions by describing relationships between shapes (improve library generated grid output to better represent shape areas and shape overlapping), add feature to library to easily download canvas graphics as SVG files, extend library generated descriptions to 3D graphics. This is an exciting learning opportunity as we expect that regardless of interest all participants will write unit tests and document accessibility functions in contributor docs, test accessibility functions and make decisions based on user experiences. We highly recommend selecting several open issues tagged with "[`Area:Accessibility`](https://github.com/processing/p5.js/issues?q=is%3Aopen+is%3Aissue+label%3AArea%3AAccessibility)" and packaging them together as a GSoC proposal.(High Priority!)
+We would like to build on the current [accessibility infrastructure](https://p5js.org/contributor-docs/#/web_accessibility) and expand on sketch outputs that are accessible by screen reader users. Support in any of the following areas is desired: improve description function outputs, add a feature to allow easy download of canvas graphics as SVG (for creating tactile graphics & other manipulatives), support whole canvas meaning-making by including information about the relationships between shapes (improve library generated grid output to better represent shape areas and shape overlapping), and/or extend library-generated descriptions to 3D graphics. This is an exciting learning opportunity as we expect that regardless of interest all participants will write unit tests and document accessibility functions in contributor docs, test accessibility functions and make decisions based on user experiences. We highly recommend selecting several open issues tagged with "[`Area:Accessibility`](https://github.com/processing/p5.js/issues?q=is%3Aopen+is%3Aissue+label%3AArea%3AAccessibility)" and packaging them together as a GSoC proposal.(High Priority!)
 * **Expected Outcomes:** Updated p5.js accessibility functions & well documented new accessibility functions
 * **Skills Required:** JavaScript, HTML, GitHub version control & user testing. If interested in 3D graphics and accessibility, WebGL experience is required. 
 * **Possible Mentors:** Claire Kearney-Volpe, Caleb Foss, and TBD
@@ -224,15 +224,15 @@ We would like to build on current [accessibility infrastructure](https://p5js.or
 * **Difficulty:** intermediate or advanced
 
 ### Web Accessibility on p5js.org and documentation (High Priority!)
-We would like to continue the push for accessibility within the p5.js project and community. The most promising approaches are to continue to adapt documentation to use p5.js core accessibility functions, revising accessibility of tutorials and learn examples of p5 website to use accessibility functions, write tutorials, and test, refine and document the new alt-text features
-* **Expected Outcomes:** Updated p5js.org tutorials, documentation, and learn examples. Accessibility audit of site.
+We would like to continue the push for accessibility within the p5.js project and community. The most promising approaches are to continue to adapt documentation to use p5.js core accessibility functions, revise accessibility of tutorials and learn examples of p5 website to use accessibility functions, write tutorials, as well as test, refine, and document the new alt-text features
+* **Expected Outcomes:** Updated p5js.org tutorials, documentation, and learn examples. Accessibility audit of the p5 website.
 * **Skills Required:** JavaScript, HTML, CSS, communication skills
 * **Possible Mentors:** Claire Kearney-Volpe, Caleb Foss, and TBD
 * **Expected Size of Project:** Either 175 or 350 hours
 * **Difficulty:** beginner or intermediate
 
 ### Imagining new screen-reader accessible p5.js canvas descriptions using machine learning (Medium Priority!)
-We want to explore how to we can use existing machine learning frameworks to create a prototype or add-on to p5.js with functions that generate screen-reader accessible descriptions of canvas graphics.  This will be a more experimental project where we explore the accuracy and limitations of current ML frameworks to create screen-reader accessible library generated descriptions. 
+We want to explore how existing machine learning frameworks could help create a prototype or add-on to p5.js with functions that generate screen-reader-accessible descriptions of canvas graphics.  This will be a more experimental project where we explore the accuracy and limitations of current ML frameworks to create screen-reader-accessible library-generated descriptions. 
 * Expected Outcomes: A prototype of p5.js accessibility functions that create screen-reader accessible descriptions of the canvas
 * Skills Required: JavaScript, HTML, GitHub version control & user testing.
 * Possible Mentors: Claire Kearney-Volpe, and TBD
@@ -240,7 +240,7 @@ We want to explore how to we can use existing machine learning frameworks to cre
 * Difficulty: intermediate or advanced
 
 ### Continued development of p5.js Teach page (Low Priority!)
-We launched the [Teach page](https://p5js.org/teach/) on the p5.js website in 2020. This project would involve updating and continuing to develop this teaching resource page. This means reaching out to educators for existing teaching syllabus and slides or inviting them to make new ones, adding more materials of teaching p5.js with different skill levels, organizing teaching resources with different themes (like 'First p5.js assignment for beginners'), and adding them to the p5.js website.
+We launched the [Teach page](https://p5js.org/teach/) on the p5.js website in 2020. This project would involve updating and continuing to develop this teaching resource page. This means reaching out to educators for existing teaching syllabi and slides or inviting them to make new ones, adding more materials of teaching p5.js with different skill levels, organizing teaching resources with different themes (like 'First p5.js assignment for beginners'), and adding them to the p5.js website.
 * **Expected Outcomes:** Update of p5js.org Teach page, with a focus on enhancing the following, but not limited to: 1) accessibility to teaching resources, 2) teacher & learner engagements (e.g. teach case [submission form](https://docs.google.com/forms/d/e/1FAIpQLSei8yHX2BROMnMQeZT_tsSXJOH13TPRG6CB4GVHH1oL1hzkZg/viewform)), 3) workflow for maintenance among and beyond Teach page stewards ([@Gracia-zhang](https://github.com/Gracia-zhang), [@SarveshLimaye](https://github.com/SarveshLimaye))
 * **Possible Mentor:** Inhwa Yeom, and TBD
 * **Skills Required:** JavaScript, HTML, CSS, GitHub version control & user testing.
