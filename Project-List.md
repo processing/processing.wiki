@@ -16,7 +16,7 @@ The Processing Foundation works each summer with students who are interested in 
 
 Processing is participating again in [Google Summer of Code](https://summerofcode.withgoogle.com/) for 2023 (Pending announcement on February 22nd). Here is how to apply.
 * [Google Summer of Code website](https://summerofcode.withgoogle.com/)
-* [Processing Foundation GSoC Page](https://summerofcode.withgoogle.com/organizations/6670663730855936/)
+* [Processing Foundation GSoC Page](https://summerofcode.withgoogle.com/programs/2023/organizations/processing-foundation)
 * [Processing Forum](https://discourse.processing.org/c/summer-of-code) for guidance on developing proposals
 * [Application and Eligibility](https://summerofcode.withgoogle.com/get-started/) - Applications for GSoC contributors
 open March 20 to April 4 2023
