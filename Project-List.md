@@ -14,7 +14,7 @@ In particular, you might take a look through all of the issues tagged "enhanceme
 
 The Processing Foundation works each summer with students who are interested in contributing to open source. 
 
-Processing is participating again in [Google Summer of Code](https://summerofcode.withgoogle.com/) for 2023 (Pending announcement on February 22nd). Here is how to apply.
+Processing is participating again in [Google Summer of Code](https://summerofcode.withgoogle.com/) for 2023. Here is how to apply.
 * [Google Summer of Code website](https://summerofcode.withgoogle.com/)
 * [Processing Foundation GSoC Page](https://summerofcode.withgoogle.com/programs/2023/organizations/processing-foundation)
 * [Processing Forum](https://discourse.processing.org/c/summer-of-code) for guidance on developing proposals
@@ -119,7 +119,7 @@ We highly recommend selecting several open issues tagged with "[`Area:Core`](htt
 
 * **Expected Outcomes:** Improvement of p5.js `Area:Core` code and documentation
 * **Skills Required:** JavaScript, familiarity with Github or version control
-* **Possible Mentors:** Kenneth Lim, TBD
+* **Possible Mentors:** Kenneth Lim, Nick Briz, TBD
 * **Expected Size of Project:** Either 175 or 350 hours
 * **Difficulty:** intermediate, advanced
 
@@ -146,7 +146,7 @@ We highly recommend selecting several open issues tagged with "[`Area:Events`](h
 
 * **Expected Outcomes:** Improvement of p5.js `Area:Events` code and documentation
 * **Skills Required:** JavaScript, familiarity with Github or version control
-* **Possible Mentors:** TBD
+* **Possible Mentors:** Kenneth Lim
 * **Expected Size of Project:** Either 175 or 350 hours
 * **Difficulty:** intermediate, advanced
 
@@ -155,7 +155,7 @@ We highly recommend selecting several open issues tagged with "[`Area:Color`](ht
 
 * **Expected Outcomes:** Improvement of p5.js `Area:Color` code and documentation
 * **Skills Required:** JavaScript, familiarity with Github or version control
-* **Possible Mentors:** TBD
+* **Possible Mentors:** Nick Briz, TBD
 * **Expected Size of Project:** Either 175 or 350 hours
 * **Difficulty:** intermediate, advanced
 
@@ -167,7 +167,7 @@ The Friendly Error System (FES) aims to lower barriers to debugging, especially 
 
 * **Expected Outcomes:** Improvement of p5.js FES and documentation
 * **Skills Required:** JavaScript, familiarity with Github or version control
-* **Possible Mentors:** Alm Chung
+* **Possible Mentors:** Alm Chung, Nick Briz
 * **Expected Size of Project:** Either 175 or 350 hours
 * **Difficulty:** intermediate, advanced
 
