@@ -128,7 +128,7 @@ We highly recommend selecting several open issues tagged with "[`Area:Image`](ht
 
 * **Expected Outcomes:** Improvement of p5.js `Area:Image` code and documentation
 * **Skills Required:** JavaScript, familiarity with Github or version control
-* **Possible Mentors:** Caleb Foss, TBD
+* **Possible Mentors:** Caleb Foss, So Sun Park
 * **Expected Size of Project:** Either 175 or 350 hours
 * **Difficulty:** intermediate, advanced
 
@@ -181,7 +181,7 @@ These are just examples to help kickstart the creative process but we welcome pr
 
 * **Expected Outcomes:** Implementation of expanded functionality or performance improvement for WebGL mode, updated documentation, and tests
 * **Skills Required:** JavaScript, experience with WebGL or GL programming, familiarity with Github or version control
-* **Possible Mentors:** Dave Pagurek, Adam Ferriss, Austin Slominski
+* **Possible Mentors:** Dave Pagurek, Adam Ferriss, Austin Slominski, So Sun Park
 * **Expected Size of Project:** Either 175 or 350 hours
 * **Difficulty:** intermediate, advanced
 
