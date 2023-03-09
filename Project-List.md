@@ -128,7 +128,7 @@ We highly recommend selecting several open issues tagged with "[`Area:Image`](ht
 
 * **Expected Outcomes:** Improvement of p5.js `Area:Image` code and documentation
 * **Skills Required:** JavaScript, familiarity with Github or version control
-* **Possible Mentors:** Caleb Foss, So Sun Park
+* **Possible Mentors:** Caleb Foss, So Sun Park, TBD
 * **Expected Size of Project:** Either 175 or 350 hours
 * **Difficulty:** intermediate, advanced
 
