@@ -39,6 +39,7 @@ The Processing Foundation participated in GSoC from 2011-2015 and 2017-2021. To 
 
 # Projects Table of Contents
 
+- [Projects Table of Contents](#projects-table-of-contents)
 - [Project ideas](#project-ideas)
   - [🌸 p5.js](#-p5js)
     - [Resolve Issues / Fix Bugs on `Area:Core` Issues  (High Priority!)](#resolve-issues--fix-bugs-on-areacore-issues--high-priority)
@@ -71,13 +72,6 @@ The Processing Foundation participated in GSoC from 2011-2015 and 2017-2021. To 
     - [Improving the Library Contribution Workflow for Processing](#improving-the-library-contribution-workflow-for-processing)
     - [Cross-platform mobile dev in Dart (Flutter mode)](#cross-platform-mobile-dev-in-dart-flutter-mode)
     - [Update the Shader mode for Processing4](#update-the-shader-mode-for-processing4)
-    - [Processing VSCode Plugin (TBD)](#processing-vscode-plugin-tbd)
-    - [Custom browser protocol support (TBD)](#custom-browser-protocol-support-tbd)
-    - [Export from PDE to native Java project (TBD)](#export-from-pde-to-native-java-project-tbd)
-    - [Improve accessibility of the Processing.org website (TBD)](#improve-accessibility-of-the-processingorg-website-tbd)
-    - [Development Environment: Processing Language Server (TBD)](#development-environment-processing-language-server-tbd)
-    - [Unity Processing Library (TBD)](#unity-processing-library-tbd)
-    - [Library Development (TBD)](#library-development-tbd)
   - [🤖 Processing for Android](#-processing-for-android)
     - [Kotlin support (Android Mode)](#kotlin-support-android-mode)
     - [Game controller library (Android Mode)](#game-controller-library-android-mode)
@@ -93,8 +87,6 @@ The Processing Foundation participated in GSoC from 2011-2015 and 2017-2021. To 
     - [Processing for Python 3.8+ with JPype (py5)](#processing-for-python-38-with-jpype-py5)
       - [Develop and Organize py5 Example Code](#develop-and-organize-py5-example-code)
   - [🦅 Swift Processing](#-swift-processing)
-    - [Tutorial / Example Content](#tutorial--example-content)
-    - [Library Development](#library-development)
 - [👷‍♀️ Ongoing Projects](#️-ongoing-projects)
   - [Processing](#processing)
     - [OpenGL Ideas](#opengl-ideas)
@@ -103,10 +95,6 @@ The Processing Foundation participated in GSoC from 2011-2015 and 2017-2021. To 
     - [Smaller, Isolated Projects and Fixes](#smaller-isolated-projects-and-fixes)
 
 # Project ideas
-
-> ⚠ IMPORTANT ⚠ Please note that some of the projects below are listed as **TBD** (to be done). This means they are not yet finalized and may not have an available mentor. 
-> 
-> If you are still interested in proposing a project marked as TBD, please make sure to reach out on [the Processing Foundation forum](https://discourse.processing.org/c/summer-of-code/26) to check if a mentor will be available for that project before submitting a proposal. This will increase your chances of success and ensure that you have the support you need during the program.
 
 ## 🌸 p5.js
 
@@ -379,42 +367,6 @@ This could build upon the [proof-of-concept Dart package](https://github.com/cod
 * **Expected Size of Project:** Either 175 or 350 hours
 * **Difficulty:** intermediate
 
-### Processing VSCode Plugin (TBD)
-Based on the early Language Server Support
-
-### Custom browser protocol support (TBD)
-
-### Export from PDE to native Java project (TBD)
-
-### Improve accessibility of the Processing.org website (TBD)
-
-
-### Development Environment: Processing Language Server (TBD)
-The Processing Development Environment (PDE) is currently built in Java, using custom components that make use of Java's “Swing” library, which is even more outdated now than when it was first released. Long-term we are considering moving to a JavaScript-based solution for the UI portions that would **1)** Open up more people to contribute to its further development, **2)** Provide better support for building the UI, **3)** Have more visually consistent cross-platform results, and **4)** Provide other ways to make the PDE available. In order for this to happen, we have created a [Processing Language Server](https://github.com/processing-language-server/LS4P) (Still in Beta) that allows for sophisticated integration with existing code editors like VSCode, Atom, etc. This project primarily focused on taking the code from the [Processing 4 repository](https://github.com/processing/processing4) and reworking the [Java Mode classes](https://github.com/processing/processing4/tree/master/java/src/processing/mode/java) to update the existing [LS4P](https://github.com/processing-language-server/LS4P), this can also involve some performance improvements and architectural changes on LS4P. Currently, LS4P only supports Core Java Mode classes, we would love to see it getting extended to other Modes and contributed libraries as well.
-* **Expected Outcomes:** Improvements on existing Processing Language Server .i.e., [LS4P](https://github.com/processing-language-server/LS4P).
-* Skills Required: Java, TypeScript, Good Debugging skills and some experience with trees (in specific AST (Abstract Syntax Tree)) and Parsers would be most welcome.
-* **Possible Mentors:** Ben Fry, Casey Reas
-* **Expected Size of Project:** Either 175 or 350 hours
-* **Difficulty:** Intermediate / Advanced.
-
-### Unity Processing Library (TBD)
-This project aims to create a library/package in Unity that allows users to create scripts in a Processing-like language. This should be achieved by creating a new implementation of the Processing API in C#.
-* **Expected Outcomes:** Upon completion of the project, users will be able to write Processing scripts in Unity and utilize the functionality offered by the Processing API in combination with Unity's scripting API.
-* **Skills Required:** Strong understanding of C#, experience with Unity, and knowledge of the Processing language and API.
-* **Possible Mentors:** TBD
-* **Expected Size of Project:** 175 hours
-* **Difficulty:** Advanced
-
-### Library Development (TBD)
-Is there something you think Processing should do, but it currently doesn't?  Processing can be extended through [libraries](https://processing.org/reference/libraries/) and we're always looking for contributions.  Instructions for building libraries are here on the [GitHub wiki](https://github.com/processing/processing/wiki). Past GSoC library projects include an [Image Processing Library to Ease Differentiation of Colors for People with Colorblindness](https://medium.com/@ProcessingOrg/image-processing-library-to-ease-differentiation-of-colors-for-people-with-colorblindness-cc550f0670e0) and [Kinect v2 Processing library for Windows](http://codigogenerativo.com/kinectpv2/).
-* **Expected Outcomes:**
-   * A github repository with library code, examples, and documentation.
-   * Packaging and release of library via the Processing contributions manager 
-* **Skills Required:** Java Development
-* **Possible Mentors:** 
-* **Expected Size of Project:** Either 175 or 350 hours
-* **Difficulty:** intermediate
-
 ## 🤖 Processing for Android
 
 ### Kotlin support (Android Mode)
@@ -542,6 +494,8 @@ The goal of py5 is to create a new version of Processing that is integrated into
 
 ## 🦅 Swift Processing
 
+> This project is looking for a mentor! If you are interested to become a GSoC mentor, please reach out on the [Processing Foundation Forum](https://discourse.processing.org/).
+
 Swift Processing is an iOS Swift Package that brings the joy of Processing into the world of Swift iOS. It aspires to demystify the app development experience and give creative coders the ability to create their own experiences on the iPhone.
 
 ### Tutorial / Example Content
@@ -582,7 +536,6 @@ Additionally, beginner friendly abstractions for native iOS APIs could be create
 ### Libraries
 * Is there something you think Processing should do, but it currently doesn't?  Processing can be extended through [Libraries](http://processing.org/reference/libraries/) and we're always looking for contributions.  Instructions for building libraries are here on the [GitHub wiki](https://github.com/processing/processing/wiki).
 * The libraries that allow Processing to communicate with the MS Kinect could use work and updating. See: includes [openkinect](https://github.com/shiffman/OpenKinect-for-Processing).
-* The [Toxiclibs](https://github.com/shiffman/toxiclibs) has been updated for Processing 3, but there is work that could be done to fix bugs, improve documentation and examples, and keep aligned with [toxiclibs.js](http://haptic-data.com/toxiclibsjs/).
 
 ### Tools for the Processing Development Environment (PDE)
 * There's an [extensive list of potential tools](https://github.com/processing/processing/wiki/Tool-Ideas) on the Processing Wiki that are waiting to be programmed. Instructions for building tools are here on the [GitHub wiki](https://github.com/processing/processing/wiki/Tool-Overview).
