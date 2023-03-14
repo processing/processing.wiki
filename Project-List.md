@@ -109,7 +109,7 @@ We highly recommend selecting several open issues tagged with "[`Area:Core`](htt
 * **Skills Required:** JavaScript, familiarity with Github or version control
 * **Possible Mentors:** Kenneth Lim, Nick Briz, TBD
 * **Expected Size of Project:** Either 175 or 350 hours
-* **Difficulty:** intermediate, advanced
+* **Difficulty:** intermediate
 
 ### Resolve Issues / Fix Bugs on `Area:Image` Issues  (High Priority!)
 We highly recommend selecting several open issues tagged with "[`Area:Image`](https://github.com/processing/p5.js/issues?q=is%3Aopen+is%3Aissue+label%3AArea%3AImage)" and packaging them together as a GSoC proposal, eg. [Issue #4535](https://github.com/processing/p5.js/issues/4535): Capture starts with wrong dimensions + get() on demand pauses it.
@@ -118,7 +118,7 @@ We highly recommend selecting several open issues tagged with "[`Area:Image`](ht
 * **Skills Required:** JavaScript, familiarity with Github or version control
 * **Possible Mentors:** Caleb Foss, So Sun Park, TBD
 * **Expected Size of Project:** Either 175 or 350 hours
-* **Difficulty:** intermediate, advanced
+* **Difficulty:** intermediate
 
 ### Resolve Issues / Fix Bugs on `Area:Typography` Issues  (High Priority!)
 We highly recommend selecting several open issues tagged with "[`Area:Typography`](https://github.com/processing/p5.js/issues?q=is%3Aopen+is%3Aissue+label%3AArea%3ATypography)" and packaging them together as a GSoC proposal, eg. [Issue #3354](https://github.com/processing/p5.js/issues/3354): Support 'justified' alignment as an option for textAlign.
@@ -127,7 +127,7 @@ We highly recommend selecting several open issues tagged with "[`Area:Typography
 * **Skills Required:** JavaScript, familiarity with Github or version control
 * **Possible Mentors:** Kevin Yeh, TBD
 * **Expected Size of Project:** Either 175 or 350 hours
-* **Difficulty:** intermediate, advanced
+* **Difficulty:** intermediate
 
 ### Resolve Issues / Fix Bugs on `Area:Events` Issues  (High Priority!)
 We highly recommend selecting several open issues tagged with "[`Area:Events`](https://github.com/processing/p5.js/issues?q=is%3Aopen+is%3Aissue+label%3AArea%3AEvents)" and packaging them together as a GSoC proposal, eg. [Issue #4223](https://github.com/processing/p5.js/issues/4223): Mouse/touch event handling bug.
@@ -136,7 +136,7 @@ We highly recommend selecting several open issues tagged with "[`Area:Events`](h
 * **Skills Required:** JavaScript, familiarity with Github or version control
 * **Possible Mentors:** Kenneth Lim
 * **Expected Size of Project:** Either 175 or 350 hours
-* **Difficulty:** intermediate, advanced
+* **Difficulty:** intermediate
 
 ### Resolve Issues / Fix Bugs on `Area:Color` Issues  (High Priority!)
 We highly recommend selecting several open issues tagged with "[`Area:Color`](https://github.com/processing/p5.js/issues?q=is%3Aopen+is%3Aissue+label%3AArea%3AColor)" and packaging them together as a GSoC proposal, eg. [Issue #5654](https://github.com/processing/p5.js/issues/5654): Issue with color blending when there is alpha involved.
@@ -145,7 +145,7 @@ We highly recommend selecting several open issues tagged with "[`Area:Color`](ht
 * **Skills Required:** JavaScript, familiarity with Github or version control
 * **Possible Mentors:** Nick Briz, TBD
 * **Expected Size of Project:** Either 175 or 350 hours
-* **Difficulty:** intermediate, advanced
+* **Difficulty:** intermediate
 
 ### Improve Friendly Error System (FES) and documentation (High Priority!)
 The Friendly Error System (FES) aims to lower barriers to debugging, especially for people new to p5js. It generates helper messages that explain common errors in simple English and provide a link that guides users to an appropriate reference. You can read more about p5.js Friendly Error System in this [contributor doc](https://github.com/processing/p5.js/blob/main/contributor_docs/friendly_error_system.md).This project would involve improving the FES code and documentation. This might mean things like:
@@ -200,7 +200,7 @@ When you draw shapes in p5 using `beginShape`/`endShape`, all the shape data is 
 * **Skills Required:** JavaScript, experience with WebGL or GL programming, familiarity with Github or version control
 * **Possible Mentors:** Dave Pagurek, Adam Ferriss, Austin Slominski
 * **Expected Size of Project:** 350 hours
-* **Difficulty:** intermediate/advanced
+* **Difficulty:** intermediate, advanced
 
 
 ### Expanding p5.js accessible outputs (High Priority!)
@@ -209,7 +209,7 @@ We would like to build on the current [accessibility infrastructure](https://p5j
 * **Skills Required:** JavaScript, HTML, GitHub version control & user testing. If interested in 3D graphics and accessibility, WebGL experience is required. 
 * **Possible Mentors:** Claire Kearney-Volpe, Caleb Foss, and TBD
 * **Expected Size of Project:** Either 175 or 350 hours
-* **Difficulty:** intermediate or advanced
+* **Difficulty:** intermediate, advanced
 
 ### Web Accessibility on p5js.org and documentation (High Priority!)
 We would like to continue the push for accessibility within the p5.js project and community. The most promising approaches are to continue to adapt documentation to use p5.js core accessibility functions, revise accessibility of tutorials and learn examples of p5 website to use accessibility functions, write tutorials, as well as test, refine, and document the new alt-text features
@@ -217,7 +217,7 @@ We would like to continue the push for accessibility within the p5.js project an
 * **Skills Required:** JavaScript, HTML, CSS, communication skills
 * **Possible Mentors:** Claire Kearney-Volpe, Caleb Foss, and TBD
 * **Expected Size of Project:** Either 175 or 350 hours
-* **Difficulty:** beginner or intermediate
+* **Difficulty:** beginner, intermediate
 
 ### Imagining new screen-reader accessible p5.js canvas descriptions using machine learning (Medium Priority!)
 We want to explore how existing machine learning frameworks could help create a prototype or add-on to p5.js with functions that generate screen-reader-accessible descriptions of canvas graphics.  This will be a more experimental project where we explore the accuracy and limitations of current ML frameworks to create screen-reader-accessible library-generated descriptions. 
@@ -225,7 +225,7 @@ We want to explore how existing machine learning frameworks could help create a 
 * Skills Required: JavaScript, HTML, GitHub version control & user testing.
 * Possible Mentors: Claire Kearney-Volpe, and TBD
 * Expected Size of Project: Either 175 or 350 hours
-* Difficulty: intermediate or advanced
+* Difficulty: intermediate, advanced
 
 ### Continued development of p5.js Teach page (Low Priority!)
 We launched the [Teach page](https://p5js.org/teach/) on the p5.js website in 2020. This project would involve updating and continuing to develop this teaching resource page. This means reaching out to educators for existing teaching syllabi and slides or inviting them to make new ones, adding more materials of teaching p5.js with different skill levels, organizing teaching resources with different themes (like 'First p5.js assignment for beginners'), and adding them to the p5.js website.
@@ -233,7 +233,7 @@ We launched the [Teach page](https://p5js.org/teach/) on the p5.js website in 20
 * **Possible Mentor:** Inhwa Yeom, and TBD
 * **Skills Required:** JavaScript, HTML, CSS, GitHub version control & user testing.
 * **Expected Size of Project:** Either 175 or 350 hours
-* **Difficulty:** intermediate, or advanced
+* **Difficulty:** intermediate, advanced
 
 
 ### Continued development of p5.js Showcase (Low Priority!)
@@ -242,7 +242,7 @@ We recently launched a new [curated showcase](https://showcase.p5js.org/) on the
 * **Skills Required:** JavaScript, HTML, CSS, communication skills
 * **Possible Mentors:** TBD
 * **Expected Size of Project:** Either 175 or 350 hours
-* **Difficulty:** intermediate, or advanced
+* **Difficulty:** intermediate
 
 ### Improve p5.xr library (Low Priority!)
 [p5.xr](https://github.com/stalgiag/p5.xr) is a library that makes it easy to create p5 sketches that use WebXR (AR & VR) functionality. This project is still in an early stage of development so you would be helping shape it in a fundamental way. The WebXR API and device/browser support is always changing with the promise of iOS support finally arriving in 2023. Currently, the project only supports VR on Android and VR Devices (Quest, Vive, etc). AR is limited to Android/Chrome devices. The project would benefit from new core features. Some examples: adding an anchor feature for AR, adding a tensorflow-based cross-browser image tracking feature, developing a new interaction feature for VR controllers, adding OVR Multiview support to VR mode, creating a 3D sound engine, or adding A11y features for XR. This list is in no way exhaustive so feel free to propose something that you are personally interested in even if you don't see it here. One note is that you should have access to a device that supports p5.xr in some capacity. [See device support here.](https://p5xr.org/#/quick-start/device-support)
