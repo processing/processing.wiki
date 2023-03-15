@@ -107,7 +107,7 @@ We highly recommend selecting several open issues tagged with "[`Area:Core`](htt
 
 * **Expected Outcomes:** Improvement of p5.js `Area:Core` code and documentation
 * **Skills Required:** JavaScript, familiarity with Github or version control
-* **Possible Mentors:** Kenneth Lim, Nick Briz, TBD
+* **Possible Mentors:** Kenneth Lim, Nick Briz, Tanvi Kumar, TBD
 * **Expected Size of Project:** Either 175 or 350 hours
 * **Difficulty:** intermediate
 
@@ -134,7 +134,7 @@ We highly recommend selecting several open issues tagged with "[`Area:Events`](h
 
 * **Expected Outcomes:** Improvement of p5.js `Area:Events` code and documentation
 * **Skills Required:** JavaScript, familiarity with Github or version control
-* **Possible Mentors:** Kenneth Lim
+* **Possible Mentors:** Kenneth Lim, Tanvi Kumar 
 * **Expected Size of Project:** Either 175 or 350 hours
 * **Difficulty:** intermediate
 
@@ -240,7 +240,7 @@ We launched the [Teach page](https://p5js.org/teach/) on the p5.js website in 20
 We recently launched a new [curated showcase](https://showcase.p5js.org/) on the p5.js website. This project would involve updating and continuing to develop this gallery. This means identifying and curating an artist list, finding their contact information, reaching out to them for existing examples or inviting them to make new ones, gathering and standardizing the files, and adding them to the p5.js website. It would also involve developing the showcase webpage with consideration for accessibility and interaction. It would be good to start by looking at the [write-up by Katie Chan](https://medium.com/processing-foundation/curating-the-p5-js-2021-showcase-by-theme-e9822b9b431f), [write-up by Ashley Kang](https://medium.com/processing-foundation/p5-js-showcase-4a3756528542) and the [write-up by Connie Liu](https://medium.com/processing-foundation/increasing-the-organization-and-scope-of-the-p5-js-showcase-7193ef558c5a), who worked on this over the past few summers. Think about ways you might extend the project by (1) developing the site and organizing the showcase GitHub workflow and repos, and (2) adding to the curation of examples. What criteria would you use for curating? How would you reach out to people? What is missing?
 * **Expected Outcomes:** Updated set of p5.js examples for p5.js website showcase
 * **Skills Required:** JavaScript, HTML, CSS, communication skills
-* **Possible Mentors:** TBD
+* **Possible Mentors:** Tanvi Kumar, TBD
 * **Expected Size of Project:** Either 175 or 350 hours
 * **Difficulty:** intermediate
 
