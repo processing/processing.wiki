@@ -58,7 +58,6 @@ The Processing Foundation participated in GSoC from 2011-2015 and 2017-2021. To 
     - [Continued development of p5.js Teach page (Low Priority!)](#continued-development-of-p5js-teach-page-low-priority)
     - [Continued development of p5.js Showcase (Low Priority!)](#continued-development-of-p5js-showcase-low-priority)
     - [Improve p5.xr library (Low Priority!)](#improve-p5xr-library-low-priority)
-    - [Addon Library Development (Low Priority!)](#addon-library-development-low-priority)
   - [💕 p5.js Web Editor](#-p5js-web-editor)
     - [Mobile/Responsive Design Implementation](#mobileresponsive-design-implementation)
     - [Asset Uploading Improvements](#asset-uploading-improvements)
@@ -252,13 +251,6 @@ We recently launched a new [curated showcase](https://showcase.p5js.org/) on the
 * **Expected Size of Project:** Either 175 or 350 hours
 * **Difficulty:** advanced
 
-### Addon Library Development (Low Priority!)
-Is there something you think p5.js should do, but it currently doesn't?  p5.js can be extended through [add-ons](https://p5js.org/libraries/) and we're always looking for contributions. Past GSoC library projects include [extending p5 to work with maps](https://github.com/cvalenzuela/Mappa) and [interacting with  other microprocessors from within the browser](https://github.com/sarahgp/p5bots). More information on how to create addon libraries [here](https://github.com/processing/p5.js/blob/master/contributor_docs/creating_libraries.md)
-* **Expected Outcomes:** A github repository with library code, examples, and documentation. 
-* **Skills Required:** JavaScript, HTML, CSS, Github
-* **Possible Mentors:** TBD
-* **Expected Size of Project:** Either 175 or 350 hours
-* **Difficulty:** intermediate
 
 ## 💕 p5.js Web Editor
 
