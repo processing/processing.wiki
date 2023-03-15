@@ -124,7 +124,7 @@ We highly recommend selecting several open issues tagged with "[`Area:Typography
 
 * **Expected Outcomes:** Improvement of p5.js `Area:Typography` code and documentation
 * **Skills Required:** JavaScript, familiarity with Github or version control
-* **Possible Mentors:** Kevin Yeh, TBD
+* **Possible Mentors:** Kevin Yeh, Paula Isabel Signo, TBD
 * **Expected Size of Project:** Either 175 or 350 hours
 * **Difficulty:** intermediate
 
@@ -214,7 +214,7 @@ We would like to build on the current [accessibility infrastructure](https://p5j
 We would like to continue the push for accessibility within the p5.js project and community. The most promising approaches are to continue to adapt documentation to use p5.js core accessibility functions, revise accessibility of tutorials and learn examples of p5 website to use accessibility functions, write tutorials, as well as test, refine, and document the new alt-text features
 * **Expected Outcomes:** Updated p5js.org tutorials, documentation, and learn examples. Accessibility audit of the p5 website.
 * **Skills Required:** JavaScript, HTML, CSS, communication skills
-* **Possible Mentors:** Claire Kearney-Volpe, Caleb Foss, and TBD
+* **Possible Mentors:** Claire Kearney-Volpe, Caleb Foss, Paula Isabel Signo, and TBD
 * **Expected Size of Project:** Either 175 or 350 hours
 * **Difficulty:** beginner, intermediate
 
@@ -304,6 +304,7 @@ Captured as [processing/p5.js-web-editor#91](https://github.com/processing/p5.js
 * Issue label management
 * Developer/Designer Outreach
 * File Structure Documentation
+* **Possible Mentors**: Paula Isabel Signo
 * **Difficulty**: Easy to Intermediate
 
 ### Adding Test Coverage
