@@ -106,7 +106,7 @@ We highly recommend selecting several open issues tagged with "[`Area:Core`](htt
 
 * **Expected Outcomes:** Improvement of p5.js `Area:Core` code and documentation
 * **Skills Required:** JavaScript, familiarity with Github or version control
-* **Possible Mentors:** Kenneth Lim, Nick Briz, Tanvi Kumar, TBD
+* **Possible Mentors:** Kenneth Lim, Nick Briz, Tanvi Kumar, Aren Davey, TBD
 * **Expected Size of Project:** Either 175 or 350 hours
 * **Difficulty:** intermediate
 
@@ -115,7 +115,7 @@ We highly recommend selecting several open issues tagged with "[`Area:Image`](ht
 
 * **Expected Outcomes:** Improvement of p5.js `Area:Image` code and documentation
 * **Skills Required:** JavaScript, familiarity with Github or version control
-* **Possible Mentors:** Caleb Foss, So Sun Park, TBD
+* **Possible Mentors:** Caleb Foss, So Sun Park, Aren Davey, TBD
 * **Expected Size of Project:** Either 175 or 350 hours
 * **Difficulty:** intermediate
 
@@ -142,7 +142,7 @@ We highly recommend selecting several open issues tagged with "[`Area:Color`](ht
 
 * **Expected Outcomes:** Improvement of p5.js `Area:Color` code and documentation
 * **Skills Required:** JavaScript, familiarity with Github or version control
-* **Possible Mentors:** Nick Briz, TBD
+* **Possible Mentors:** Nick Briz, Aren Davey, TBD
 * **Expected Size of Project:** Either 175 or 350 hours
 * **Difficulty:** intermediate
 
@@ -288,7 +288,7 @@ Currently the p5.js website supports translations for Spanish and Simplified Chi
 Captured as [processing/p5.js-web-editor#91](https://github.com/processing/p5.js-web-editor/issues/91). Currently, all projects are public. This project would allow users to make sketches private if they chose. A possible advanced feature could authorize certain users to see a sketch.
 * **Expected Outcomes**: a public/private switch for all sketches
 * **Skills Required**: JavaScript, HTML, CSS, Github
-* **Possible Mentors**: Rachel Lim
+* **Possible Mentors**: Rachel Lim, Aren Davey
 * **Difficulty**: Intermediate
 
 ### Accessibility
