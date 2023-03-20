@@ -10,7 +10,7 @@ In addition to this list, we track specific bugs and enhancements via github iss
 
 In particular, you might take a look through all of the issues tagged "enhancement" or "help wanted" in the [Processing4](https://github.com/processing/processing4/issues?q=is%3Aissue+is%3Aopen+label%3A%22Help+Wanted%22%2C%22Enhancement%22+), and [p5.js](https://github.com/processing/p5.js/issues?q=is%3Aissue+is%3Aopen+label%3A%22Help+Wanted%22%2C%22Enhancement%22+) repos.
 
-## Summer 2023 (WIP)
+## Summer 2023
 
 The Processing Foundation works each summer with students who are interested in contributing to open source. 
 
@@ -106,7 +106,7 @@ We highly recommend selecting several open issues tagged with "[`Area:Core`](htt
 
 * **Expected Outcomes:** Improvement of p5.js `Area:Core` code and documentation
 * **Skills Required:** JavaScript, familiarity with Github or version control
-* **Possible Mentors:** Kenneth Lim, Nick Briz, Tanvi Kumar, Aren Davey, TBD
+* **Possible Mentors:** Kenneth Lim, Nick Briz, Tanvi Kumar, Aren Davey
 * **Expected Size of Project:** Either 175 or 350 hours
 * **Difficulty:** intermediate
 
@@ -115,7 +115,7 @@ We highly recommend selecting several open issues tagged with "[`Area:Image`](ht
 
 * **Expected Outcomes:** Improvement of p5.js `Area:Image` code and documentation
 * **Skills Required:** JavaScript, familiarity with Github or version control
-* **Possible Mentors:** Caleb Foss, So Sun Park, Aren Davey, TBD
+* **Possible Mentors:** Caleb Foss, So Sun Park, Aren Davey
 * **Expected Size of Project:** Either 175 or 350 hours
 * **Difficulty:** intermediate
 
@@ -124,7 +124,7 @@ We highly recommend selecting several open issues tagged with "[`Area:Typography
 
 * **Expected Outcomes:** Improvement of p5.js `Area:Typography` code and documentation
 * **Skills Required:** JavaScript, familiarity with Github or version control
-* **Possible Mentors:** Kevin Yeh, Paula Isabel Signo, TBD
+* **Possible Mentors:** Kevin Yeh, Paula Isabel Signo
 * **Expected Size of Project:** Either 175 or 350 hours
 * **Difficulty:** intermediate
 
@@ -142,7 +142,7 @@ We highly recommend selecting several open issues tagged with "[`Area:Color`](ht
 
 * **Expected Outcomes:** Improvement of p5.js `Area:Color` code and documentation
 * **Skills Required:** JavaScript, familiarity with Github or version control
-* **Possible Mentors:** Nick Briz, Aren Davey, TBD
+* **Possible Mentors:** Nick Briz, Aren Davey
 * **Expected Size of Project:** Either 175 or 350 hours
 * **Difficulty:** intermediate
 
@@ -206,7 +206,7 @@ When you draw shapes in p5 using `beginShape`/`endShape`, all the shape data is 
 We would like to build on the current [accessibility infrastructure](https://p5js.org/contributor-docs/#/web_accessibility) and expand on sketch outputs that are accessible by screen reader users. Support in any of the following areas is desired: improve description function outputs, add a feature to allow easy download of canvas graphics as SVG (for creating tactile graphics & other manipulatives), support whole canvas meaning-making by including information about the relationships between shapes (improve library generated grid output to better represent shape areas and shape overlapping), and/or extend library-generated descriptions to 3D graphics. This is an exciting learning opportunity as we expect that regardless of interest all participants will write unit tests and document accessibility functions in contributor docs, test accessibility functions and make decisions based on user experiences. We highly recommend selecting several open issues tagged with "[`Area:Accessibility`](https://github.com/processing/p5.js/issues?q=is%3Aopen+is%3Aissue+label%3AArea%3AAccessibility)" and packaging them together as a GSoC proposal.(High Priority!)
 * **Expected Outcomes:** Updated p5.js accessibility functions & well documented new accessibility functions
 * **Skills Required:** JavaScript, HTML, GitHub version control & user testing. If interested in 3D graphics and accessibility, WebGL experience is required. 
-* **Possible Mentors:** Claire Kearney-Volpe, Caleb Foss, and TBD
+* **Possible Mentors:** Claire Kearney-Volpe, Caleb Foss
 * **Expected Size of Project:** Either 175 or 350 hours
 * **Difficulty:** intermediate, advanced
 
@@ -214,7 +214,7 @@ We would like to build on the current [accessibility infrastructure](https://p5j
 We would like to continue the push for accessibility within the p5.js project and community. The most promising approaches are to continue to adapt documentation to use p5.js core accessibility functions, revise accessibility of tutorials and learn examples of p5 website to use accessibility functions, write tutorials, as well as test, refine, and document the new alt-text features
 * **Expected Outcomes:** Updated p5js.org tutorials, documentation, and learn examples. Accessibility audit of the p5 website.
 * **Skills Required:** JavaScript, HTML, CSS, communication skills
-* **Possible Mentors:** Claire Kearney-Volpe, Caleb Foss, Paula Isabel Signo, and TBD
+* **Possible Mentors:** Claire Kearney-Volpe, Caleb Foss, Paula Isabel Signo
 * **Expected Size of Project:** Either 175 or 350 hours
 * **Difficulty:** beginner, intermediate
 
@@ -222,14 +222,14 @@ We would like to continue the push for accessibility within the p5.js project an
 We want to explore how existing machine learning frameworks could help create a prototype or add-on to p5.js with functions that generate screen-reader-accessible descriptions of canvas graphics.  This will be a more experimental project where we explore the accuracy and limitations of current ML frameworks to create screen-reader-accessible library-generated descriptions. 
 * Expected Outcomes: A prototype of p5.js accessibility functions that create screen-reader accessible descriptions of the canvas
 * Skills Required: JavaScript, HTML, GitHub version control & user testing.
-* Possible Mentors: Claire Kearney-Volpe, and TBD
+* Possible Mentors: Claire Kearney-Volpe
 * Expected Size of Project: Either 175 or 350 hours
 * Difficulty: intermediate, advanced
 
 ### Continued development of p5.js Teach page (Low Priority!)
 We launched the [Teach page](https://p5js.org/teach/) on the p5.js website in 2020. This project would involve updating and continuing to develop this teaching resource page. This means reaching out to educators for existing teaching syllabi and slides or inviting them to make new ones, adding more materials of teaching p5.js with different skill levels, organizing teaching resources with different themes (like 'First p5.js assignment for beginners'), and adding them to the p5.js website.
 * **Expected Outcomes:** Update of p5js.org Teach page, with a focus on enhancing the following, but not limited to: 1) accessibility to teaching resources, 2) teacher & learner engagements (e.g. teach case [submission form](https://docs.google.com/forms/d/e/1FAIpQLSei8yHX2BROMnMQeZT_tsSXJOH13TPRG6CB4GVHH1oL1hzkZg/viewform)), 3) workflow for maintenance among and beyond Teach page stewards ([@Gracia-zhang](https://github.com/Gracia-zhang), [@SarveshLimaye](https://github.com/SarveshLimaye))
-* **Possible Mentor:** Inhwa Yeom, and TBD
+* **Possible Mentor:** Inhwa Yeom
 * **Skills Required:** JavaScript, HTML, CSS, GitHub version control & user testing.
 * **Expected Size of Project:** Either 175 or 350 hours
 * **Difficulty:** intermediate, advanced
@@ -239,7 +239,7 @@ We launched the [Teach page](https://p5js.org/teach/) on the p5.js website in 20
 We recently launched a new [curated showcase](https://showcase.p5js.org/) on the p5.js website. This project would involve updating and continuing to develop this gallery. This means identifying and curating an artist list, finding their contact information, reaching out to them for existing examples or inviting them to make new ones, gathering and standardizing the files, and adding them to the p5.js website. It would also involve developing the showcase webpage with consideration for accessibility and interaction. It would be good to start by looking at the [write-up by Katie Chan](https://medium.com/processing-foundation/curating-the-p5-js-2021-showcase-by-theme-e9822b9b431f), [write-up by Ashley Kang](https://medium.com/processing-foundation/p5-js-showcase-4a3756528542) and the [write-up by Connie Liu](https://medium.com/processing-foundation/increasing-the-organization-and-scope-of-the-p5-js-showcase-7193ef558c5a), who worked on this over the past few summers. Think about ways you might extend the project by (1) developing the site and organizing the showcase GitHub workflow and repos, and (2) adding to the curation of examples. What criteria would you use for curating? How would you reach out to people? What is missing?
 * **Expected Outcomes:** Updated set of p5.js examples for p5.js website showcase
 * **Skills Required:** JavaScript, HTML, CSS, communication skills
-* **Possible Mentors:** Tanvi Kumar, TBD
+* **Possible Mentors:** Tanvi Kumar, and TBD
 * **Expected Size of Project:** Either 175 or 350 hours
 * **Difficulty:** intermediate
 
