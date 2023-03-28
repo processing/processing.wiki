@@ -101,6 +101,8 @@ The Processing Foundation participated in GSoC from 2011-2015 and 2017-2021. To 
 
 _**When proposing p5.js projects, please read through our [access statement](https://github.com/processing/p5.js/blob/main/contributor_docs/access.md) and be sure to include in your proposal an explanation of how your project will expand access. There are a number of [open issues on GitHub](https://github.com/processing/p5.js/issues). Any of these could be packaged together as a GSoC proposal for a project. We recommend selecting several issues that are in one area of the project. ⚠️GSoC p5.js proposals addressing the existing issues will be given high priority.⚠️**_
 
+You can use the GSoC [proposal template](https://cyber.harvard.edu/gsoc/Application_Template) from Berkman Klein Center as reference.
+
 ### Resolve Issues / Fix Bugs on `Area:Core` Issues  (High Priority!)
 We highly recommend selecting several open issues tagged with "[`Area:Core`](https://github.com/processing/p5.js/issues?q=is%3Aopen+is%3Aissue+label%3AArea%3ACore)" and packaging them together as a GSoC proposal, eg. [Issue #3156](https://github.com/processing/p5.js/issues/3156): Confusion between .elt and .canvas.
 
