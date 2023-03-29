@@ -265,7 +265,7 @@ Currently, there exists [designs](https://scene.zeplin.io/project/55f746c54a02e1
 * Offline mode could help with this.
 * **Expected Outcomes**: Improved functionality of web editor on tablets and phones
 * **Skills Required**: UX/UI Design, Javascript, HTML, React, Github
-* **Possible Mentors**: Shuju Lin, TBD, Austin Slominski
+* **Possible Mentors**: Shuju Lin, Linda Paiste, Austin Slominski
 * **Difficulty**: Intermediate
 
 ### Asset Uploading Improvements
