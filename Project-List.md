@@ -378,7 +378,7 @@ The Android SDK includes an [API](https://developer.android.com/develop/ui/views
 * **Expected Outcomes:**
    * A GitHub repository with code, examples, and documentation.
 * **Skills Required:** Java/Kotlin Development
-* **Possible Mentors:** Andres Colubri
+* **Possible Mentors:** Andres Colubri / Aditya Rana
 * **Expected Size of Project:** Either 175 or 350 hours
 * **Difficulty:** intermediate or advanced
 
@@ -391,7 +391,7 @@ However, none of these projects have been updated recently, so it would be very 
 * **Expected Outcomes:**
    * A GitHub repository with code, examples, and documentation.
 * **Skills Required:** Java/Kotlin Development
-* **Possible Mentors:** Andres Colubri
+* **Possible Mentors:** Andres Colubri / Aditya Rana
 * **Expected Size of Project:** Either 175 or 350 hours
 * **Difficulty:** intermediate or advanced
 
@@ -400,7 +400,7 @@ As noted in [this issue](https://github.com/processing/processing-android/issues
 * Expected Outcomes:
    * A GitHub repository with code, examples, and documentation.
 * Skills Required: Java/Kotlin Development
-* Possible Mentors: Andres Colubri
+* Possible Mentors: Andres Colubri / Aditya Rana
 * Expected Size of Project: Either 175 or 350 hours
 * Difficulty: intermediate or advanced
 
@@ -409,7 +409,7 @@ Image markers are an important feature of AR applications, and Google’s ARCore
 * **Expected Outcomes:**
    * A GitHub repository with code, examples, and documentation.
 * **Skills Required:** Java/Kotlin Development
-* **Possible Mentors:** Andres Colubri
+* **Possible Mentors:** Andres Colubri / Aditya Rana
 * **Expected Size of Project:** Either 175 or 350 hours
 * **Difficulty:** beginner or intermediate
 
