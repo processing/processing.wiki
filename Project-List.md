@@ -358,7 +358,7 @@ This could build upon the [proof-of-concept Dart package](https://github.com/cod
    * A Pull Request or github repository with library code, examples, and documentation.
    * Packaging and release of library via the Processing contributions manager 
 * **Skills Required:** Java Development
-* **Possible Mentors:** Izza Tariq, Andres Colubri
+* **Possible Mentors:** Andres Colubri
 * **Expected Size of Project:** Either 175 or 350 hours
 * **Difficulty:** intermediate
 
