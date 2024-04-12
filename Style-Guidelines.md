@@ -1,6 +1,6 @@
-As the project grows and has more contributors, it's no longer possible to just tell people to “follow the formatting you see in the code.” Then again, that never worked anyway. 
+Hello and thank you for contributing to Processing! We are thrilled to have you join. This style guide is designed to help us all write code that is clear and consistent across the entire project. By following these guidelines, you will help improve our code's readability and make it easier for all of us to collaborate on the code.
 
-This is an attempt to describe how the source code should be formatted. It's mostly a collection of my notes, but will get better over time as I add to it and organize it further.
+This document started as a personal collection of notes and will evolve over time into a clearer and more comprehensive guide.
 
 ## Indentation
 
