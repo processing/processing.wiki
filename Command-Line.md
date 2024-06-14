@@ -20,7 +20,7 @@ Running sketches in the Processing IDE is cool, but running them in the command-
 | `--present`       | Preprocess, compile, and run a sketch in presentation mode |
 | `--export`        | Export an application | 
 | `--no-java`       | Do not embed Java: use at your own risk! |
-| `--variant`       | Specify the variant (export to application only), should be one of: `macos-x86_64`, `macos-aarch64`, `windows-amd64`, `linux-amd64`, `linux-arm` or  |
+| `--variant`       | Specify the variant (export to application only), should be one of: `macos-x86_64`, `macos-aarch64`, `windows-amd64`, `linux-amd64`, `linux-arm` or  `linux-aarch64`|
 
 A few things to note:  
 
