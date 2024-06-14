@@ -20,11 +20,11 @@ Running sketches in the Processing IDE is cool, but running them in the command-
 | `--present`       | Preprocess, compile, and run a sketch in presentation mode |
 | `--export`        | Export an application | 
 | `--no-java`       | Do not embed Java: use at your own risk! |
-| `--platform`      | Specify the platform (export to application only), should be one of: `windows`, `macosx`, or `linux` |
+| `--variant`       | Specify the variant (export to application only), should be one of: `macos-x86_64`, `macos-aarch64`, `windows-amd64`, `linux-amd64`, `linux-arm` or  |
 
 A few things to note:  
 
-* The `--build`, `--run`, `--present`, or `--export` commands must be the final parameter passed to `processing-java` (unless using `--platform`, which should come after `--export`)  
+* The `--build`, `--run`, `--present`, or `--export` commands must be the final parameter passed to `processing-java`
 * Arguments after the ones listed above will be passed through to the sketch itself, and therefore available to the
 sketch via the 'args' field! (See example below)  
 * To pass options understood by `PApplet.main()`, write a custom `main()` method so that the preprocessor does not add one  
