@@ -1,3 +1,6 @@
+>[!WARNING]
+> This page has not been updated in a long time and may contain outdated information.
+
 This page describes our relationship to macOS, Windows, and GNU/Linux. Scroll to the bottom, and you can even read about different versions of Java.
 
 The Processing Development Environment (PDE) is currently tested on:
