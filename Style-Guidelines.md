@@ -1,6 +1,4 @@
-Hello and thank you for contributing to Processing! We are thrilled to have you join. This style guide is designed to help us all write code that is clear and consistent across the entire project. By following these guidelines, you will help improve our code's readability and make it easier for all of us to collaborate on the code.
-
-This document started as a personal collection of notes and will evolve over time into a clearer and more comprehensive guide.
+This style guide is here to help keep the codebase consistent and readable, making it easier for everyone to collaborate and maintain the project.
 
 ## Indentation
 
