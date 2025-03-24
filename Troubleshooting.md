@@ -1,3 +1,6 @@
+>[!WARNING]
+> This page has not been updated in a long time and may contain outdated information.
+
 Having a problem? Hopefully the information on this page will help.
 
 ### I've found a bug!
