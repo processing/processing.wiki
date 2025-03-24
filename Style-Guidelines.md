@@ -102,7 +102,7 @@ No blank line after the function definition or before the closing brace.
 
 * Use `String[] lines` instead of `String lines[]`
 
-* Use `if (blah == null)` instead of `if (null == blah)`. It reads better to most people. Putting `null` on the left is good practice in C, C++, and perhaps other languages, but the error that it avoids is impossible in Java anyway. And if you want to be really pedantic, the compiler may even produce less efficient code with `if (null ==` because `if_acmpne` is used, which requires two variables, instead of `ifnonnull`. 
+* Use `if (blah == null)` instead of `if (null == blah)`. It reads better to most people. Putting `null` on the left is good practice in C, C++, and perhaps other languages, but the error that it avoids is impossible in Java anyway.
 
 * Only use the `?` operator if it saves multiple lines of code. One probably use is a short function that returns a result immediately, i.e. `return (something == null) ? 0 : Integer.parseInt(something)`
 
@@ -163,10 +163,9 @@ Where possible, make sure text files checked into the repo are text files, and a
 
 ## Copyrights and Attribution
 
-* Copyright will be assigned to [The Processing Foundation](http://foundation.processing.org/). This is our non-profit entity that supports the work. If you don't want to assign copyright, you cannot contribute. If you *cannot* assign copyright (meaning that it's not your code, it's another license, etc), then *do not* contribute.
+* Copyright will be assigned to [The Processing Foundation](http://foundation.processing.org/). This is our non-profit entity that supports the work. If you don't want to assign copyright, you cannot contribute. If you *cannot* assign copyright (meaning that it's not your code, it's another license, etc), then please *do not* contribute.
 
-* Skip the bylines on source. Your code will be reworked so much by the time it's actually used that it just doesn't make sense. The commit history will tell a more accurate story anyway.
-
+* Do not add bylines or author names directly in the source code. Contributions are often modified over time, and the commit history provides a more accurate record of authorship. Also, we use the all-contributors specification to recognize all forms of contributions ([more](https://github.com/processing/processing4/issues/839)).
 
 ## Philosophical
 
@@ -174,6 +173,6 @@ Where possible, make sure text files checked into the repo are text files, and a
 
 * **GUI code** As much as possible, GUI code should not live inside `processing.app.Base`. we rely on `processing.app.Toolkit` for that. This keeps the command line versions behaving better.
 
-* **Ordering if blocks** Where possible make the default case the first part of the ‘if’ block. this can’t be done slavishly because it can make things awkward, but it’s generally a useful idea.
+* **Ordering if blocks** When possible, write the default or most common case first in the `if` block. This can make the code easier to read and understand. It’s not _always_ the best choice however, so use your judgment.
 
-* **Already commented code** There are many commented-out sections of code. Moreso than is actually a good idea. Usually they’re the result of trying many different things before getting to a final/working solution. It also sometimes prevents me from going back and making the same mistake again. This is, of course, bad practice: The former should be fixed with documentation, the latter fixed by heavier reliance on the version control system. However, since one developer is doing the vast majority of the work, I don’t win style points by cleaning up code for people who want to peruse it—and it takes time away if I have to come back and finish debugging a feature (I'm a bit feeble-minded that way). Because development is sporadic, I often have to set something down before it's finished, so I keep the alternate bits around. Also, it's often the case that one version of the code works on one platform (or version of Java) and not another. These go in and out of testing as I move around between platforms.
+* **Commented out code** There are some older sections of commented-out code in the codebase, usually left over from past experimentation or platform-specific workarounds. This was more common when development was handled by one or two people working sporadically. We're moving away from this practice—version control, clear documentation, and GitHub issues are now the preferred ways to track such changes or revisit alternate approaches.
