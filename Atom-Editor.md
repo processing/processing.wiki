@@ -1,3 +1,6 @@
+>[!WARNING]
+> This page has not been updated in a long time and may contain outdated information.
+
 # Introduction
 The [atom editor](https://atom.io/) is a free open source editor, that is easy to setup and use. It require two plugins to support processing sketches:-
 1. [script](https://atom.io/packages/script) (the script plugin is capable of running `processing.pde` sketches and a large number of other scripts, including `PiCrate`and `propane` it supersedes the processing script by Bleikamp.
