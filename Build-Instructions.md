@@ -1,3 +1,6 @@
+>[!WARNING]
+> This page is archived. For build instructions about Processing 4.4.0 and later, see the [BUILD.md](https://github.com/processing/processing4/blob/main/BUILD.md) file.
+
 If you have questions about the contents of this document, ask them in [the forum](http://forum.processing.org/two/categories/developing-processing).
 
 ## The quick version
