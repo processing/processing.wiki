@@ -77,7 +77,7 @@ Java on Mac OS X has always dragged behind other platforms.
 
 #### Retina Support
 
-For Processing 3, use the `pixelDensity()` command to enable super-crisp rendering on retina displays. [See here](http://beta.processing.org/reference/pixelDensity_.html) for the reference.
+For Processing 3, use the `pixelDensity()` command to enable super-crisp rendering on retina displays. [See here](http://processing.org/reference/pixelDensity_.html) for the reference.
 
 Linux
 =====
