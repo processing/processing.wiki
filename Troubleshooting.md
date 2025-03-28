@@ -82,11 +82,9 @@ on. Useful things when reporting:
     Tools and a new Sketchbook will be created in the default location.
     Once Processing is opening again, code can be moved back into the
     new Sketchbook.
-    -   The sketchbook on Windows XP is Documents and Settings →
-        username → Application Data → Processing.
-    -   On Windows 7 and later, it's Users → username → AppData →
-        Roaming → Processing.
-    -   For Mac OS X, it's Users → username → Library → Processing.
+    -   On Windows, it's `Users → username → AppData →
+        Roaming → Processing`.
+    -   For macOS, it's `Users → username → Documents → Processing`.
 
 -   An alternate approach to moving or renaming the Sketchbook is to
     change the name of each Mode and Library inside the Sketchbook one
@@ -104,9 +102,9 @@ on. Useful things when reporting:
         proxy.socks.port=
         proxy.system=true
 
-    If your proxy requires a username/password, that's not currently supported. There's an [open issue](https://github.com/processing/processing/issues/5203) about that.
+    If your proxy requires a username/password, that's not currently supported. There's an [open issue](https://github.com/processing/processing4/issues/644) about that.
 
--   Errors inside code that is outside of setup() or draw() may just
+-   Errors inside code that is outside of `setup()` or `draw()` may just
     hang/freeze Processing. For instance, with this code, if "blah.vlw"
     is not in the "data" folder, it may just hang (and won't work in any
     case). Never use loadXxxx() methods outside setup() and draw().
@@ -121,29 +119,21 @@ on. Useful things when reporting:
 
 **Windows**
 
--   Try deleting your preferences file. On Windows XP this is located in
-    Documents and Settings → username → Application Data → Processing →
-    preferences.txt. On Windows 7 and later, it's in Users → username →
-    AppData → Roaming → Processing → preferences.txt. Sometimes a bad
+-   Try deleting your preferences file. On Windows 7 and later, it's in `Users → username →
+    AppData → Roaming → Processing → preferences.txt`. Sometimes a bad
     preferences file can prevent the application from running. If you've
-    recently hand-edited preferences.txt, that's also a likely suspect.
+    recently hand-edited `preferences.txt`, that's also a likely suspect.
     Only delete the preferences file when Processing is not running. And
-    do not modify the preferences.txt file inside the Processing "lib"
+    do not modify the `preferences.txt` file inside the Processing "lib"
     folder.
-
--   Next try running from a command prompt with the following:
-    > .\\processing.exe --l4j-debug
-
-    This will create a launch4j.log file which will describe what's
-    happening during the startup. Then you can post on the discourse
-    section of the site to inquire for help, or the bugs database if you
-    think it's a bug.
 
 -   An exceptionally large sketchbook folder (especially on a slower
     machine/disk) can sometimes cause startup problems. The launcher
     starts, but times out because it assumes something is broken (the
-    Processing code is still indexing the sketchbook) and says there's a
-    launch4j error.
+    Processing code is still indexing the sketchbook) and may error out.
+
+-   Similarly a long list of libraries may make Processing slow to start. 
+    Try removing some unused libraries and restarting Processing.
 
 -   If you're having trouble with P2D or P3D (which use OpenGL
     graphics), update your graphics drivers. This is almost always the
@@ -153,20 +143,11 @@ on. Useful things when reporting:
     might be holding things up, especially when libraries have been
     imported.
 
-**Mac OS X**
-
--   Make sure your version of OS X is supported. See the [Supported
-    Platforms](Supported-Platforms) page for more
-    information.
-
--   Open Console.app, found in Applications → Utilities → Console.app
-    and see if there are any messages. If you don't know what they mean,
-    post them to the [forum](http://forum.processing.org) where someone
-    can help you out.
+**macOS**
 
 -   For weird hangs/nothing happening on startup. Do the following: 
 
-    Open Applications → Utilities → Terminal.app
+    Open `Applications → Utilities → Terminal.app`
 
     Assuming you have Processing installed in Applications, type: 
     ```
