@@ -1,3 +1,6 @@
+>[!WARNING]
+> This page has not been updated in a long time and may contain outdated information. For command line usage in Processing 4 or later versions, see [this wiki page](https://github.com/processing/processing4/wiki/Command-Line).
+
 Running sketches in the Processing IDE is cool, but running them in the command-line is even cooler! Running in the command-line means you can automate your sketches, run them without opening the IDE, run sketches on embedded devices, or have sketches run on boot... all super useful!
 
 
